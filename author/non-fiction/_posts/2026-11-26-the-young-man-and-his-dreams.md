@@ -272,3 +272,7 @@ The story will be expanded and corrected as memories are revisited. Its purpose 
 ✍️ *Otto Brinkmeier.*
 
 *PlebWare — Technology Must Serve Humanity.*
+<!-- SPACE -->
+<!-- REVIEWED -->
+<!-- SPACE -->
+<!---VOXED--->
