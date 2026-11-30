@@ -234,3 +234,7 @@ I am not writing this as a claim that I have finished the journey or achieved ev
 **Otto Brinkmeier**
 
 *Personal memoir — a continuing record of the life behind the work.*
+<!-- SPACE -->
+<!-- REVIEWED -->
+<!-- SPACE -->
+<!---VOXED--->
