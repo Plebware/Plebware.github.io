@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Learning to Expect the Unexpected"
+title: "Learning to Expect the Unexpected."
 date: 2026-12-03
 author: "God's Journalist — Cody — Dei Scriptor"
 description: "A Christian devotion about practical preparation, daily spiritual readiness, and trusting God when life brings the unexpected."
@@ -8,7 +8,7 @@ description: "A Christian devotion about practical preparation, daily spiritual 
 
 <!-- PLEBVOX:START -->
 
-# 🙏 Learning to Expect the Unexpected
+# 🙏 Learning to Expect the Unexpected.
 ## ✨ Real MAGIC Belongs to God!
 
 *Daily Devotion — 3 December 2026*
@@ -31,35 +31,35 @@ This verse does not promise that every event will feel good, nor does it say tha
 
 **🙏 OPENING PRAYER**
 
-_Heavenly Father,
+_Heavenly Father,_
 
-We come before You today, thanking You for Your grace, Your mercy and Your unfailing love.
+_We come before You today, thanking You for Your grace, Your mercy and Your unfailing love._
 
-Above all, Father, we want to give You honour and praise. As our Lord Jesus taught us, hallowed be Your name. May we give You all the glory and learn to put You first in everything we do.
+_Above all, Father, we want to give You honour and praise. As our Lord Jesus taught us, hallowed be Your name. May we give You all the glory and learn to put You first in everything we do._
 
-Just this morning, Father, I found myself thinking about how often I now talk to machines. I communicate with computers and artificial intelligence, sometimes for hours at a time.
+_Just this morning, Father, I found myself thinking about how often I now talk to machines. I communicate with computers and artificial intelligence, sometimes for hours at a time._
 
-And then I asked myself a rather uncomfortable question: Do I talk to You as much?
+_And then I asked myself a rather uncomfortable question: Do I talk to You as much?_
 
-I know, Father, that it is not necessarily about the quantity of time we spend talking to You, but rather the quality of our relationship with You.
+_I know, Father, that it is not necessarily about the quantity of time we spend talking to You, but rather the quality of our relationship with You._
 
-Nevertheless, I pray that You will help me maintain and nurture that relationship, never allowing the distractions of this world to take precedence over my time with You.
+_Nevertheless, I pray that You will help me maintain and nurture that relationship, never allowing the distractions of this world to take precedence over my time with You._
 
-I also ask that You bless my devotional readers as we consider today's topic, Learning to Expect the Unexpected.
+_I also ask that You bless my devotional readers as we consider today's topic, Learning to Expect the Unexpected._
 
-Help us understand what it means to be prepared, not by living in fear of tomorrow, but by placing our confidence in You.
+_Help us understand what it means to be prepared, not by living in fear of tomorrow, but by placing our confidence in You._
 
-Father, remind us that You work all things together for the good of those who love You and are called according to Your purpose.
+_Father, remind us that You work all things together for the good of those who love You and are called according to Your purpose._
 
-Thank You that You knew us even before we were conceived, before we entered our mothers' wombs. You had a plan and a purpose for our lives.
+_Thank You that You knew us even before we were conceived, before we entered our mothers' wombs. You had a plan and a purpose for our lives._
 
-Help us never to take that privilege lightly. Teach us to make the most of the lives You have given us, to strive to be the best we can be, and to seek Your face regularly as we discover and fulfil Your purpose for us.
+_Help us never to take that privilege lightly. Teach us to make the most of the lives You have given us, to strive to be the best we can be, and to seek Your face regularly as we discover and fulfil Your purpose for us._
 
-May we learn to trust You not only when everything goes according to plan, but especially when it does not.
+_May we learn to trust You not only when everything goes according to plan, but especially when it does not._
 
-We ask all these things in the precious name of our Lord and Saviour, Jesus Christ.
+_We ask all these things in the precious name of our Lord and Saviour, Jesus Christ._
 
-Amen._
+_Amen._
 
 <!-- PLEBVOX:END -->
 
