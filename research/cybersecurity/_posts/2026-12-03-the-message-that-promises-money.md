@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "The Message That Promises Money — Understanding SMS and Phone Scams"
+title: "The Message That Promises Money — Understanding SMS and Phone Scams."
 date: 2026-12-03
 description: "A practical investigation into SMS phishing, bank impersonation, PayShap payment-request scams, suspicious telephone calls and the growing threat of digital fraud."
 category: "research"
