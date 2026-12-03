@@ -172,6 +172,15 @@ For devotional articles, PlebVox markers should normally wrap each major section
 
 ## 7. Christian Devotional Convention
 
+### Devotional Publication Location — Mandatory
+
+- **Every Christian devotion, daily devotion, or devotional article must be published under the Author Devotions section/category.**
+- Do not publish a devotion under Everyday / Daily Prayer or any other category merely because it is intended for daily reading.
+- The correct repository location is the established Author Devotions publishing path. Inspect the current repository structure and existing Author Devotions articles before creating a new file; follow the live naming and permalink conventions.
+- A devotional may mention daily prayer in its title or content, but that does not change its publication destination.
+- Before publishing, verify that the file is in Author Devotions and that its category/front matter and permalink follow the existing convention.
+- This rule applies to all Christian devotional material unless Otto explicitly instructs otherwise.
+
 For PlebWare daily Christian devotions, preserve the established devotional structure unless the author requests otherwise:
 
 1. Title and date.
