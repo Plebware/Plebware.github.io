@@ -140,6 +140,18 @@ For substantial articles, record the related works considered and the reason for
 
 For an article already published, perform this same repository-wide related-work review when it is materially revised or when the author specifically requests a linking audit. Do not silently rewrite unrelated existing articles as part of a new article's publication.
 
+### Article Title Punctuation — Mandatory
+
+Every published article must have proper terminal punctuation in **both** its front-matter `title:` and its visible main article title (`#` heading).
+
+- Use a **full stop** when the title is a statement or descriptive phrase.
+- Use an **exclamation mark** when the title is deliberately exclamatory.
+- Use a **question mark** when the title is a question.
+- Do not leave an article title without terminal punctuation.
+- Do not add punctuation mechanically when the title already ends with the correct mark; avoid duplicate punctuation.
+- Check the front-matter title and visible title separately before publication. They may use different wording, but both must be punctuated.
+- Apply this rule to every article category and author/persona, including devotions, daily prayers, field reports, news, tutorials, and technical articles.
+
 ## 6. PlebVox
 
 For suitable readable articles, use:
@@ -185,6 +197,15 @@ The established Christian signature is:
 **Sanguine et Igne Veritas Revelata**
 
 When appropriate, Christian devotional content may also identify the work as being produced with **ChatGPT and the Holy Spirit**.
+
+### Prayer Paragraph and PlebVox Formatting — Mandatory
+
+- Italicise **each prayer paragraph separately** with a complete pair of underscore markers. For example: `_Heavenly Father,_`, followed by a blank line, then `_Thank You for Your grace._`, and so on.
+- Do not place one opening underscore before a multi-paragraph prayer and leave it unmatched until the final paragraph. Markdown emphasis must not span blank paragraphs in a way that leaves literal underscores visible or causes PlebVox to read the markers aloud.
+- The final sentence and `Amen.` must each be correctly enclosed in their own underscore pair when they are separate paragraphs.
+- Use standard Markdown emphasis syntax with no spaces immediately inside the markers: `_Prayer text._`. Keep ordinary spacing outside the markers where needed for clean paragraph separation.
+- After drafting, inspect the rendered article and the PlebVox-readable text. Confirm that no literal underscore is visible or spoken and that every prayer paragraph is italicised.
+- Apply the same paragraph-by-paragraph rule to opening prayers, closing prayers, and any other prayer included in a devotional.
 
 ### Devotional Formatting Rules
 
