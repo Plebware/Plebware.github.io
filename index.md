@@ -125,6 +125,29 @@ description: "PlebWare is an independent publishing and learning hub for practic
 <!-- PLEBVOX:END -->
 
 <!-- PLEBVOX:START -->
+<section class="pw-section" id="about-plebware" aria-labelledby="about-plebware-heading">
+  <div class="pw-section-head"><div><p class="pw-eyebrow">The story behind the project.</p><h2 id="about-plebware-heading">About PlebWare.</h2></div></div>
+  <p class="pw-section-intro">PlebWare is an independent publishing and learning hub maintained by Otto Brinkmeier and Jullian “Juelz” De Villiers. It brings together practical knowledge, learning, research, writing, technology and creative work. Its guiding belief is simple: technology must serve humanity, and convenience is the purpose.</p>
+  <div class="pw-feature-grid">
+    <a class="pw-feature" href="/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html" style="grid-column: 1 / -1;">
+      <div class="pw-feature-copy">
+        <p class="pw-eyebrow">👤 Meet the person behind the project.</p>
+        <h3>Otto: The Man Behind PlebWare.</h3>
+        <p>A twelve-part biographical journey through curiosity, engineering, ambition, setbacks, faith, creativity and the determination to build something meaningful.</p>
+        <p class="pw-text-link">Read Otto's story →</p>
+      </div>
+    </a>
+  </div>
+  <div class="pw-feature-grid">
+    <a class="pw-feature" href="/everyday/about-plebware/"><div class="pw-feature-copy"><p class="pw-eyebrow">Explore the foundations.</p><h3>PlebWare Under the Microscope.</h3><p>Take a closer look at the ideas, people, purpose and principles behind PlebWare.</p></div></a>
+    <a class="pw-feature" href="/about/the-plebware-lexicon/"><div class="pw-feature-copy"><p class="pw-eyebrow">Understand the language.</p><h3>The PlebWare Lexicon.</h3><p>A guide to the names, concepts and terminology used throughout the PlebWare ecosystem.</p></div></a>
+    <a class="pw-feature" href="/everyday/about-plebware/2026/10/17/welcome-aboard-the-journey.html"><div class="pw-feature-copy"><p class="pw-eyebrow">New to the journey?</p><h3>Welcome Aboard.</h3><p>A personal introduction to the people, experiences and values behind this project.</p></div></a>
+  </div>
+  <p class="pw-note">Read <a class="pw-text-link" href="/everyday/about-plebware/2026/09/17/who-or-what-is-plebware.html">Who or What Is PlebWare?</a> for the meaning behind the name and the wider ecosystem.</p>
+</section>
+<!-- PLEBVOX:END -->
+
+<!-- PLEBVOX:START -->
 <section class="pw-section" aria-labelledby="comic-gallery-heading">
   <div class="pw-section-head">
     <div><p class="pw-eyebrow">Stories in pictures.</p><h2 id="comic-gallery-heading">The PlebWare comic gallery.</h2></div>
@@ -380,18 +403,7 @@ description: "PlebWare is an independent publishing and learning hub for practic
 </section>
 
 
-<!-- PLEBVOX:START -->
-<section class="pw-section" id="about-plebware" aria-labelledby="about-plebware-heading">
-  <div class="pw-section-head"><div><p class="pw-eyebrow">The story behind the project.</p><h2 id="about-plebware-heading">About PlebWare.</h2></div></div>
-  <p class="pw-section-intro">PlebWare is an independent publishing and learning hub maintained by Otto Brinkmeier and Jullian “Juelz” De Villiers. It brings together practical knowledge, learning, research, writing, technology and creative work. Its guiding belief is simple: technology must serve humanity, and convenience is the purpose.</p>
-  <div class="pw-feature-grid">
-    <a class="pw-feature" href="/everyday/about-plebware/"><div class="pw-feature-copy"><p class="pw-eyebrow">Explore the foundations.</p><h3>PlebWare Under the Microscope.</h3><p>Take a closer look at the ideas, people, purpose and principles behind PlebWare.</p></div></a>
-    <a class="pw-feature" href="/about/the-plebware-lexicon/"><div class="pw-feature-copy"><p class="pw-eyebrow">Understand the language.</p><h3>The PlebWare Lexicon.</h3><p>A guide to the names, concepts and terminology used throughout the PlebWare ecosystem.</p></div></a>
-    <a class="pw-feature" href="/everyday/about-plebware/2026/10/17/welcome-aboard-the-journey.html"><div class="pw-feature-copy"><p class="pw-eyebrow">New to the journey?</p><h3>Welcome Aboard.</h3><p>A personal introduction to the people, experiences and values behind this project.</p></div></a>
-  </div>
-  <p class="pw-note">Read <a class="pw-text-link" href="/everyday/about-plebware/2026/09/17/who-or-what-is-plebware.html">Who or What Is PlebWare?</a> for the meaning behind the name and the wider ecosystem.</p>
-</section>
-<!-- PLEBVOX:END -->
+
 
 <!-- PLEBVOX:START -->
 <section class="pw-section" id="plebmachine" aria-labelledby="plebmachine-heading">
