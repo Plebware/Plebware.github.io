@@ -280,13 +280,13 @@ These commitments are not a claim that we have achieved everything already. They
 
 The philosophy described in this chapter is connected to a number of existing PlebWare articles and project references:
 
-- [Who or What Is PlebWare?](https://plebware.github.io/everyday/about-plebware/2026/09/17/who-or-what-is-plebware/) — explains the distinction between the person and the wider ecosystem.
-- [PlebWare — The World Built Around the Person](https://plebware.github.io/everyday/about-plebware/2026/09/18/plebware-the-world-built-around-the-person/) — explores the human-centred idea at the heart of the project.
-- [PlebWare and Artificial Intelligence](https://plebware.github.io/everyday/about-plebware/2026/09/19/plebware-and-artificial-intelligence/) — explains the relationship between human direction and AI assistance.
-- [What on Earth Is PlebMachine?](https://plebware.github.io/developer/plebmachine/2026/09/01/what-on-earth-is-plebmachine/) — introduces the practical technology environment.
-- [PlebWare Unified Ecosystem — One Philosophy. Twelve Categories. Three Environments.](https://plebware.github.io/everyday/housekeeping/2026/11/24/plebware-unified-ecosystem/) — defines the relationship between PlebWare, PlebMachine and PlebCircle.
-- [PlebWare — Website and Ecosystem Overview](https://plebware.github.io/everyday/about-plebware/2026/11/25/plebware-website-and-ecosystem-overview/) — describes the knowledge library, accessibility and the role of Pleb Circle.
-- [The PlebWare Founding Manifesto](https://plebware.github.io/developer/plebware/2026/06/30/the-plebware-founding-manifesto/) — records the project's history, mission and founding commitments.
+- [Who or What Is PlebWare?](https://plebware.github.io/everyday/about-plebware/2026/09/17/who-or-what-is-plebware.html) — explains the distinction between the person and the wider ecosystem.
+- [PlebWare — The World Built Around the Person](https://plebware.github.io/everyday/about-plebware/2026/09/18/plebware-the-world-built-around-the-person.html) — explores the human-centred idea at the heart of the project.
+- [PlebWare and Artificial Intelligence](https://plebware.github.io/everyday/about-plebware/2026/09/19/plebware-and-artificial-intelligence.html) — explains the relationship between human direction and AI assistance.
+- [What on Earth Is PlebMachine?](https://plebware.github.io/developer/plebmachine/2026/09/01/what-on-earth-is-plebmachine.html) — introduces the practical technology environment.
+- [PlebWare Unified Ecosystem — One Philosophy. Twelve Categories. Three Environments.](https://plebware.github.io/everyday/housekeeping/2026/11/24/plebware-unified-ecosystem.html) — defines the relationship between PlebWare, PlebMachine and PlebCircle.
+- [PlebWare — Website and Ecosystem Overview](https://plebware.github.io/everyday/about-plebware/2026/11/25/plebware-website-and-ecosystem-overview.html) — describes the knowledge library, accessibility and the role of Pleb Circle.
+- [The PlebWare Founding Manifesto](https://plebware.github.io/developer/plebware/2026/06/30/the-plebware-founding-manifesto.html) — records the project's history, mission and founding commitments.
 - [My Transparent AI-Assisted Publishing Workflow](https://plebware.github.io/everyday/housekeeping/2026/11/25/transparent-ai-assisted-publishing-workflow.html) — explains the human-led process behind AI-assisted writing and publication.
 
 <!-- PLEBVOX:END -->
@@ -318,17 +318,17 @@ PlebWare should be a place where technology helps people, knowledge moves betwee
 
 Use these links to return to the introduction or continue to another published chapter. Chapter Twelve will be linked here when it is published.
 
-- [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware/)
-- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son/)
-- [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams/)
-- [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing/)
-- [Chapter Four — The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks/)
-- [Chapter Five — The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction/)
-- [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author/)
-- [Chapter Seven — Faith, Redemption and Purpose](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose/)
-- [Chapter Eight — Jullian and the Importance of Relationships](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships/)
-- [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder/)
-- [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision/)
+- [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html)
+- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son.html)
+- [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams.html)
+- [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing.html)
+- [Chapter Four — The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks.html)
+- [Chapter Five — The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction.html)
+- [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author.html)
+- [Chapter Seven — Faith, Redemption and Purpose](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose.html)
+- [Chapter Eight — Jullian and the Importance of Relationships](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships.html)
+- [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder.html)
+- [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision.html)
 
 <!-- PLEBVOX:END -->
 
