@@ -137,10 +137,10 @@ These are ambitions, not promises that every target is guaranteed. The chapters 
 
 This biographical series will be developed as twelve detailed articles. Each chapter will explore its subject in depth, using Otto's recollections, relevant existing material and careful clarification where the historical record is incomplete.
 
-1. **The Engineer's Son.** — The father, the family library, Popular Mechanics, early experiments and the roots of technical curiosity.
-2. **The Young Man and His Dreams.** — Youth, personality, friendships, entertainment, ambition and the experiences that shaped the young Otto.
-3. **From Railway Engineering to Computing.** — Apprenticeship, electrical work, practical systems thinking and the move into computers and digital technology.
-4. **The Entrepreneur and His Setbacks.** — 0tronix Developments, the early PlebWare idea, PlebWare.com, search visibility and the lessons of running a small business.
+1. [**The Engineer's Son.**](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son/) — The father, the family library, Popular Mechanics, early experiments and the roots of technical curiosity.
+2. [**The Young Man and His Dreams.**](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams/) — Youth, personality, friendships, entertainment, ambition and the experiences that shaped the young Otto.
+3. [**From Railway Engineering to Computing.**](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing/) — Apprenticeship, electrical work, practical systems thinking and the move into computers and digital technology.
+4. [**The Entrepreneur and His Setbacks.**](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks/) — 0tronix Developments, the early PlebWare idea, PlebWare.com, search visibility and the lessons of running a small business.
 5. [**The Losses That Changed His Direction.**](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction/) — Bereavement, the loss of the home, interrupted plans and the personal consequences of difficult decisions.
 6. [**The Many Voices of One Author.**](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author/) — Othello Cody Verrocchio, Dei Scriptor, Captain Gemini, Lazar Mendicant and the creative freedom behind distinct writing identities.
 7. [**Faith, Redemption and Purpose.**](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose/) — A remarkable encounter in Johannesburg around 1998, and the place of faith, obedience and compassion in Otto's life.
