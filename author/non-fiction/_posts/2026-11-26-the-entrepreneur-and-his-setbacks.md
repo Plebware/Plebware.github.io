@@ -29,7 +29,7 @@ This chapter explores the ambitions, ventures, disappointments, and personal dec
 
 Otto had always been attracted to the idea of creating things.
 
-His technical interests had developed through childhood, his father's influence, his railway engineering experience, and his growing understanding of computers. The previous chapter, [From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing/), follows part of that progression.
+His technical interests had developed through childhood, his father's influence, his railway engineering experience, and his growing understanding of computers. The previous chapter, [From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing.html), follows part of that progression.
 
 Eventually, those interests began to point in a different direction.
 
@@ -115,7 +115,7 @@ The technical and creative ambition was there, but the financial structure neede
 
 It was a lesson that would become particularly painful later.
 
-The modern [PlebWare website and ecosystem overview](https://plebware.github.io/everyday/about-plebware/2026/11/25/plebware-website-and-ecosystem-overview/) shows how much the project has since grown beyond its original online home.
+The modern [PlebWare website and ecosystem overview](https://plebware.github.io/everyday/about-plebware/2026/11/25/plebware-website-and-ecosystem-overview.html) shows how much the project has since grown beyond its original online home.
 
 <!-- PLEBVOX:END -->
 
@@ -231,7 +231,7 @@ The domain was lost, but the knowledge and experience accumulated through the pr
 
 These lessons would influence the way Otto approached later projects, particularly his renewed work on PlebWare and the development of PlebMachine.
 
-The later article [Building PlebWare for the Long Term](https://plebware.github.io/everyday/about-plebware/2026/11/22/building-plebware-for-the-long-term/) explores the importance of sustainability, reliability, and disciplined development in the modern project.
+The later article [Building PlebWare for the Long Term](https://plebware.github.io/everyday/about-plebware/2026/11/22/building-plebware-for-the-long-term.html) explores the importance of sustainability, reliability, and disciplined development in the modern project.
 
 <!-- PLEBVOX:END -->
 
@@ -293,8 +293,8 @@ The following resources provide additional background and context.
 ### 🔑 The PlebWare Idea and Philosophy.
 
 - [The PlebWare Manifesto](https://plebware.github.io/about/manifesto/) — the philosophy and principles behind the ecosystem.
-- [PlebWare — Building for the Long Term](https://plebware.github.io/everyday/about-plebware/2026/11/22/building-plebware-for-the-long-term/) — the importance of sustainability, reliability, and planning.
-- [PlebWare — Website and Ecosystem Overview](https://plebware.github.io/everyday/about-plebware/2026/11/25/plebware-website-and-ecosystem-overview/) — an overview of the modern PlebWare platform.
+- [PlebWare — Building for the Long Term](https://plebware.github.io/everyday/about-plebware/2026/11/22/building-plebware-for-the-long-term.html) — the importance of sustainability, reliability, and planning.
+- [PlebWare — Website and Ecosystem Overview](https://plebware.github.io/everyday/about-plebware/2026/11/25/plebware-website-and-ecosystem-overview.html) — an overview of the modern PlebWare platform.
 
 ### 🖥️ The Technology That Followed.
 
@@ -302,10 +302,10 @@ The following resources provide additional background and context.
 
 ### 📚 Continue Reading the Biography.
 
-1. [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware/).
-2. [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son/).
-3. [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams/).
-4. [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing/).
+1. [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html).
+2. [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son.html).
+3. [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams.html).
+4. [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing.html).
 
 The story continues in **Chapter Five — The Losses That Changed His Direction**.
 
@@ -320,17 +320,17 @@ PlebWare is still being built. The journey is still unfolding.
 
 Use these links to return to the introduction or continue to another published chapter. Chapter Twelve will be linked here when it is published.
 
-- [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware/)
-- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son/)
-- [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams/)
-- [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing/)
-- [Chapter Five — The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction/)
-- [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author/)
-- [Chapter Seven — Faith, Redemption and Purpose](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose/)
-- [Chapter Eight — Jullian and the Importance of Relationships](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships/)
-- [Chapter Nine — The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware/)
-- [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder/)
-- [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision/)
+- [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html)
+- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son.html)
+- [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams.html)
+- [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing.html)
+- [Chapter Five — The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction.html)
+- [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author.html)
+- [Chapter Seven — Faith, Redemption and Purpose](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose.html)
+- [Chapter Eight — Jullian and the Importance of Relationships](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships.html)
+- [Chapter Nine — The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware.html)
+- [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder.html)
+- [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision.html)
 
 <!-- PLEBVOX:END -->
 
