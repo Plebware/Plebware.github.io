@@ -145,7 +145,7 @@ This biographical series will be developed as twelve detailed articles. Each cha
 6. [**The Many Voices of One Author.**](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author/) — Othello Cody Verrocchio, Dei Scriptor, Captain Gemini, Lazar Mendicant and the creative freedom behind distinct writing identities.
 7. [**Faith, Redemption and Purpose.**](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose/) — A remarkable encounter in Johannesburg around 1998, and the place of faith, obedience and compassion in Otto's life.
 8. [**Jullian and the Importance of Relationships.**](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships/) — A friendship that grew through shared faith, companionship, difficult circumstances and years of building a life together.
-9. **The Philosophy Behind PlebWare.** — The human element, the Computing Triangle and the principle that technology must serve humanity.
+9. [**The Philosophy Behind PlebWare.**](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware/) — The human-centred philosophy, the Computing Triangle, accessible knowledge, practical technology and the importance of meaningful human interaction.
 10. **The Persistent Builder.** — PlebWare, PlebMachine, learning, experimentation and the habit of returning to unfinished ideas.
 11. **The 2031 Vision.** — Twenty-one books, 5,800 quality articles, a stable PlebMachine and a sustainable future.
 12. **The Legacy Yet to Be Written.** — What should endure, what should be passed on and what it means to leave something useful behind.
