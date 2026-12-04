@@ -147,7 +147,7 @@ This biographical series will be developed as twelve detailed articles. Each cha
 8. [**Jullian and the Importance of Relationships.**](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships/) — A friendship that grew through shared faith, companionship, difficult circumstances and years of building a life together.
 9. [**The Philosophy Behind PlebWare.**](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware/) — The human-centred philosophy, the Computing Triangle, accessible knowledge, practical technology and the importance of meaningful human interaction.
 10. [**The Persistent Builder.**](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder/) — PlebWare, PlebMachine, learning, experimentation and the habit of returning to unfinished ideas.
-11. **The 2031 Vision.** — Twenty-one books, 5,800 quality articles, a stable PlebMachine and a sustainable future.
+11. [**The 2031 Vision.**](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision/) — Twenty-one books, 5,800 quality articles, a stable PlebMachine, a sustainable future and an accessible legacy Jullian can continue.
 12. **The Legacy Yet to Be Written.** — What should endure, what should be passed on and what it means to leave something useful behind.
 
 The chapters will be published progressively. Each will receive its own article, and this introduction will be updated with direct links as the chapters become available.
