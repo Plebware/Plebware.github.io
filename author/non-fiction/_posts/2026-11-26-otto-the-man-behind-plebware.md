@@ -135,7 +135,7 @@ These are ambitions, not promises that every target is guaranteed. The chapters 
 
 ## 📚 The Twelve Chapters.
 
-This biographical series will be developed as twelve detailed articles. Each chapter will explore its subject in depth, using Otto's recollections, relevant existing material and careful clarification where the historical record is incomplete.
+This biographical series consists of twelve detailed articles. The introduction and Chapters One to Eleven are now published. Chapter Twelve will complete the series, using Otto's recollections, relevant existing material and careful clarification where the historical record is incomplete.
 
 1. [**The Engineer's Son.**](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son/) — The father, the family library, Popular Mechanics, early experiments and the roots of technical curiosity.
 2. [**The Young Man and His Dreams.**](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams/) — Youth, personality, friendships, entertainment, ambition and the experiences that shaped the young Otto.
@@ -148,9 +148,9 @@ This biographical series will be developed as twelve detailed articles. Each cha
 9. [**The Philosophy Behind PlebWare.**](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware/) — The human-centred philosophy, the Computing Triangle, accessible knowledge, practical technology and the importance of meaningful human interaction.
 10. [**The Persistent Builder.**](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder/) — PlebWare, PlebMachine, learning, experimentation and the habit of returning to unfinished ideas.
 11. [**The 2031 Vision.**](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision/) — Twenty-one books, 5,800 quality articles, a stable PlebMachine, a sustainable future and an accessible legacy Jullian can continue.
-12. **The Legacy Yet to Be Written.** — What should endure, what should be passed on and what it means to leave something useful behind.
+12. **The Legacy Yet to Be Written.** *(Forthcoming.)* — What should endure, what should be passed on and what it means to leave something useful behind.
 
-The chapters will be published progressively. Each will receive its own article, and this introduction will be updated with direct links as the chapters become available.
+The introduction is the central contents page for the series. Chapters One to Eleven are linked above; Chapter Twelve will receive its direct link as soon as that final article is published.
 
 <!-- PLEBVOX:END -->
 
