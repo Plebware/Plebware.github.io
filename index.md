@@ -129,7 +129,7 @@ description: "PlebWare is an independent publishing and learning hub for practic
   <div class="pw-section-head"><div><p class="pw-eyebrow">The story behind the project.</p><h2 id="about-plebware-heading">About PlebWare.</h2></div></div>
   <p class="pw-section-intro">PlebWare is an independent publishing and learning hub maintained by Otto Brinkmeier and Jullian “Juelz” De Villiers. It brings together practical knowledge, learning, research, writing, technology and creative work. Its guiding belief is simple: technology must serve humanity, and convenience is the purpose.</p>
   <div class="pw-feature-grid">
-    <a class="pw-feature" href="/author/non-fiction/2026/11/26/otto-the-man-behind-plebware/" style="grid-column: 1 / -1;">
+    <a class="pw-feature" href="/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html" style="grid-column: 1 / -1;">
       <div class="pw-feature-copy">
         <p class="pw-eyebrow">👤 Meet the person behind the project.</p>
         <h3>Otto: The Man Behind PlebWare.</h3>
