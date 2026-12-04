@@ -249,10 +249,10 @@ And while many chapters of our lives have already been written, this friendship 
 
 The story of Jullian and my own journey is connected to the wider history and philosophy of PlebWare. These articles provide additional background:
 
-- [Otto — The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware/) — the biographical series introduction and an overview of the experiences behind the work.
+- [Otto — The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html) — the biographical series introduction and an overview of the experiences behind the work.
 - [The PlebWare Manifesto](https://plebware.github.io/about/manifesto/) — the history of Plebware's human element, including Jullian's place in the journey from 2006.
-- [From Plebware to PlebWare](https://plebware.github.io/everyday/about-plebware/2026/10/17/from-plebware-to-plebware/) — how the original human-centred idea developed into the modern ecosystem.
-- [PlebWare Reborn — A New Online Home](https://plebware.github.io/everyday/news/2026/10/17/plebware-reborn-online-base/) — the return of PlebWare through a new online publishing home.
+- [From Plebware to PlebWare](https://plebware.github.io/everyday/about-plebware/2026/10/17/from-plebware-to-plebware.html) — how the original human-centred idea developed into the modern ecosystem.
+- [PlebWare Reborn — A New Online Home](https://plebware.github.io/everyday/news/2026/10/17/plebware-reborn-online-base.html) — the return of PlebWare through a new online publishing home.
 
 <!-- PLEBVOX:END -->
 
@@ -263,17 +263,17 @@ The story of Jullian and my own journey is connected to the wider history and ph
 
 Use these links to return to the introduction or continue to another published chapter. Chapter Twelve will be linked here when it is published.
 
-- [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware/)
-- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son/)
-- [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams/)
-- [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing/)
-- [Chapter Four — The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks/)
-- [Chapter Five — The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction/)
-- [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author/)
-- [Chapter Seven — Faith, Redemption and Purpose](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose/)
-- [Chapter Nine — The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware/)
-- [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder/)
-- [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision/)
+- [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html)
+- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son.html)
+- [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams.html)
+- [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing.html)
+- [Chapter Four — The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks.html)
+- [Chapter Five — The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction.html)
+- [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author.html)
+- [Chapter Seven — Faith, Redemption and Purpose](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose.html)
+- [Chapter Nine — The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware.html)
+- [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder.html)
+- [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision.html)
 
 <!-- PLEBVOX:END -->
 
