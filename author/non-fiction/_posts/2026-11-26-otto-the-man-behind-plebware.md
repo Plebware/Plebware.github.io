@@ -41,7 +41,7 @@ Understanding that history helps explain why PlebWare looks beyond technology fo
 
 The articles in this series will examine both the work and the experiences that shaped it. They will distinguish between what Otto remembers, what existing records support and what may reasonably be interpreted from the events. Where a detail is uncertain, it should remain identified as uncertain rather than being turned into a convenient certainty.
 
-For readers who would like to explore the wider philosophy behind the project, [Who or What Is PlebWare?](https://plebware.github.io/everyday/about-plebware/2026/09/17/who-or-what-is-plebware/) explains the human-centred idea at its heart, while the [PlebWare Founding Manifesto](https://plebware.github.io/developer/plebware/2026/06/30/the-plebware-founding-manifesto/) records the project's history, principles and mission.
+For readers who would like to explore the wider philosophy behind the project, [Who or What Is PlebWare?](https://plebware.github.io/everyday/about-plebware/2026/09/17/who-or-what-is-plebware.html) explains the human-centred idea at its heart, while the [PlebWare Founding Manifesto](https://plebware.github.io/developer/plebware/2026/06/30/the-plebware-founding-manifesto.html) records the project's history, principles and mission.
 
 <!-- PLEBVOX:END -->
 
@@ -57,7 +57,7 @@ That curiosity was practical as well as imaginative. He experimented whenever he
 
 Those early experiences were followed by railway apprenticeship and working life, where technical curiosity met formal training, real equipment and practical responsibility.
 
-Read [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son/) for the full story of these beginnings.
+Read [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son.html) for the full story of these beginnings.
 
 <!-- PLEBVOX:END -->
 
@@ -137,17 +137,17 @@ These are ambitions, not promises that every target is guaranteed. The chapters 
 
 This biographical series consists of twelve detailed articles. The introduction and Chapters One to Eleven are now published. Chapter Twelve will complete the series, using Otto's recollections, relevant existing material and careful clarification where the historical record is incomplete.
 
-1. [**The Engineer's Son.**](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son/) — The father, the family library, Popular Mechanics, early experiments and the roots of technical curiosity.
-2. [**The Young Man and His Dreams.**](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams/) — Youth, personality, friendships, entertainment, ambition and the experiences that shaped the young Otto.
-3. [**From Railway Engineering to Computing.**](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing/) — Apprenticeship, electrical work, practical systems thinking and the move into computers and digital technology.
-4. [**The Entrepreneur and His Setbacks.**](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks/) — 0tronix Developments, the early PlebWare idea, PlebWare.com, search visibility and the lessons of running a small business.
-5. [**The Losses That Changed His Direction.**](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction/) — Bereavement, the loss of the home, interrupted plans and the personal consequences of difficult decisions.
-6. [**The Many Voices of One Author.**](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author/) — Othello Cody Verrocchio, Dei Scriptor, Captain Gemini, Lazar Mendicant and the creative freedom behind distinct writing identities.
-7. [**Faith, Redemption and Purpose.**](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose/) — A remarkable encounter in Johannesburg around 1998, and the place of faith, obedience and compassion in Otto's life.
-8. [**Jullian and the Importance of Relationships.**](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships/) — A friendship that grew through shared faith, companionship, difficult circumstances and years of building a life together.
-9. [**The Philosophy Behind PlebWare.**](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware/) — The human-centred philosophy, the Computing Triangle, accessible knowledge, practical technology and the importance of meaningful human interaction.
-10. [**The Persistent Builder.**](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder/) — PlebWare, PlebMachine, learning, experimentation and the habit of returning to unfinished ideas.
-11. [**The 2031 Vision.**](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision/) — Twenty-one books, 5,800 quality articles, a stable PlebMachine, a sustainable future and an accessible legacy Jullian can continue.
+1. [**The Engineer's Son.**](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son.html) — The father, the family library, Popular Mechanics, early experiments and the roots of technical curiosity.
+2. [**The Young Man and His Dreams.**](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams.html) — Youth, personality, friendships, entertainment, ambition and the experiences that shaped the young Otto.
+3. [**From Railway Engineering to Computing.**](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing.html) — Apprenticeship, electrical work, practical systems thinking and the move into computers and digital technology.
+4. [**The Entrepreneur and His Setbacks.**](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks.html) — 0tronix Developments, the early PlebWare idea, PlebWare.com, search visibility and the lessons of running a small business.
+5. [**The Losses That Changed His Direction.**](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction.html) — Bereavement, the loss of the home, interrupted plans and the personal consequences of difficult decisions.
+6. [**The Many Voices of One Author.**](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author.html) — Othello Cody Verrocchio, Dei Scriptor, Captain Gemini, Lazar Mendicant and the creative freedom behind distinct writing identities.
+7. [**Faith, Redemption and Purpose.**](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose.html) — A remarkable encounter in Johannesburg around 1998, and the place of faith, obedience and compassion in Otto's life.
+8. [**Jullian and the Importance of Relationships.**](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships.html) — A friendship that grew through shared faith, companionship, difficult circumstances and years of building a life together.
+9. [**The Philosophy Behind PlebWare.**](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware.html) — The human-centred philosophy, the Computing Triangle, accessible knowledge, practical technology and the importance of meaningful human interaction.
+10. [**The Persistent Builder.**](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder.html) — PlebWare, PlebMachine, learning, experimentation and the habit of returning to unfinished ideas.
+11. [**The 2031 Vision.**](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision.html) — Twenty-one books, 5,800 quality articles, a stable PlebMachine, a sustainable future and an accessible legacy Jullian can continue.
 12. **The Legacy Yet to Be Written.** *(Forthcoming.)* — What should endure, what should be passed on and what it means to leave something useful behind.
 
 The introduction is the central contents page for the series. Chapters One to Eleven are linked above; Chapter Twelve will receive its direct link as soon as that final article is published.
@@ -160,15 +160,15 @@ The introduction is the central contents page for the series. Chapters One to El
 
 The story has already appeared in pieces across PlebWare. These existing articles provide useful starting points while the new series is being developed:
 
-- [A Life in the Making](https://plebware.github.io/author/non-fiction/2026/11/19/a-life-in-the-making/) — a broader personal timeline covering childhood, practical projects, railway work, business and later developments.
-- [The Man Behind the Many Paths](https://plebware.github.io/everyday/about-plebware/2026/10/24/the-man-behind-the-many-paths/) — an overview of Otto's varied interests, technical background and creative work.
-- [Otto's Technical Autobiography](https://plebware.github.io/author/development-journals/2026/10/19/ottos-technical-autobiography/) — remembered projects and practical experiments from different stages of life.
-- [Teenage Dreams! — Before the Idea, It Was There](https://plebware.github.io/everyday/news/2026/09/11/before-idea-it-was-there/) — a closer look at the VIC-20, Microsoft BASIC and the young Otto's first computer-programming ambitions.
-- [From Railways to Linux](https://plebware.github.io/everyday/news/2026/06/10/from-railways-to-linux/) — how practical railway experience later informed Otto's approach to computers and Linux.
-- [Who or What Is PlebWare?](https://plebware.github.io/everyday/about-plebware/2026/09/17/who-or-what-is-plebware/) — the philosophy that places the human being at the centre of the technology.
-- [The PlebWare Founding Manifesto](https://plebware.github.io/developer/plebware/2026/06/30/the-plebware-founding-manifesto/) — the history, principles, mission and vision behind the project.
-- [The Human Behind the Machine](https://plebware.github.io/author/authors-desk/2026/10/26/the-human-behind-the-machine/) — reflections on writing, faith, technology and artificial intelligence.
-- [Otto Brinkmeier — The Persistent Builder](https://plebware.github.io/ai-helpers/ai-perspectives/2026/10/14/otto-brinkmeier-the-persistent-builder/) — an AI-generated perspective that offers a different view of the person behind the projects.
+- [A Life in the Making](https://plebware.github.io/author/non-fiction/2026/11/19/a-life-in-the-making.html) — a broader personal timeline covering childhood, practical projects, railway work, business and later developments.
+- [The Man Behind the Many Paths](https://plebware.github.io/everyday/about-plebware/2026/10/24/the-man-behind-the-many-paths.html) — an overview of Otto's varied interests, technical background and creative work.
+- [Otto's Technical Autobiography](https://plebware.github.io/author/development-journals/2026/10/19/ottos-technical-autobiography.html) — remembered projects and practical experiments from different stages of life.
+- [Teenage Dreams! — Before the Idea, It Was There](https://plebware.github.io/everyday/news/2026/09/11/before-idea-it-was-there.html) — a closer look at the VIC-20, Microsoft BASIC and the young Otto's first computer-programming ambitions.
+- [From Railways to Linux](https://plebware.github.io/everyday/news/2026/06/10/from-railways-to-linux.html) — how practical railway experience later informed Otto's approach to computers and Linux.
+- [Who or What Is PlebWare?](https://plebware.github.io/everyday/about-plebware/2026/09/17/who-or-what-is-plebware.html) — the philosophy that places the human being at the centre of the technology.
+- [The PlebWare Founding Manifesto](https://plebware.github.io/developer/plebware/2026/06/30/the-plebware-founding-manifesto.html) — the history, principles, mission and vision behind the project.
+- [The Human Behind the Machine](https://plebware.github.io/author/authors-desk/2026/10/26/the-human-behind-the-machine.html) — reflections on writing, faith, technology and artificial intelligence.
+- [Otto Brinkmeier — The Persistent Builder](https://plebware.github.io/ai-helpers/ai-perspectives/2026/10/14/otto-brinkmeier-the-persistent-builder.html) — an AI-generated perspective that offers a different view of the person behind the projects.
 
 <!-- PLEBVOX:END -->
 
