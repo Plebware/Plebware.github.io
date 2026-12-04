@@ -319,7 +319,7 @@ What a wonderful promise!
 
 ## **🌹 10. An Original Poem — The Work Is Not Yet Done.**
 
-\`\`\`
+```
 When weary hands begin to fall,
 And shadows seem to hide it all,
 Remember He who called your name,
@@ -344,7 +344,7 @@ And when at last your race is done,
 Your eyes shall rest upon the Son.
 The work of grace, complete and true,
 Will reveal what God has done in you.
-\`\`\`
+```
 
 <!-- PLEBVOX:END -->
 
@@ -412,9 +412,17 @@ _Prepared with ChatGPT and in gratitude to the guidance of the Holy Spirit._
 
 ---
 
+## **📚 Related PlebWare Reading.**
+
+- [Faithfulness Is a Daily Walk.](https://plebware.github.io/author/devotions/2026/11/05/faithfulness-in-the-small-things.html) — exploring faithfulness in ordinary responsibilities.
+- [When We Fail to Be Faithful.](https://plebware.github.io/author/devotions/2026/11/11/when-we-fail-to-be-faithful.html) — recognising setbacks and returning to our calling.
+- [The Second Start — A New Morning, A New Beginning.](https://plebware.github.io/author/devotions/2026/10/30/the-second-start.html) — encouragement when we need to begin again.
+
+---
+
 ## **💬 WhatsApp Copy-and-Paste Version.**
 
-\`\`\`
+```
 *🕊️ FINISH WHAT YOU HAVE STARTED! 🕊️*
 
 *🙏 A Daily Christian Devotion on Perseverance and Faithfulness.*
@@ -740,7 +748,18 @@ _Truth Revealed by Blood and Fire._
 _Prepared with ChatGPT and in gratitude to the guidance of the Holy Spirit._
 
 *PLEBWARE — Technology should remain connected to humanity.*
-\`\`\`
+
+*📚 RELATED PLEBWARE READING.*
+
+Faithfulness Is a Daily Walk:
+https://plebware.github.io/author/devotions/2026/11/05/faithfulness-in-the-small-things.html
+
+When We Fail to Be Faithful:
+https://plebware.github.io/author/devotions/2026/11/11/when-we-fail-to-be-faithful.html
+
+The Second Start:
+https://plebware.github.io/author/devotions/2026/10/30/the-second-start.html
+```
 
 <!-- SPACE -->
 
