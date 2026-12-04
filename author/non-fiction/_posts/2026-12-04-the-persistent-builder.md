@@ -37,7 +37,7 @@ The PlebWare idea emerged around 2006 and developed into a more formal project b
 
 There were successes along the way, but there were also setbacks, financial pressures and decisions that I would approach differently today. 0tronix eventually closed in 2010. The PlebWare idea, however, continued.
 
-The earlier chapters, [The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks/) and [The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction/), explain some of the events that shaped that journey.
+The earlier chapters, [The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks.html) and [The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction.html), explain some of the events that shaped that journey.
 
 What I learned is that persistence does not mean repeating the same approach regardless of the result. It means keeping sight of the purpose while being prepared to change the method.
 
@@ -57,7 +57,7 @@ Professional disappointment and changing circumstances contributed to a long per
 
 Looking back, I can see that a project can remain part of your thinking even when you are not actively working on it. I had not solved the problem, and I had not completed the project. But I had not lost the underlying idea either.
 
-The history is documented in [PlebMachine: A Decade in the Making](https://plebware.github.io/developer/plebmachine/2026/08/17/plebmachine-history/), which records how an idea born in 2016 eventually found a new direction.
+The history is documented in [PlebMachine: A Decade in the Making](https://plebware.github.io/developer/plebmachine/2026/08/17/plebmachine-history.html), which records how an idea born in 2016 eventually found a new direction.
 
 <!-- PLEBVOX:END -->
 
@@ -111,7 +111,7 @@ The result became a growing knowledge library covering practical life, writing, 
 
 The work also became connected to two other environments: PlebMachine, for tools and productivity, and PlebCircle, for people and participation.
 
-The three are different, but they belong to the same wider idea. The [PlebWare Unified Ecosystem](https://plebware.github.io/everyday/housekeeping/2026/11/24/plebware-unified-ecosystem/) explains that relationship.
+The three are different, but they belong to the same wider idea. The [PlebWare Unified Ecosystem](https://plebware.github.io/everyday/housekeeping/2026/11/24/plebware-unified-ecosystem.html) explains that relationship.
 
 <!-- PLEBVOX:END -->
 
@@ -131,7 +131,7 @@ I have tested the developing approach on Debian-based systems, including MX Linu
 
 There is still development to do. I want a stable and dependable foundation before adding more. A small number of carefully chosen improvements is worth more than a long list of features that create new problems.
 
-The road from railway engineering to Linux is also part of this story. My earlier experience with practical equipment, diagnosis and troubleshooting continues to influence the way I approach computers. The article [From Railways to Linux](https://plebware.github.io/everyday/news/2026/06/10/from-railways-to-linux/) explores that connection.
+The road from railway engineering to Linux is also part of this story. My earlier experience with practical equipment, diagnosis and troubleshooting continues to influence the way I approach computers. The article [From Railways to Linux](https://plebware.github.io/everyday/news/2026/06/10/from-railways-to-linux.html) explores that connection.
 
 <!-- PLEBVOX:END -->
 
@@ -185,7 +185,7 @@ Accessibility is part of that discipline. Written material should be understanda
 
 The same applies to the community side of PlebWare. A platform should not simply publish information and expect people to remain silent observers. It should make room for questions, feedback and participation.
 
-These ideas are explored further in [The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware/).
+These ideas are explored further in [The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware.html).
 
 <!-- PLEBVOX:END -->
 
@@ -217,7 +217,7 @@ I would rather see PlebWare help millions of people while providing me with a mo
 
 I want people to find useful information, learn new skills, discover creative opportunities and make better use of the technology they already have. I want PlebMachine to make computing more manageable, and I want PlebCircle to give people a place to communicate and contribute.
 
-The long-term strategy is discussed in [Building PlebWare for the Long Term](https://plebware.github.io/everyday/about-plebware/2026/11/22/building-plebware-for-the-long-term/). It is a reminder that a worthwhile project must be built for reliability and continuity, not simply for a burst of activity.
+The long-term strategy is discussed in [Building PlebWare for the Long Term](https://plebware.github.io/everyday/about-plebware/2026/11/22/building-plebware-for-the-long-term.html). It is a reminder that a worthwhile project must be built for reliability and continuity, not simply for a burst of activity.
 
 <!-- PLEBVOX:END -->
 
@@ -239,14 +239,14 @@ The persistence behind these projects is not a claim that I have overcome every 
 
 ## 🔗 Related PlebWare Reading.
 
-- [The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks/) — the early business journey and the lessons learned.
-- [The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction/) — the personal and financial setbacks that changed the course of the work.
-- [The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware/) — the principles connecting knowledge, tools and people.
-- [PlebMachine: A Decade in the Making](https://plebware.github.io/developer/plebmachine/2026/08/17/plebmachine-history/) — the idea that began in 2016 and returned in a new form.
-- [The Road to PlebMachine and PlebWare](https://plebware.github.io/everyday/field-reports/2026/09/05/the-road-to-plebmachine-plebware-fifth-day-of-spring/) — a field report on the history and development journey.
-- [From Railways to Linux](https://plebware.github.io/everyday/news/2026/06/10/from-railways-to-linux/) — the practical technical experience behind the later work.
-- [Building PlebWare for the Long Term](https://plebware.github.io/everyday/about-plebware/2026/11/22/building-plebware-for-the-long-term/) — planning for reliability and sustainability.
-- [PlebWare Unified Ecosystem — One Philosophy. Twelve Categories. Three Environments.](https://plebware.github.io/everyday/housekeeping/2026/11/24/plebware-unified-ecosystem/) — how PlebWare, PlebMachine and PlebCircle fit together.
+- [The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks.html) — the early business journey and the lessons learned.
+- [The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction.html) — the personal and financial setbacks that changed the course of the work.
+- [The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware.html) — the principles connecting knowledge, tools and people.
+- [PlebMachine: A Decade in the Making](https://plebware.github.io/developer/plebmachine/2026/08/17/plebmachine-history.html) — the idea that began in 2016 and returned in a new form.
+- [The Road to PlebMachine and PlebWare](https://plebware.github.io/everyday/field-reports/2026/09/05/the-road-to-plebmachine-plebware-fifth-day-of-spring.html) — a field report on the history and development journey.
+- [From Railways to Linux](https://plebware.github.io/everyday/news/2026/06/10/from-railways-to-linux.html) — the practical technical experience behind the later work.
+- [Building PlebWare for the Long Term](https://plebware.github.io/everyday/about-plebware/2026/11/22/building-plebware-for-the-long-term.html) — planning for reliability and sustainability.
+- [PlebWare Unified Ecosystem — One Philosophy. Twelve Categories. Three Environments.](https://plebware.github.io/everyday/housekeeping/2026/11/24/plebware-unified-ecosystem.html) — how PlebWare, PlebMachine and PlebCircle fit together.
 
 <!-- PLEBVOX:END -->
 
@@ -275,17 +275,17 @@ PlebWare is still a work in progress. So am I.
 
 Use these links to return to the introduction or continue to another published chapter. Chapter Twelve will be linked here when it is published.
 
-- [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware/)
-- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son/)
-- [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams/)
-- [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing/)
-- [Chapter Four — The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks/)
-- [Chapter Five — The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction/)
-- [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author/)
-- [Chapter Seven — Faith, Redemption and Purpose](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose/)
-- [Chapter Eight — Jullian and the Importance of Relationships](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships/)
-- [Chapter Nine — The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware/)
-- [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision/)
+- [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html)
+- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son.html)
+- [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams.html)
+- [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing.html)
+- [Chapter Four — The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks.html)
+- [Chapter Five — The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction.html)
+- [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author.html)
+- [Chapter Seven — Faith, Redemption and Purpose](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose.html)
+- [Chapter Eight — Jullian and the Importance of Relationships](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships.html)
+- [Chapter Nine — The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware.html)
+- [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision.html)
 
 <!-- PLEBVOX:END -->
 
