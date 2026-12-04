@@ -272,11 +272,10 @@ The story will be expanded and corrected as memories are revisited. Its purpose 
 
 ## 📚 Biography — Return to the Introduction or Explore Any Chapter.
 
-Use this navigation list to move directly between the introduction and all eleven published chapters. Chapter Twelve will be linked here when it is published.
+Use these links to return to the introduction or continue to another published chapter. Chapter Twelve will be linked here when it is published.
 
 - [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware/)
 - [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son/)
-- [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams/)
 - [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing/)
 - [Chapter Four — The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks/)
 - [Chapter Five — The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction/)
