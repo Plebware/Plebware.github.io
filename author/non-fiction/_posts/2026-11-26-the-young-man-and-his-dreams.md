@@ -105,7 +105,7 @@ The world of computers offered another kind of workshop: one where ideas could b
 
 I was beginning to imagine myself working in that world.
 
-For a more detailed account of those early computer experiences, see [Teenage Dreams! — Before the Idea, It Was There](https://plebware.github.io/everyday/news/2026/09/11/before-idea-it-was-there/). That article explores the VIC-20, Microsoft BASIC and the programming ideas that stayed with me.
+For a more detailed account of those early computer experiences, see [Teenage Dreams! — Before the Idea, It Was There](https://plebware.github.io/everyday/news/2026/09/11/before-idea-it-was-there.html). That article explores the VIC-20, Microsoft BASIC and the programming ideas that stayed with me.
 
 <!-- PLEBVOX:END -->
 
@@ -217,7 +217,7 @@ The influence of my father. The curiosity of childhood. The attraction of electr
 
 🚀 The young man had a dream. The road towards it, however, would not be a straight one.
 
-For a wider view of how those different interests later developed, read [The Man Behind the Many Paths](https://plebware.github.io/everyday/about-plebware/2026/10/24/the-man-behind-the-many-paths/).
+For a wider view of how those different interests later developed, read [The Man Behind the Many Paths](https://plebware.github.io/everyday/about-plebware/2026/10/24/the-man-behind-the-many-paths.html).
 
 <!-- PLEBVOX:END -->
 
@@ -235,7 +235,7 @@ My railway apprenticeship and the work that followed would become an important p
 
 It was where technical knowledge would increasingly meet practical responsibility, real equipment and the demands of working life.
 
-The article [From Railways to Linux](https://plebware.github.io/everyday/news/2026/06/10/from-railways-to-linux/) provides another perspective on how those practical engineering principles later informed my approach to computers and Linux.
+The article [From Railways to Linux](https://plebware.github.io/everyday/news/2026/06/10/from-railways-to-linux.html) provides another perspective on how those practical engineering principles later informed my approach to computers and Linux.
 
 The next chapter in this biography will explore that transition in greater depth: **from railway engineering to computing**, and how the experiences of those years helped shape the technical abilities and interests that would later find expression in my own projects.
 
@@ -251,17 +251,17 @@ The dream was taking shape. Now life would begin testing it.
 
 The following articles explore other parts of this journey across PlebWare:
 
-- [A Life in the Making](https://plebware.github.io/author/non-fiction/2026/11/19/a-life-in-the-making/) — a broader personal timeline, including early interests, working life and the development of the computer dream.
-- [Teenage Dreams! — Before the Idea, It Was There](https://plebware.github.io/everyday/news/2026/09/11/before-idea-it-was-there/) — the VIC-20, Microsoft BASIC and the first programming ambitions.
-- [The Man Behind the Many Paths](https://plebware.github.io/everyday/about-plebware/2026/10/24/the-man-behind-the-many-paths/) — an overview of the interests and experiences that later converged in PlebWare.
-- [Otto's Technical Autobiography](https://plebware.github.io/author/development-journals/2026/10/19/ottos-technical-autobiography/) — practical experiments and projects across different stages of life.
-- [From Railways to Linux](https://plebware.github.io/everyday/news/2026/06/10/from-railways-to-linux/) — the connection between railway engineering and later computer work.
+- [A Life in the Making](https://plebware.github.io/author/non-fiction/2026/11/19/a-life-in-the-making.html) — a broader personal timeline, including early interests, working life and the development of the computer dream.
+- [Teenage Dreams! — Before the Idea, It Was There](https://plebware.github.io/everyday/news/2026/09/11/before-idea-it-was-there.html) — the VIC-20, Microsoft BASIC and the first programming ambitions.
+- [The Man Behind the Many Paths](https://plebware.github.io/everyday/about-plebware/2026/10/24/the-man-behind-the-many-paths.html) — an overview of the interests and experiences that later converged in PlebWare.
+- [Otto's Technical Autobiography](https://plebware.github.io/author/development-journals/2026/10/19/ottos-technical-autobiography.html) — practical experiments and projects across different stages of life.
+- [From Railways to Linux](https://plebware.github.io/everyday/news/2026/06/10/from-railways-to-linux.html) — the connection between railway engineering and later computer work.
 
 ## 📚 Part of the Biography Series.
 
-This article forms part of [Otto — The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware/), a developing biographical series exploring the experiences, influences, setbacks, beliefs and ambitions behind the person who built PlebWare.
+This article forms part of [Otto — The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html), a developing biographical series exploring the experiences, influences, setbacks, beliefs and ambitions behind the person who built PlebWare.
 
-You can also read [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son/) for the early influences behind my technical curiosity.
+You can also read [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son.html) for the early influences behind my technical curiosity.
 
 The story will be expanded and corrected as memories are revisited. Its purpose is to preserve the person behind the projects, honestly and in his own voice.
 
@@ -274,17 +274,17 @@ The story will be expanded and corrected as memories are revisited. Its purpose 
 
 Use these links to return to the introduction or continue to another published chapter. Chapter Twelve will be linked here when it is published.
 
-- [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware/)
-- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son/)
-- [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing/)
-- [Chapter Four — The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks/)
-- [Chapter Five — The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction/)
-- [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author/)
-- [Chapter Seven — Faith, Redemption and Purpose](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose/)
-- [Chapter Eight — Jullian and the Importance of Relationships](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships/)
-- [Chapter Nine — The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware/)
-- [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder/)
-- [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision/)
+- [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html)
+- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son.html)
+- [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing.html)
+- [Chapter Four — The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks.html)
+- [Chapter Five — The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction.html)
+- [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author.html)
+- [Chapter Seven — Faith, Redemption and Purpose](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose.html)
+- [Chapter Eight — Jullian and the Importance of Relationships](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships.html)
+- [Chapter Nine — The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware.html)
+- [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder.html)
+- [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision.html)
 
 <!-- PLEBVOX:END -->
 
