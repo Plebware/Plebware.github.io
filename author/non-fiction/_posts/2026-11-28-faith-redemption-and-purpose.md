@@ -41,7 +41,7 @@ As I grew older, my understanding of faith developed. During my railway working 
 
 Looking back, I can recognise that my relationship with Christ developed through different stages of my life. The encounter I am about to describe became one of the experiences that confirmed the importance of listening and responding when I felt the Holy Spirit prompting me.
 
-For more of the earlier milestones in my spiritual journey, see [When Gratitude Leaves Us Speechless — A Journey of Grace](https://plebware.github.io/author/devotions/2026/10/31/when-gratitude-leaves-us-speechless/).
+For more of the earlier milestones in my spiritual journey, see [When Gratitude Leaves Us Speechless — A Journey of Grace](https://plebware.github.io/author/devotions/2026/10/31/when-gratitude-leaves-us-speechless.html).
 
 <!-- PLEBVOX:END -->
 
@@ -209,7 +209,7 @@ It helped reinforce my understanding that faith should not remain something we k
 
 Years later, another experience would lead me towards Christian writing and the creation of short devotions.
 
-That was a different chapter in my life, with its own circumstances and its own calling. While I was working as a shop driver and buyer, periods of waiting in a parked vehicle became the setting for a later prompting to write short devotions and encourage people. That story is told in [From Bored to God's Journalist](https://plebware.github.io/author/comics/2026/08/06/from-bored-to-gods-journalist/).
+That was a different chapter in my life, with its own circumstances and its own calling. While I was working as a shop driver and buyer, periods of waiting in a parked vehicle became the setting for a later prompting to write short devotions and encourage people. That story is told in [From Bored to God's Journalist](https://plebware.github.io/author/comics/2026/08/06/from-bored-to-gods-journalist.html).
 
 The circumstances were different, but I can see a connection between the two experiences.
 
@@ -266,17 +266,17 @@ Perhaps the greatest lesson I took from that morning was this:
 
 Use these links to return to the introduction or continue to another published chapter. Chapter Twelve will be linked here when it is published.
 
-- [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware/)
-- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son/)
-- [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams/)
-- [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing/)
-- [Chapter Four — The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks/)
-- [Chapter Five — The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction/)
-- [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author/)
-- [Chapter Eight — Jullian and the Importance of Relationships](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships/)
-- [Chapter Nine — The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware/)
-- [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder/)
-- [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision/)
+- [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html)
+- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son.html)
+- [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams.html)
+- [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing.html)
+- [Chapter Four — The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks.html)
+- [Chapter Five — The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction.html)
+- [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author.html)
+- [Chapter Eight — Jullian and the Importance of Relationships](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships.html)
+- [Chapter Nine — The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware.html)
+- [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder.html)
+- [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision.html)
 
 <!-- PLEBVOX:END -->
 
