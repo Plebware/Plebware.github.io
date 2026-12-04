@@ -115,7 +115,7 @@ A small mistake in an instruction could produce an unexpected outcome. A correct
 
 For someone who enjoyed understanding how things worked, this opened another door.
 
-The VIC-20 experience is explored further in the earlier article, [Teenage Dreams! — Before the Idea, It Was There](https://plebware.github.io/everyday/news/2026/09/11/before-idea-it-was-there/).
+The VIC-20 experience is explored further in the earlier article, [Teenage Dreams! — Before the Idea, It Was There](https://plebware.github.io/everyday/news/2026/09/11/before-idea-it-was-there.html).
 
 The important point is that Otto's interest in computing did not suddenly appear when Linux became popular or when the internet made software development more accessible. The curiosity had been there for decades.
 
@@ -187,13 +187,13 @@ It is the story of ambition meeting reality, of lessons learned through mistakes
 
 This chapter is part of the continuing story of the person behind PlebWare.
 
-- [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware/)
-- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son/)
-- [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams/)
-- [From Railways to Linux](https://plebware.github.io/everyday/news/2026/06/10/from-railways-to-linux/)
-- [Otto's Technical Autobiography](https://plebware.github.io/author/development-journals/2026/10/19/ottos-technical-autobiography/)
-- [The Man Behind the Many Paths](https://plebware.github.io/everyday/about-plebware/2026/10/24/the-man-behind-the-many-paths/)
-- [Who or What Is PlebWare?](https://plebware.github.io/everyday/about-plebware/2026/09/17/who-or-what-is-plebware/)
+- [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html)
+- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son.html)
+- [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams.html)
+- [From Railways to Linux](https://plebware.github.io/everyday/news/2026/06/10/from-railways-to-linux.html)
+- [Otto's Technical Autobiography](https://plebware.github.io/author/development-journals/2026/10/19/ottos-technical-autobiography.html)
+- [The Man Behind the Many Paths](https://plebware.github.io/everyday/about-plebware/2026/10/24/the-man-behind-the-many-paths.html)
+- [Who or What Is PlebWare?](https://plebware.github.io/everyday/about-plebware/2026/09/17/who-or-what-is-plebware.html)
 
 <!-- PLEBVOX:END -->
 
@@ -204,17 +204,17 @@ This chapter is part of the continuing story of the person behind PlebWare.
 
 Use these links to return to the introduction or continue to another published chapter. Chapter Twelve will be linked here when it is published.
 
-- [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware/)
-- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son/)
-- [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams/)
-- [Chapter Four — The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks/)
-- [Chapter Five — The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction/)
-- [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author/)
-- [Chapter Seven — Faith, Redemption and Purpose](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose/)
-- [Chapter Eight — Jullian and the Importance of Relationships](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships/)
-- [Chapter Nine — The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware/)
-- [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder/)
-- [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision/)
+- [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html)
+- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son.html)
+- [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams.html)
+- [Chapter Four — The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks.html)
+- [Chapter Five — The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction.html)
+- [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author.html)
+- [Chapter Seven — Faith, Redemption and Purpose](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose.html)
+- [Chapter Eight — Jullian and the Importance of Relationships](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships.html)
+- [Chapter Nine — The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware.html)
+- [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder.html)
+- [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision.html)
 
 <!-- PLEBVOX:END -->
 
