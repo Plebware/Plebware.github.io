@@ -75,6 +75,8 @@ Over time, his social confidence and approach to relationships changed. Today he
 
 This series will not pretend that every stage was carefully planned. Some opportunities were pursued; others were missed. Some projects succeeded; others were interrupted by circumstances, limited resources or decisions made without enough information.
 
+Continue with [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams.html), which explores the young Otto's ambitions and interests, and [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing.html), which follows his working life and technical development.
+
 <!-- PLEBVOX:END -->
 
 <!-- PLEBVOX:START -->
@@ -89,7 +91,7 @@ The PlebWare idea followed a different path. The concept emerged in 2006 and dev
 
 The loss of that domain did not end the idea. The later GitHub-based PlebWare website gave him another way to pursue many of the ambitions that had originally inspired the project, using accessible publishing tools and a structure he could continue to develop.
 
-The entrepreneurial chapters will examine these events as lessons in experience, preparation, resilience and the importance of protecting creative work.
+The entrepreneurial chapters will examine these events as lessons in experience, preparation, resilience and the importance of protecting creative work. Read [Chapter Four — The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks.html) for the business journey, followed by [Chapter Five — The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction.html) for the personal losses and difficult circumstances that changed the course of his life.
 
 <!-- PLEBVOX:END -->
 
@@ -101,7 +103,7 @@ Otto's work appears under more than one name. Othello Cody Verrocchio is his lit
 
 These identities help distinguish different kinds of writing and creative purpose. They do not represent separate people. Behind the names is one author who remains responsible for the ideas, decisions and work.
 
-His interests are broad, but the intention is not to claim mastery of every subject. It is to keep learning, to explore connections between disciplines and to share useful knowledge where possible.
+His interests are broad, but the intention is not to claim mastery of every subject. It is to keep learning, to explore connections between disciplines and to share useful knowledge where possible. [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author.html) explores these creative identities and the freedom they give him to write across different subjects.
 
 <!-- PLEBVOX:END -->
 
@@ -117,6 +119,8 @@ Financial reward matters too. Otto wants his online activities to become sustain
 
 That distinction is central to understanding the philosophy behind PlebWare: purpose matters, but sustainability helps useful work endure.
 
+Read [Chapter Seven — Faith, Redemption and Purpose](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose.html) for the personal testimony behind this part of the story, and [Chapter Eight — Jullian and the Importance of Relationships](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships.html) for the friendship, shared faith and life Otto describes.
+
 <!-- PLEBVOX:END -->
 
 <!-- PLEBVOX:START -->
@@ -129,7 +133,7 @@ PlebMachine is another part of that work. Its purpose is to make computing more 
 
 His five-year goals are substantial: publish all twenty-one planned science-fiction books, grow the PlebWare ecosystem to approximately 5,800 quality articles, establish a stable PlebMachine and make the work financially sustainable.
 
-These are ambitions, not promises that every target is guaranteed. The chapters will explore what they mean and what practical steps might bring them closer.
+These are ambitions, not promises that every target is guaranteed. The chapters will explore what they mean and what practical steps might bring them closer. [Chapter Nine — The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware.html) examines the principles guiding the ecosystem; [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder.html) follows the work of continuing to build; and [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision.html) sets out the goals and the accessible legacy Otto hopes to leave.
 
 <!-- PLEBVOX:END -->
 
