@@ -126,3 +126,17 @@ And take the next step.
 — Otto Brinkmeier
 
 <!-- PLEBVOX:END -->
+
+<!-- PLEBVOX:START -->
+
+## 📖 The Person Behind the PlebWare Philosophy.
+
+These articles explain the ideas and projects. The biography series adds the personal experiences, decisions and relationships behind them:
+
+- [Otto — The Man Behind PlebWare: Biography Introduction](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html)
+- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son.html)
+- [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing.html)
+- [Chapter Seven — Faith, Redemption and Purpose](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose.html)
+- [Chapter Twelve — The Legacy Yet to Be Written](https://plebware.github.io/author/non-fiction/2026/12/05/the-legacy-yet-to-be-written.html)
+
+<!-- PLEBVOX:END -->
