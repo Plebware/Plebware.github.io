@@ -151,3 +151,17 @@ And the voyage continues.
 
 <!---VOXED--->
 
+<!-- PLEBVOX:START -->
+
+## 📖 The Person Behind the PlebWare Philosophy.
+
+These articles explain the ideas and projects. The biography series adds the personal experiences, decisions and relationships behind them:
+
+- [Otto — The Man Behind PlebWare: Biography Introduction](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html)
+- [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing.html)
+- [Chapter Four — The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks.html)
+- [Chapter Eight — Jullian and the Importance of Relationships](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships.html)
+- [Chapter Nine — The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware.html)
+- [Chapter Twelve — The Legacy Yet to Be Written](https://plebware.github.io/author/non-fiction/2026/12/05/the-legacy-yet-to-be-written.html)
+
+<!-- PLEBVOX:END -->
