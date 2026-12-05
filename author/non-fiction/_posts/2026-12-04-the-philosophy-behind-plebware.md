@@ -7,6 +7,9 @@ category: "non-fiction"
 tags: [Otto Brinkmeier, biography, PlebWare, philosophy, technology, humanity, PlebMachine, PlebCircle, accessibility, community, interaction, digital independence]
 mode: "author"
 author: "Otto Brinkmeier"
+series: otto-biography
+series_title: "Otto — The Man Behind PlebWare"
+series_order: 9
 ---
 
 <!-- PLEBVOX:START -->
