@@ -7,6 +7,9 @@ category: "non-fiction"
 tags: [Otto Brinkmeier, biography, authorship, pen names, pseudonyms, Othello Cody Verrocchio, Dei Scriptor, Lazar Mendicant, Captain Gemini, creativity]
 mode: "author"
 author: "Otto Brinkmeier"
+series: otto-biography
+series_title: "Otto — The Man Behind PlebWare"
+series_order: 6
 ---
 
 <!-- PLEBVOX:START -->
