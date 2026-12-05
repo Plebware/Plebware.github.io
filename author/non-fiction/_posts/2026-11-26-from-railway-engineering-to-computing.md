@@ -7,6 +7,9 @@ category: "non-fiction"
 tags: [Otto Brinkmeier, biography, memoir, railway engineering, electrical fitter, Braamfontein, Benrose, car audio, VIC-20, computing, Linux, PlebMachine]
 mode: "author"
 author: "Otto Brinkmeier"
+series: otto-biography
+series_title: "Otto — The Man Behind PlebWare"
+series_order: 3
 ---
 
 <!-- PLEBVOX:START -->
