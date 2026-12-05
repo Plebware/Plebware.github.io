@@ -290,3 +290,15 @@ And behind them all is one person, still learning.
 </script>
 
 <!-- PLEBVOX:END -->
+
+<!-- PLEBVOX:START -->
+
+## 📖 The Person Behind the PlebWare Philosophy.
+
+These articles explain the ideas and projects. The biography series adds the personal experiences, decisions and relationships behind them:
+
+- [Otto — The Man Behind PlebWare: Biography Introduction](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html)
+- [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author.html)
+- [Chapter Seven — Faith, Redemption and Purpose](https://plebware.github.io/author/non-fiction/2026/11/28/faith-redemption-and-purpose.html)
+
+<!-- PLEBVOX:END -->
