@@ -7,6 +7,9 @@ category: "non-fiction"
 tags: [Otto Brinkmeier, biography, memoir, personal history, bereavement, home, caravan, PlebWare.com, COVID-19, financial hardship, resilience]
 mode: "author"
 author: "Otto Brinkmeier"
+series: otto-biography
+series_title: "Otto — The Man Behind PlebWare"
+series_order: 5
 ---
 
 <!-- PLEBVOX:START -->
