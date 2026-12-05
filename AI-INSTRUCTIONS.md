@@ -152,6 +152,32 @@ Every published article must have proper terminal punctuation in **both** its fr
 - Check the front-matter title and visible title separately before publication. They may use different wording, but both must be punctuated.
 - Apply this rule to every article category and author/persona, including devotions, daily prayers, field reports, news, tutorials, and technical articles.
 
+### Series-Aware Previous and Next Navigation
+
+The shared theme supports ordered navigation for multi-article series. Use this feature whenever a set of posts must be read in a deliberate sequence rather than publication-date order.
+
+For every post that belongs to a series, add these custom front-matter fields:
+
+```yaml
+series: unique-series-identifier
+series_title: "Human-readable Series Title"
+series_order: 1
+```
+
+Rules:
+
+- Use the same stable, unique `series` identifier on every post in that series.
+- Give each post a unique integer `series_order`, starting at 1 and increasing in the intended reading order.
+- Keep the same `series_title` throughout the series.
+- The shared post layout filters posts by `series` and sorts them by `series_order`. It does not use publication dates for series navigation.
+- A post with both `series` and `series_order` uses series-aware Previous and Next links. A post without those fields retains ordinary Jekyll chronological navigation.
+- Do not add series metadata to an overview/introduction page when it should remain outside the numbered sequence. If an introductory article is itself the first lesson or chapter, give it `series_order: 1`.
+- Do not manually hard-code Previous/Next URLs in individual articles to work around the shared feature.
+- When adding or changing a series, inspect all its member posts and verify the first, a middle post, and the final post. Confirm that no unrelated article or devotion enters the sequence.
+- The feature is implemented in the shared `Plebware/pleb-theme` post layout. Do not duplicate its navigation logic in individual site layouts.
+
+Existing series metadata must be preserved when editing a series article. Never remove or renumber it casually; changing the reading order requires checking every affected member.
+
 ## 6. PlebVox
 
 For suitable readable articles, use:
