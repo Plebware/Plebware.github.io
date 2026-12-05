@@ -6,6 +6,9 @@ category: "pleb-tuition"
 tags: [android, iphone, text-to-speech, accessibility, mobile-devices, tts, study]
 mode: "study"
 author: Otto Brinkmeier
+series: plebware-tuition-mobile-tts
+series_title: "PlebWare Tuition — Mobile Text-to-Speech"
+series_order: 1
 ---
 
 <!-- PLEBVOX:START -->
