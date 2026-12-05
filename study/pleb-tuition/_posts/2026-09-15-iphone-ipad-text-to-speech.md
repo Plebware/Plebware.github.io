@@ -6,6 +6,9 @@ categories: [study, pleb-tuition]
 tags: [iphone, ipad, ios, ipados, text-to-speech, tts, accessibility, speech, voiceover, mobile-devices, study, plebware]
 mode: "study"
 author: Otto Brinkmeier
+series: plebware-tuition-mobile-tts
+series_title: "PlebWare Tuition — Mobile Text-to-Speech"
+series_order: 4
 ---
 
 # Lesson 4 — Text-to-Speech on iPhone and iPad.
