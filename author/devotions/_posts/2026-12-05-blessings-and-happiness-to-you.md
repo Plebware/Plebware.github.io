@@ -1040,6 +1040,47 @@ And may you discover the kind of joy that does not disappear when life becomes d
 
 ---
 
+**🪶 STANDALONE POEM — THE BLESSING OF ANOTHER DAY.**
+
+```
+I once thought happiness was waiting,
+Somewhere beyond tomorrow's door,
+A life of wealth, a world of comfort,
+And never wanting anything more.
+
+I searched for blessings in possessions,
+In things that fortune might provide,
+Yet often missed the gifts before me,
+The love and grace I held inside.
+
+For every morning brings a promise,
+Each breath a gift that we receive,
+And even when the road is difficult,
+There is still a reason to believe.
+
+Luck may smile upon a stranger,
+And fortune favour some along the way,
+But God's love never needs a reason,
+To meet us in another day.
+
+A blessing may be found in friendship,
+A meal, a prayer, a helping hand,
+A heart that gives without expecting,
+Or strength to rise and firmly stand.
+
+True joy is not a life without sorrow,
+Nor happiness without a tear,
+It is knowing God walks beside us,
+And that His love is always near.
+
+So may your days be filled with kindness,
+May gratitude illuminate your way,
+And may you know the greatest blessing:
+God's love is with you every day.
+```
+
+---
+
 **📱 WHATSAPP COPY-AND-PASTE VERSION.**
 
 The complete WhatsApp edition is provided below as a single copyable block. It follows the same devotional text, with WhatsApp formatting and no nested code fences.
