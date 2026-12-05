@@ -7,6 +7,9 @@ category: "non-fiction"
 tags: [Otto Brinkmeier, biography, persistence, perseverance, PlebWare, PlebMachine, entrepreneurship, Linux, GitHub, creativity, personal journey]
 mode: "author"
 author: "Otto Brinkmeier"
+series: otto-biography
+series_title: "Otto — The Man Behind PlebWare"
+series_order: 10
 ---
 
 <!-- PLEBVOX:START -->
