@@ -167,3 +167,18 @@ His journey has taken him from railway workshops to digital publishing, from cre
 
 - 🌐 [PlebWare](https://plebware.github.io/)
 - ✍️ [The Many Faces of Cody](/everyday/about-plebware/2026/09/20/the-many-faces-of-cody/)
+
+<!-- PLEBVOX:START -->
+
+## 📖 The Person Behind the PlebWare Philosophy.
+
+These articles explain the ideas and projects. The biography series adds the personal experiences, decisions and relationships behind them:
+
+- [Otto — The Man Behind PlebWare: Biography Introduction](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html)
+- [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son.html)
+- [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing.html)
+- [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author.html)
+- [Chapter Nine — The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware.html)
+- [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder.html)
+
+<!-- PLEBVOX:END -->
