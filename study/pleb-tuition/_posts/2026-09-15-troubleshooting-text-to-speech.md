@@ -6,6 +6,9 @@ categories: [study, pleb-tuition]
 tags: [android, samsung, iphone, ipad, talkback, voiceover, text-to-speech, tts, troubleshooting, accessibility, speech, mobile-devices, study, plebware]
 mode: "study"
 author: Otto Brinkmeier
+series: plebware-tuition-mobile-tts
+series_title: "PlebWare Tuition — Mobile Text-to-Speech"
+series_order: 8
 ---
 
 # Lesson 8 — Troubleshooting Text-to-Speech.
