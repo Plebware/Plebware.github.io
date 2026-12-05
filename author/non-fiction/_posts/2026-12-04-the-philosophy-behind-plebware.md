@@ -316,7 +316,7 @@ PlebWare should be a place where technology helps people, knowledge moves betwee
 
 ## 📚 Biography — Return to the Introduction or Explore Any Chapter.
 
-Use these links to return to the introduction or continue to another published chapter. Chapter Twelve will be linked here when it is published.
+Use these links to return to the introduction or continue to another published chapter. All twelve chapters are now available in the series.
 
 - [Introduction — Otto: The Man Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html)
 - [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-fiction/2026/11/26/the-engineers-son.html)
@@ -329,6 +329,7 @@ Use these links to return to the introduction or continue to another published c
 - [Chapter Eight — Jullian and the Importance of Relationships](https://plebware.github.io/author/non-fiction/2026/11/28/jullian-and-the-importance-of-relationships.html)
 - [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder.html)
 - [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision.html)
+- [Chapter Twelve — The Legacy Yet to Be Written](https://plebware.github.io/author/non-fiction/2026/12/05/the-legacy-yet-to-be-written.html)
 
 <!-- PLEBVOX:END -->
 
