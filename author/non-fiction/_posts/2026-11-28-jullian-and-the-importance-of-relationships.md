@@ -7,6 +7,9 @@ category: "non-fiction"
 tags: [Otto Brinkmeier, Jullian, Juelz, Friendship, Relationships, Faith, Christianity, Life Experiences, PlebWare]
 mode: "author"
 author: "Otto Brinkmeier"
+series: otto-biography
+series_title: "Otto — The Man Behind PlebWare"
+series_order: 8
 ---
 
 <!-- PLEBVOX:START -->
