@@ -154,9 +154,9 @@ This biographical series consists of twelve detailed articles. The introduction 
 9. [**The Philosophy Behind PlebWare.**](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware.html) — The human-centred philosophy, the Computing Triangle, accessible knowledge, practical technology and the importance of meaningful human interaction.
 10. [**The Persistent Builder.**](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder.html) — PlebWare, PlebMachine, learning, experimentation and the habit of returning to unfinished ideas.
 11. [**The 2031 Vision.**](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision.html) — Twenty-one books, 5,800 quality articles, a stable PlebMachine, a sustainable future and an accessible legacy Jullian can continue.
-12. **The Legacy Yet to Be Written.** *(Forthcoming.)* — What should endure, what should be passed on and what it means to leave something useful behind.
+12. [**The Legacy Yet to Be Written.**](https://plebware.github.io/author/non-fiction/2026/12/05/the-legacy-yet-to-be-written.html) — PlebCircle, Christian technology education, responsible AI, Linux, accessibility and the work Otto hopes others will continue.
 
-The introduction is the central contents page for the series. Chapters One to Eleven are linked above; Chapter Twelve will receive its direct link as soon as that final article is published.
+The introduction is the central contents page for the series. All twelve chapters are now linked above.
 
 <!-- PLEBVOX:END -->
 
