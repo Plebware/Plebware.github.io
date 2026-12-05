@@ -6,6 +6,9 @@ categories: [study, pleb-tuition]
 tags: [samsung, galaxy, android, text-to-speech, tts, accessibility, speech, mobile-devices, study, plebware]
 mode: "study"
 author: Otto Brinkmeier
+series: plebware-tuition-mobile-tts
+series_title: "PlebWare Tuition — Mobile Text-to-Speech"
+series_order: 3
 ---
 
 <!-- PLEBVOX:START -->
