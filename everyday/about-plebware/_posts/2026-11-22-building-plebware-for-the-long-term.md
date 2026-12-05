@@ -209,3 +209,16 @@ That is the foundation upon which PlebWare should build its future.
 *AI Conference Table Special — 22 November 2026.*
 
 **Prepared by Otto Brinkmeier, with Gemini AI and ChatGPT.**
+
+<!-- PLEBVOX:START -->
+
+## 📖 The Person Behind the PlebWare Philosophy.
+
+These articles explain the ideas and projects. The biography series adds the personal experiences, decisions and relationships behind them:
+
+- [Otto — The Man Behind PlebWare: Biography Introduction](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html)
+- [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder.html)
+- [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision.html)
+- [Chapter Twelve — The Legacy Yet to Be Written](https://plebware.github.io/author/non-fiction/2026/12/05/the-legacy-yet-to-be-written.html)
+
+<!-- PLEBVOX:END -->
