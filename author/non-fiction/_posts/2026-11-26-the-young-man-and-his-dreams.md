@@ -7,6 +7,9 @@ category: "non-fiction"
 tags: [Otto Brinkmeier, biography, memoir, youth, ambition, VIC-20, computers, programming, engineering]
 mode: "author"
 author: "Otto Brinkmeier"
+series: otto-biography
+series_title: "Otto — The Man Behind PlebWare"
+series_order: 2
 ---
 
 <!-- PLEBVOX:START -->
