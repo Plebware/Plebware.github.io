@@ -9,6 +9,8 @@ mode: "author"
 author: "Otto Brinkmeier"
 ---
 
+<!---VOXED--->
+
 <!-- PLEBVOX:START -->
 
 # 🧭 Otto — The Man Behind PlebWare.
