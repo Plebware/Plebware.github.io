@@ -219,6 +219,37 @@ Write the introduction here in clear, natural language.
 
 ---
 
+### 🔀 Series-Aware Previous and Next Navigation!
+
+When several articles form a deliberate reading sequence, the shared PlebWare theme can navigate between them by series order instead of publication date.
+
+Add the following fields to every article that belongs to the series:
+
+```yaml
+series: unique-series-identifier
+series_title: "Human-readable Series Title"
+series_order: 1
+```
+
+Change the identifier and title to the actual series, and give every member its own unique integer order:
+
+- First article: `series_order: 1`
+- Second article: `series_order: 2`
+- Third article: `series_order: 3`
+- Continue in the intended reading order.
+
+**Important:**
+
+- Every member must use exactly the same `series` identifier.
+- Every member must have a unique `series_order`.
+- The shared theme sorts the matching posts by this number.
+- Posts without series metadata continue to use normal date-based Previous and Next navigation.
+- Leave an overview page out of the numbered sequence when it should not behave as a chapter. If the introduction is itself the first lesson, include it as order 1.
+- Do not hard-code Previous and Next links into the shared layout or individual articles.
+- After adding a series, test its first, middle, and final articles. Confirm that unrelated posts and devotions are not included.
+
+The current implementation is in the shared `Plebware/pleb-theme` post layout. Preserve these metadata fields whenever editing an existing series article.
+
 ## 4. 🔊 PlebVox Read-Aloud Markers!
 
 PlebVox uses HTML comments to mark readable sections. The markers are invisible to readers.
