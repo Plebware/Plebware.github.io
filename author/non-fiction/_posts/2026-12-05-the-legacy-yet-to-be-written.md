@@ -7,6 +7,9 @@ category: "non-fiction"
 tags: [Otto Brinkmeier, autobiography, legacy, PlebWare, PlebCircle, community, technology, artificial intelligence, Christian education, Gospel, Linux, Fedora, accessibility, lifelong learning, Jullian]
 mode: "author"
 author: "Otto Brinkmeier"
+series: otto-biography
+series_title: "Otto — The Man Behind PlebWare"
+series_order: 12
 ---
 
 <!-- PLEBVOX:START -->
