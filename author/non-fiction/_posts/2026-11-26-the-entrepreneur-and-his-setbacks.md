@@ -7,6 +7,9 @@ category: "non-fiction"
 tags: [Otto Brinkmeier, biography, memoir, entrepreneurship, 0tronix Developments, PlebWare, business experience, personal setbacks, PlebMachine]
 mode: "author"
 author: "Otto Brinkmeier"
+series: otto-biography
+series_title: "Otto — The Man Behind PlebWare"
+series_order: 4
 ---
 
 <!-- PLEBVOX:START -->
