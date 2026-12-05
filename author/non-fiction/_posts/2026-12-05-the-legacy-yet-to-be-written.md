@@ -77,7 +77,7 @@ There is another part of this mission that has become increasingly important to 
 
 As a professing Christian, I want to do more than educate people about computers, software and artificial intelligence. I want to help educate the Christian community and encourage Christians to embrace technology as a means of promoting the Gospel of Jesus Christ.
 
-I believe the digital world is one of the great frontiers before our Lord returns. We can reach people through websites, social platforms, video, audio, digital publishing, online study and communication tools in ways that previous generations could hardly have imagined. People who might never walk into a church building can still encounter Scripture, Christian teaching, testimony and encouragement through the technology in their hands.
+I believe the digital world is our final frontier before our Lord returns — a place where the Gospel can reach people across boundaries that once seemed impossible to cross. We can reach people through websites, social platforms, video, audio, digital publishing, online study and communication tools in ways that previous generations could hardly have imagined. People who might never walk into a church building can still encounter Scripture, Christian teaching, testimony and encouragement through the technology in their hands.
 
 I believe the Lord wants us to use the opportunities available to us. We should not abandon an entire frontier because some people misuse it. We should learn how to enter it wisely, communicate truthfully and use these tools in service of the Gospel.
 
