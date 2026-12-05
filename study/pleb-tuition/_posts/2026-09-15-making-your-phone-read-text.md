@@ -6,6 +6,9 @@ categories: [study, pleb-tuition]
 tags: [android, iphone, ipad, samsung, text-to-speech, tts, read-aloud, accessibility, speech, mobile-devices, study, plebware]
 mode: "study"
 author: Otto Brinkmeier
+series: plebware-tuition-mobile-tts
+series_title: "PlebWare Tuition — Mobile Text-to-Speech"
+series_order: 6
 ---
 
 # Lesson 6 — Making Your Phone Read Text.
