@@ -6,6 +6,9 @@ categories: [study, pleb-tuition]
 tags: [android, iphone, ipad, samsung, text-to-speech, tts, voices, speech, accessibility, mobile-devices, study, plebware]
 mode: "study"
 author: Otto Brinkmeier
+series: plebware-tuition-mobile-tts
+series_title: "PlebWare Tuition — Mobile Text-to-Speech"
+series_order: 5
 ---
 
 # Lesson 5 — Choosing and Installing Voices.
