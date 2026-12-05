@@ -7,6 +7,9 @@ category: "non-fiction"
 tags: [Otto Brinkmeier, biography, memoir, childhood, engineering, curiosity, Popular Mechanics, family, technical history, PlebWare]
 mode: "author"
 author: "Otto Brinkmeier"
+series: otto-biography
+series_title: "Otto — The Man Behind PlebWare"
+series_order: 1
 ---
 
 <!-- PLEBVOX:START -->
