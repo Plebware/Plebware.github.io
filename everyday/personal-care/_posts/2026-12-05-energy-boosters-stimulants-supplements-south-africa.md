@@ -215,6 +215,8 @@ Its principal active ingredient is caffeine.
 
 ### Original versus Extra Strength.
 
+<!-- SCORE TABLE — EXCLUDED FROM PLEBVOX READ-ALOUD -->
+
 | Ingredient | Original | Extra Strength |
 |---|---:|---:|
 | Caffeine | 160 mg | 240 mg |
@@ -223,6 +225,8 @@ Its principal active ingredient is caffeine.
 | Vitamin B6 | 0.6 mg | 1.2 mg |
 | Vitamin B12 | 6 µg | 12 µg |
 | Sugar | 0.8 g | 0.8 g |
+
+<!-- END SCORE TABLE -->
 
 ### What happens if somebody combines them?
 
