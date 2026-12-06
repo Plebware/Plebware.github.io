@@ -3,11 +3,11 @@
 # The reusable layout lives in index.md and should not need redesigning.
 
 enabled: true
-eyebrow: "November 2026 · Monthly Spotlight."
-title: "✍️ Celebrate Author's Month."
-description: "Calling authors, aspiring writers, storytellers and scribes! Discover the writing community, explore creative possibilities and see how technology can make the business of writing a little easier."
-image: "/assets/images/authors-month.webp"
-image_alt: "Author's Month — Discover, Create and Connect."
-image_link_label: "Read the Author's Month promotional article."
-link: "https://plebware.github.io/author/02-author-plebmachine-user/2026/11/20/authors-month.html"
-button: "Explore Author's Month"
+eyebrow: "December 2026 · Monthly Spotlight."
+title: "🌿 Celebrating Everyday Life."
+description: "Small moments. Real life. Endless possibilities. This December we celebrate ordinary moments, practical skills, personal interests and little experiences that make life meaningful."
+image: "/assets/images/Celebrating Everyday Life.webp"
+image_alt: "Celebrating Everyday Life — Small moments. Real life. Endless possibilities."
+image_link_label: "Explore Everyday at PlebWare."
+link: "https://plebware.github.io/everyday-default/"
+button: "Explore Everyday"
