@@ -251,7 +251,7 @@ The goal is to make it **ready to share**.
 
 While PlebMachine has been reaching this important stage, life has continued around it.
 
-Julian, Roxanne, and William are watching Tiger Woods and his son Charlie play golf.
+Jullian, Roxanne, and William are watching Tiger Woods and his son Charlie play golf.
 
 And the developer behind PlebMachine is sitting quietly, tired after a long period of development, testing, repairs, and problem-solving.
 
