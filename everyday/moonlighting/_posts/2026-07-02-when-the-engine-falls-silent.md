@@ -80,7 +80,7 @@ It feels as though challenge after challenge has arrived without giving us time 
 
 It began months ago with electrical problems surrounding the prepaid meter installation and the removal of the earth leakage protection. The financial consequences of those events lingered long afterwards.
 
-Then came the heartbreaking loss of Julian's mother.
+Then came the heartbreaking loss of Jullian's mother.
 
 Financial pressures increased.
 
