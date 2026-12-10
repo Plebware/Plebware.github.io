@@ -104,7 +104,7 @@ When family traditions disappear because people have passed away or circumstance
 
 ### 🧡 When Family Traditions Change.
 
-Julian's mother, Rochelle, passed away unexpectedly in January.
+Jullian's mother, Rochelle, passed away unexpectedly in January.
 
 She was someone who helped organise family Christmas gatherings. Her absence changes more than the number of people around a table.
 
@@ -270,7 +270,7 @@ Grief, uncertainty, family difficulties, and concern for other people can occupy
 
 ### 🕯️ Living With Loss.
 
-Julian's mother, Rochelle, passed away unexpectedly in January.
+Jullian's mother, Rochelle, passed away unexpectedly in January.
 
 The family has also experienced other difficult losses and circumstances.
 
@@ -288,7 +288,7 @@ Grief does not follow a convenient timetable. It can surface during ordinary act
 
 ### 💔 When Family Problems Become Overwhelming.
 
-There have also been serious difficulties involving members of Julian's extended family.
+There have also been serious difficulties involving members of Jullian's extended family.
 
 A family dealing with substance-related problems has faced the removal of three children by social services.
 
