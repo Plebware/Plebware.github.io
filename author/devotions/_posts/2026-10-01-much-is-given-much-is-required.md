@@ -544,7 +544,7 @@ The writer is only the steward.
 
 _Heavenly Father, I thank You for this opportunity to once again create a devotion._
 
-_Please forgive me for not putting out that many devotions in the last few weeks. Lord, You know the circumstances. You know how difficult it is for Julian and me to survive. And I'm sure there are many others who are struggling as well._
+_Please forgive me for not putting out that many devotions in the last few weeks. Lord, You know the circumstances. You know how difficult it is for Jullian and me to survive. And I'm sure there are many others who are struggling as well._
 
 _I recently read a message from a close friend, James Thompson. He has been retrenched recently and is once again looking for a job. It is so hard for many South Africans to keep jobs and make a living, especially the elderly and those who are not earning big salaries, and those who face limited opportunities._
 
