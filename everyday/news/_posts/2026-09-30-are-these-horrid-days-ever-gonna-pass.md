@@ -163,7 +163,7 @@ The gas bottle petered out just before the water boiled.
 
 That was the first little disaster of the morning.
 
-I made coffee for myself and Julian.
+I made coffee for myself and Jullian.
 
 Then I decided I should warm up the Bakkie.
 
@@ -225,7 +225,7 @@ I simply couldn't feel them.
 
 By this stage I was getting seriously frustrated.
 
-I was becoming late for work, and it was nearly turning into an argument with Julian.
+I was becoming late for work, and it was nearly turning into an argument with Jullian.
 
 He kept asking:
 
