@@ -55,7 +55,7 @@ My purpose is not only to preserve these recipes but also to introduce them to a
 
 To remain true to the spirit of the original publication, the recipes will be released one by one over a period of time rather than all at once.
 
-In addition to the historic recipes, this collection will include more than fifty modern recipes, cooking hints, and practical kitchen guides. Every recipe added to this collection will be personally tested and approved by **Julian Boyd de Villiers** and myself.
+In addition to the historic recipes, this collection will include more than fifty modern recipes, cooking hints, and practical kitchen guides. Every recipe added to this collection will be personally tested and approved by **Jullian Boyd de Villiers** and myself.
 
 Whether you are a student, a pensioner, a bachelor, a busy professional, or simply someone learning to cook, my hope is that these recipes will inspire confidence, save money, and bring enjoyment to your kitchen.
 
