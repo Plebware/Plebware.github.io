@@ -127,7 +127,7 @@ Yet this service has also increased in cost.
 
 Our monthly fibre bill has risen by almost **R50 per month**, while service quality remains inconsistent.
 
-At the time of writing, one glance at my partner Julian's network connection shows one indicator flashing green while another remains orange, suggesting that even our most critical service is not always operating as expected.
+At the time of writing, one glance at my partner Jullian's network connection shows one indicator flashing green while another remains orange, suggesting that even our most critical service is not always operating as expected.
 
 Like many consumers, we find ourselves paying more while questioning whether we are receiving equivalent value in return.
 
