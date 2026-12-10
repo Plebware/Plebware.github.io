@@ -190,9 +190,9 @@ What makes it feel particularly unfair is the apparent inconsistency in how elec
 
 For example:
 
-* Julian's mother reportedly received a **R300 rebate** relating to electricity.
+* Jullian's mother reportedly received a **R300 rebate** relating to electricity.
 * Sharon, who occupies Room Two, pays **R1500 rent plus prepaid electricity**.
-* Julian and I pay **R1800 rent**, and because there are two of us sharing, we effectively pay additional electricity costs on top of that.
+* Jullian and I pay **R1800 rent**, and because there are two of us sharing, we effectively pay additional electricity costs on top of that.
 
 The result is that different tenants appear to be carrying different financial burdens despite living under the same property arrangements.
 
