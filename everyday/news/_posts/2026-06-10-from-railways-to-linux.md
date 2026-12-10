@@ -98,7 +98,7 @@ My preferred browsers include:
 
 One of the most significant projects in my journey was PlebWare.
 
-PlebWare was founded by Otto Brinkmeier and Julian de Villiers, built from a shared desire to create practical technology solutions for ordinary people.
+PlebWare was founded by Otto Brinkmeier and Jullian de Villiers, built from a shared desire to create practical technology solutions for ordinary people.
 
 The naming of "PlebWare" was later influenced by Martin De Walt, who played a key role in helping shape and choose the final name, but was not a co-founder of the project itself.
 
