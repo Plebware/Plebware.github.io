@@ -45,7 +45,7 @@ The goal was to create resources that educate, inspire, and empower people.
 
 The same vision later shaped the birth of **PlebWare**.
 
-The name was conceived together with **Julian de Villiers** and **Martin de Waal** after I discovered that a gaming company had already adopted **BioWare**—the name I had originally intended to use.
+The name was conceived together with **Jullian de Villiers** and **Martin de Waal** after I discovered that a gaming company had already adopted **BioWare**—the name I had originally intended to use.
 
 To me, **biological ware**—the human being—has always been the single most important component of any computer system.
 
