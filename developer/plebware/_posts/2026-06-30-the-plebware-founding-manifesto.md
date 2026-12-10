@@ -70,9 +70,9 @@ To remain financially independent while developing educational content, the comp
 
 # The Birth of PlebWare.
 
-During **2006**, Otto Brinkmeier met **Julian Boyd de Villiers**, who would eventually become his development partner.
+During **2006**, Otto Brinkmeier met **Jullian Boyd de Villiers**, who would eventually become his development partner.
 
-Julian brought audio production skills to the growing project and introduced Otto to a young collaborator named **Martin de Walt**.
+Jullian brought audio production skills to the growing project and introduced Otto to a young collaborator named **Martin de Walt**.
 
 Together they developed a new identity that better reflected the project's philosophy.
 
@@ -90,7 +90,7 @@ PlebWare officially became the project's identity in **2010**, replacing the ear
 
 # The PlebDictionary!
 
-As the project matured, Otto and Julian began creating a shared vocabulary that described the growing PlebWare ecosystem.
+As the project matured, Otto and Jullian began creating a shared vocabulary that described the growing PlebWare ecosystem.
 
 These became known as the **PlebTerms**.
 
@@ -203,7 +203,7 @@ That redevelopment was completed on **30 June 2026**, marking the beginning of c
 | Date       | Milestone                                                      |
 | ---------- | -------------------------------------------------------------- |
 | 2003       | 0tronix Developments founded                                   |
-| 2006       | Otto Brinkmeier meets Julian de Villiers                       |
+| 2006       | Otto Brinkmeier meets Jullian de Villiers                       |
 | 2006–2008  | The PlebWare identity gradually replaces the original concepts |
 | 2010       | PlebWare officially founded                                    |
 | 2015-06-06 | PlebWare GitHub Pages established                              |
@@ -297,7 +297,7 @@ Today it is:
 ## 🔑 Founders!
 
 * **Otto Wilhelm Friedrich Brinkmeier** — Founder, Architect & Chief Developer
-* **Julian Boyd de Villiers** — Assistant Developer & Audio Designer
+* **Jullian Boyd de Villiers** — Assistant Developer & Audio Designer
 * **Martin de Walt** — Early Collaborator
 
 ---
