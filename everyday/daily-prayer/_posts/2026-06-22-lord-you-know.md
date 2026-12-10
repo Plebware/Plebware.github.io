@@ -22,7 +22,7 @@ date: 2026-06-22
 It is with reluctance and a sense of dread that I have opened my word processor to tell it as it is.
 
 People often say that the truth will set you free, but being truthful is not always comfortable. Then again, I can confidently say that the Truth is Jesus Christ—our Lord and our Saviour.
-One thing I know from practical experience is that Julian and I are genuinely struggling to make ends meet. The realisation that missing even a single day's income can have severe repercussions is sobering enough. Losing multiple days of income is catastrophic.
+One thing I know from practical experience is that Jullian and I are genuinely struggling to make ends meet. The realisation that missing even a single day's income can have severe repercussions is sobering enough. Losing multiple days of income is catastrophic.
 
 At the moment, there is enough food for only a few more days. Everything is running out. Our gas supply is almost exhausted, and the electricity seems to disappear as quickly as we can afford to purchase it. Constantly juggling priorities and trying to decide which bills must be paid first is enough to drive a man balmy.
 
@@ -40,7 +40,7 @@ Indeed, it is difficult to comprehend the level of degradation that has befallen
 
 There can be little doubt that those entrusted with governing Johannesburg have failed in their responsibility to provide essential services. The consequences of that failure are visible in the deteriorating infrastructure, the mounting refuse, and, most tragically, in the growing hardship faced by ordinary people simply trying to survive.
 
-Father, You know our situation better than we do. You see every struggle, every unpaid bill, every concern, every empty cupboard, and every anxious thought. You know the burdens that Julian and I carry, and You know how desperately we need Your intervention.
+Father, You know our situation better than we do. You see every struggle, every unpaid bill, every concern, every empty cupboard, and every anxious thought. You know the burdens that Jullian and I carry, and You know how desperately we need Your intervention.
 
 Lord, I ask not only for provision, but for mercy. Open doors that no man can shut. Make a way where there seems to be no way. Grant us wisdom to navigate these difficult days, strength to endure them, and faith to trust You even when circumstances appear overwhelming.
 
