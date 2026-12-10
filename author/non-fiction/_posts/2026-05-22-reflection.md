@@ -33,7 +33,7 @@ I am tired 😫 — mentally, emotionally, spiritually — and sometimes I just 
 Complaining about this does not help, so what do I do?
 
 Catalogue it. Analyse it. Move on as best as possible.
-The biggest issue I presently face is the thirteen-square-meter trap Jules (Juelz) and I find ourselves living in.
+The biggest issue I presently face is the thirteen-square-meter trap Juelz (Juelz) and I find ourselves living in.
 
 Sadly, our landlord's stubbornness seems to know no bounds. 
 Just yesterday, I confronted him again about the lack of an earth-leakage unit, and he nonchalantly stated, 
