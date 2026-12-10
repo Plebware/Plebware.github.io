@@ -31,7 +31,7 @@ _Even though the world is falling apart around us, there are killers murdering w
 
 _Then there are our own battles. Our network has become unstable, and I am already at my wit's end because I do not know what is causing it. I do not know what else to do. I have contacted the fibre company, and still I find myself frustrated and exhausted._
 
-_Then there is the poverty that so many of us experience. Not just myself and Julian, but probably many people reading this devotion are struggling financially._
+_Then there is the poverty that so many of us experience. Not just myself and Jullian, but probably many people reading this devotion are struggling financially._
 
 _It becomes difficult even to have variety in our diets. Sometimes we eat the same things over and over because that is what we can afford. We buy a small amount of beef and stretch it into curries and stews. Eggs become another dependable meal. Mince is another option. Occasionally we are blessed with some chicken._
 
@@ -675,7 +675,7 @@ _Even though the world is falling apart around us, there are killers murdering w
 
 _Then there are our own battles. Our network has become unstable, and I am already at my wit's end because I do not know what is causing it. I do not know what else to do. I have contacted the fibre company, and still I find myself frustrated and exhausted._
 
-_Then there is the poverty that so many of us experience. Not just myself and Julian, but probably many people reading this devotion are struggling financially._
+_Then there is the poverty that so many of us experience. Not just myself and Jullian, but probably many people reading this devotion are struggling financially._
 
 _It becomes difficult even to have variety in our diets. Sometimes we eat the same things over and over because that is what we can afford. We buy a small amount of beef and stretch it into curries and stews. Eggs become another dependable meal. Mince is another option. Occasionally we are blessed with some chicken._
 
