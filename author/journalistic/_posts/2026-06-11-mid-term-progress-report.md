@@ -41,7 +41,7 @@ The completion of the PlebWare GitHub publishing platform has transformed what w
 
 One of the greatest achievements of 2026 has been the successful deployment of the PlebWare online publishing platform.
 
-For the first time, Julian ("Juelz") and I now possess:
+For the first time, Jullian ("Juelz") and I now possess:
 
 * 🖥️ Master repositories on our development systems
 * 🌐 A public publishing platform
