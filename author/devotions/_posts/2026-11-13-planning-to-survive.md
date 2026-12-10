@@ -110,7 +110,7 @@ Even if we don't celebrate Christmas in the traditional commercial sense, the fe
 
 People go away to spend time with their families.
 
-Julian and I will probably spend Christmas together, as we have done before.
+Jullian and I will probably spend Christmas together, as we have done before.
 
 But this year will be different.
 
@@ -194,7 +194,7 @@ They are emotional battles.
 
 The loss of a loved one can leave an emptiness that does not disappear simply because the funeral is over.
 
-Julian lost his mother unexpectedly.
+Jullian lost his mother unexpectedly.
 
 I sometimes still find myself wondering why she had to leave us.
 
@@ -761,7 +761,7 @@ _Please open doors of opportunity, provide wisdom in difficult decisions, and pl
 
 _I pray for those who are physically exhausted. Those who cannot sleep properly, those who work long hours, and those whose bodies are struggling under the weight of everyday responsibilities. Please grant them rest, recovery, and renewed strength._
 
-_I pray especially for families experiencing grief. For those who will face their first Christmas without a loved one. Comfort Julian and everyone who misses Rochelle. Remember those who are carrying the pain of losing someone dear to them._
+_I pray especially for families experiencing grief. For those who will face their first Christmas without a loved one. Comfort Jullian and everyone who misses Rochelle. Remember those who are carrying the pain of losing someone dear to them._
 
 _Lord, I also pray for families facing difficult circumstances, for children who need protection, for missing people, and for those desperately searching for answers. Bring safety, truth, justice, and healing where they are needed._
 
@@ -922,7 +922,7 @@ Even if we don't celebrate Christmas in the traditional commercial sense, the fe
 
 People go away to spend time with their families.
 
-Julian and I will probably spend Christmas together, as we have done before.
+Jullian and I will probably spend Christmas together, as we have done before.
 
 But this year will be different.
 
@@ -998,7 +998,7 @@ They are emotional battles.
 
 The loss of a loved one can leave an emptiness that does not disappear simply because the funeral is over.
 
-Julian lost his mother unexpectedly.
+Jullian lost his mother unexpectedly.
 
 I sometimes still find myself wondering why she had to leave us.
 
@@ -1517,7 +1517,7 @@ _Please open doors of opportunity, provide wisdom in difficult decisions, and pl
 
 _I pray for those who are physically exhausted. Those who cannot sleep properly, those who work long hours, and those whose bodies are struggling under the weight of everyday responsibilities. Please grant them rest, recovery, and renewed strength._
 
-_I pray especially for families experiencing grief. For those who will face their first Christmas without a loved one. Comfort Julian and everyone who misses Rochelle. Remember those who are carrying the pain of losing someone dear to them._
+_I pray especially for families experiencing grief. For those who will face their first Christmas without a loved one. Comfort Jullian and everyone who misses Rochelle. Remember those who are carrying the pain of losing someone dear to them._
 
 _Lord, I also pray for families facing difficult circumstances, for children who need protection, for missing people, and for those desperately searching for answers. Bring safety, truth, justice, and healing where they are needed._
 
