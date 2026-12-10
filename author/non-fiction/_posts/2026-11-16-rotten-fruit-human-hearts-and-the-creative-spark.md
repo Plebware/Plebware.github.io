@@ -123,13 +123,13 @@ And this brings me to something rather different.
 
 Music.
 
-During our conversations, Julian and I have been exploring creative possibilities with the assistance of artificial intelligence.
+During our conversations, Jullian and I have been exploring creative possibilities with the assistance of artificial intelligence.
 
 One of the interesting things about this process is that it does not have to follow a rigid formula.
 
 A person can bring lyrics, a melody, a mood, a concept, or simply an idea. The other person can add something, change the direction, or take the idea somewhere unexpected.
 
-Sometimes Julian starts something and I add my twist. Sometimes I start something and Julian takes it further.
+Sometimes Jullian starts something and I add my twist. Sometimes I start something and Jullian takes it further.
 
 We can pass ideas back and forth until something begins to take shape.
 
@@ -157,7 +157,7 @@ Not everything needs to be placed under one umbrella. Sometimes individual creat
 
 For now, these are the identities that make sense to us.
 
-**Boy Mist** is Julian's personal creative identity — his own music, ideas, and individual creations.
+**Boy Mist** is Jullian's personal creative identity — his own music, ideas, and individual creations.
 
 **Crazy Otter** is mine.
 
@@ -165,7 +165,7 @@ I did briefly consider Crazy Otto, but I rather like Crazy Otter. It has a littl
 
 And then there is **Scribble and Scratch**.
 
-That is the shared creative identity — the space where Julian and I can bring our ideas together, experiment, exchange contributions, and create something jointly.
+That is the shared creative identity — the space where Jullian and I can bring our ideas together, experiment, exchange contributions, and create something jointly.
 
 There is no strict division of labour here. We do not have to decide that one person always writes while the other always produces, or that one person must finish what the other starts.
 
@@ -303,7 +303,7 @@ There is more to life than counting rotten fruit.
 
 This article is a personal reflection on events, conversations, and creative ideas from 16 November 2026.
 
-The musical identities Boy Mist, Crazy Otter, and Scribble and Scratch are emerging creative concepts shared by Julian and me. The showcase and possible digital releases are ideas we are exploring, not announcements of completed projects.
+The musical identities Boy Mist, Crazy Otter, and Scribble and Scratch are emerging creative concepts shared by Jullian and me. The showcase and possible digital releases are ideas we are exploring, not announcements of completed projects.
 
 The reflections on friendship, forgiveness, and healing are personal. They are not intended to present every side of the events described, but to explain how those experiences have affected my own thinking.
 
