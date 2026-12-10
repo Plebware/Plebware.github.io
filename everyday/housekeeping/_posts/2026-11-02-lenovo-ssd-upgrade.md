@@ -207,7 +207,7 @@ Most importantly, both operating systems are now running successfully from the W
 
 This exercise was important for another reason.
 
-I have been considering a small computer support service for 2027, together with Julian.
+I have been considering a small computer support service for 2027, together with Jullian.
 
 One of the proposed services is helping people extend the useful life of their existing computers through:
 
