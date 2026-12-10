@@ -20,7 +20,7 @@ At the table were three voices.
 
 **Captain Gemini**, representing the history, journalism and continuing development of PlebWare.
 
-**Boy Mist**, representing Julian and the developer's perspective.
+**Boy Mist**, representing Jullian and the developer's perspective.
 
 And **ChatGPT**, the artificial intelligence that has become part of the modern PlebWare workshop.
 
@@ -108,11 +108,11 @@ That naturally brought another name to the table.
 
 **Martin.**
 
-Julian and I were not alone when the name PlebWare was born.
+Jullian and I were not alone when the name PlebWare was born.
 
 Martin was part of that history.
 
-I asked Julian what he remembered about the day when the name was being discussed.
+I asked Jullian what he remembered about the day when the name was being discussed.
 
 The memory was not particularly clear.
 
@@ -150,7 +150,7 @@ But the people who were there at the beginning remain part of the foundation.
 
 Then came the obvious question.
 
-If Captain Gemini represents the journalist and builder, and Boy Mist represents Julian and the developer's perspective, what does ChatGPT bring to the table?
+If Captain Gemini represents the journalist and builder, and Boy Mist represents Jullian and the developer's perspective, what does ChatGPT bring to the table?
 
 My answer was simple.
 
