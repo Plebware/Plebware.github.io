@@ -500,7 +500,7 @@ Help me to focus on the motto that I developed back in the 1990s:
 
 Help me to use those keys for building rather than destroying, for encouragement rather than condemnation, for truth rather than anger, and for Your glory rather than my ego.
 
-Father, help me to be a blessing to Julian and Sharon, and even to those with whom there has been conflict.
+Father, help me to be a blessing to Jullian and Sharon, and even to those with whom there has been conflict.
 
 I pray for Nico, William, and Roxanne wherever they may be.
 
@@ -524,7 +524,7 @@ Upon my friends.
 
 And even upon strangers who pass through my life like ships in the night.
 
-Father, particularly strengthen Julian, Sharon, and me.
+Father, particularly strengthen Jullian, Sharon, and me.
 
 Give us strength to cope with anger, discouragement, depression, financial hardship, frustration, and all the negativity that can surround our lives.
 
@@ -1009,7 +1009,7 @@ _“The Keyboard Is Mightier Than The Pen.”_
 
 _Help me to use those keys for building rather than destroying, for encouragement rather than condemnation, for truth rather than anger, and for Your glory rather than my ego._
 
-_Father, help me to be a blessing to Julian and Sharon, and even to those with whom there has been conflict._
+_Father, help me to be a blessing to Jullian and Sharon, and even to those with whom there has been conflict._
 
 _I pray for Nico, William, and Roxanne wherever they may be._
 
@@ -1033,7 +1033,7 @@ _Upon my friends._
 
 _And even upon strangers who pass through my life like ships in the night._
 
-_Father, particularly strengthen Julian, Sharon, and me._
+_Father, particularly strengthen Jullian, Sharon, and me._
 
 _Give us strength to cope with anger, discouragement, depression, financial hardship, frustration, and all the negativity that can surround our lives._
 
