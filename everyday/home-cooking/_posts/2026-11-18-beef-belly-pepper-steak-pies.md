@@ -16,7 +16,7 @@ Sometimes the best recipes aren't found in cookbooks. They're discovered in the 
 
 This particular adventure began with a gift of beef belly. The strips were thin, with a whitish layer of fat and connective tissue and a relatively thin layer of meat. Our first attempt left us with something rather difficult to chew.
 
-Then Julian made a suggestion:
+Then Jullian made a suggestion:
 
 **Why don't we make pepper steak pies?**
 
@@ -215,7 +215,7 @@ The first batch was tasted, and the verdict was encouraging:
 
 **The pepper steak filling was awesome!** The homemade pastry had a good texture, although it was a little salty. That is an easy adjustment for the next batch.
 
-What began as an attempt to use a challenging cut of beef became a satisfying homemade pie experiment — thanks to Julian's suggestion and a little persistence in the kitchen.
+What began as an attempt to use a challenging cut of beef became a satisfying homemade pie experiment — thanks to Jullian's suggestion and a little persistence in the kitchen.
 
 Sometimes cooking isn't about having expensive ingredients or following a recipe to the letter. It's about understanding what you've got, adapting your methods, and learning as you go.
 
