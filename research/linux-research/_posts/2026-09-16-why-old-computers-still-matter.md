@@ -34,7 +34,7 @@ There was one important exception: the computer my mother bought for me while sh
 
 Then there was 2010.
 
-I had sold my house and, for once, I had the opportunity to buy something properly new for myself. I bought two Dell i7 laptops — one for Julian and one for me.
+I had sold my house and, for once, I had the opportunity to buy something properly new for myself. I bought two Dell i7 laptops — one for Jullian and one for me.
 
 Unfortunately, my new laptop had barely begun its life with me.
 
