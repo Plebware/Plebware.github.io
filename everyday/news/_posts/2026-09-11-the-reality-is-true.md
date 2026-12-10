@@ -333,9 +333,9 @@ A platform.
 
 A system that somebody else can continue developing.
 
-That is why Julian matters to this story.
+That is why Jullian matters to this story.
 
-I want Julian to be able to continue with PlebWare.
+I want Jullian to be able to continue with PlebWare.
 
 And I want other developers to become involved too.
 
