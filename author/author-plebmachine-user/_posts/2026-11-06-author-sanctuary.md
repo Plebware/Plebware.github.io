@@ -17,7 +17,7 @@ author: "Otto Brinkmeier, Othello Verrocchio"
 
 Firstly, let me make a confession about why I created this rather unique website.
 
-**First Off:** I created it for myself and my spiritual son, Julian. Its original purpose was simple: convenience and accessibility.
+**First Off:** I created it for myself and my spiritual son, Jullian. Its original purpose was simple: convenience and accessibility.
 
 I wanted a place where I could keep important information relevant to my writing efforts, as well as a place where we could organise and develop our shared creative projects.
 
