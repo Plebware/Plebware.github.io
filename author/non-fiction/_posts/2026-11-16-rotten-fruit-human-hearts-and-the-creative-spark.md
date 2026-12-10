@@ -149,7 +149,7 @@ That is more than a possible musical theme. It is also a reminder of what we bel
 
 <!-- PLEBVOX:START -->
 
-## Boy Mist, Crazy Otter, and Scribble and Scratch.
+## Boy Mist, Crazy Otto, and Scribble and Scratch.
 
 As we talked about the music, some names began to emerge.
 
@@ -159,9 +159,9 @@ For now, these are the identities that make sense to us.
 
 **Boy Mist** is Jullian's personal creative identity — his own music, ideas, and individual creations.
 
-**Crazy Otter** is mine.
+**Crazy Otto** is mine.
 
-I did briefly consider Crazy Otto, but I rather like Crazy Otter. It has a little more character, a little more mischief, and perhaps a better ring to it.
+I did briefly consider Crazy Otto, but I rather like Crazy Otto. It has a little more character, a little more mischief, and perhaps a better ring to it.
 
 And then there is **Scribble and Scratch**.
 
@@ -171,7 +171,7 @@ There is no strict division of labour here. We do not have to decide that one pe
 
 The whole point is that creativity can move in either direction.
 
-An idea can begin with Boy Mist and acquire a little Crazy Otter along the way. Or Crazy Otter can start something that Boy Mist takes in a completely different direction.
+An idea can begin with Boy Mist and acquire a little Crazy Otto along the way. Or Crazy Otto can start something that Boy Mist takes in a completely different direction.
 
 And when the two of us work together, Scribble and Scratch is where the magic might happen.
 
@@ -303,7 +303,7 @@ There is more to life than counting rotten fruit.
 
 This article is a personal reflection on events, conversations, and creative ideas from 16 November 2026.
 
-The musical identities Boy Mist, Crazy Otter, and Scribble and Scratch are emerging creative concepts shared by Jullian and me. The showcase and possible digital releases are ideas we are exploring, not announcements of completed projects.
+The musical identities Boy Mist, Crazy Otto, and Scribble and Scratch are emerging creative concepts shared by Jullian and me. The showcase and possible digital releases are ideas we are exploring, not announcements of completed projects.
 
 The reflections on friendship, forgiveness, and healing are personal. They are not intended to present every side of the events described, but to explain how those experiences have affected my own thinking.
 
