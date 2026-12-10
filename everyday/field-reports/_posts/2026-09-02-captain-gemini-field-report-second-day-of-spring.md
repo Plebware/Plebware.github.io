@@ -46,7 +46,7 @@ There are moments when a person would dearly love to put the world on hold for a
 
 This isn't one of those moments.
 
-Julian has recently lost his mother, and the circumstances surrounding the household mean that work still has to continue.
+Jullian has recently lost his mother, and the circumstances surrounding the household mean that work still has to continue.
 
 There are bills.
 
