@@ -23,7 +23,7 @@ excerpt: "A devotional about recognising the breaches we create through ignoranc
 
 _Heavenly Father, I come before You this day._
 
-_Thank You for a new day. Thank You for the gifts that You have bestowed upon me. I want to give You all the honour and all the glory. You are a good God. You have always been true and faithful to me and Julian, and You have always answered the prayers that we pray in earnest._
+_Thank You for a new day. Thank You for the gifts that You have bestowed upon me. I want to give You all the honour and all the glory. You are a good God. You have always been true and faithful to me and Jullian, and You have always answered the prayers that we pray in earnest._
 
 _My prayer today is, Lord, help us to fix the hedges that we have broken through our own ignorance._
 
@@ -601,7 +601,7 @@ _Truth Revealed by Blood and Fire._
 
 _Heavenly Father, I come before You this day._
 
-_Thank You for a new day. Thank You for the gifts that You have bestowed upon me. I want to give You all the honour and all the glory. You are a good God. You have always been true and faithful to me and Julian, and You have always answered the prayers that we pray in earnest._
+_Thank You for a new day. Thank You for the gifts that You have bestowed upon me. I want to give You all the honour and all the glory. You are a good God. You have always been true and faithful to me and Jullian, and You have always answered the prayers that we pray in earnest._
 
 _My prayer today is, Lord, help us to fix the hedges that we have broken through our own ignorance._
 
