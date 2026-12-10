@@ -107,7 +107,7 @@ As the neighbourhood rooster announced the arrival of a new day, I found myself 
 >
 > You know our needs better than we do. You know that simply surviving has become increasingly expensive. You know the deepest desires of our hearts.
 >
-> Lord, I do not seek great wealth. I simply ask for enough to support Julian and myself while completing the work You have called me to do.
+> Lord, I do not seek great wealth. I simply ask for enough to support Jullian and myself while completing the work You have called me to do.
 >
 > Please comfort Juelz today. The daily arguments over finances and the feeling of being exploited have become exhausting.
 >
@@ -117,7 +117,7 @@ As the neighbourhood rooster announced the arrival of a new day, I found myself 
 >
 > Help me prove them wrong through perseverance, integrity, and faithful work.
 >
-> Please provide for Julian, myself, and Taylor the cat, whom we love dearly.
+> Please provide for Jullian, myself, and Taylor the cat, whom we love dearly.
 >
 > Give us this day our daily bread.
 >
