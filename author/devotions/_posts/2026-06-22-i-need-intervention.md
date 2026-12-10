@@ -48,7 +48,7 @@ It is with reluctance and even dread that I open my thoughts and write honestly 
 
 Yet I know this: the ultimate Truth is found in Jesus Christ, our Lord and Saviour.
 
-From practical experience, I know that Julian and I are struggling to make ends meet. Missing even one day of income can have serious consequences. Losing multiple days can create a situation where every decision becomes critical.
+From practical experience, I know that Jullian and I are struggling to make ends meet. Missing even one day of income can have serious consequences. Losing multiple days can create a situation where every decision becomes critical.
 
 Food becomes limited. Gas runs low. Electricity becomes something that must constantly be managed. The daily question becomes: "What needs attention first?"
 
