@@ -156,7 +156,7 @@ In the middle of all these thoughts, there is also something encouraging.
 
 My army friend Andrew has blessed us with groceries again.
 
-He sent me a WhatsApp to make sure Julian would be around to receive them, or that he could send them through Checkers Sixty60.
+He sent me a WhatsApp to make sure Jullian would be around to receive them, or that he could send them through Checkers Sixty60.
 
 That means there should be some decent food waiting for us tonight.
 
