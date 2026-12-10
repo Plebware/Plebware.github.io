@@ -163,7 +163,7 @@ The different jobs may appear unrelated, but they all relied on the same practic
 
 ## 🌐 2006 Onwards — The Beginning of PlebWare.
 
-In **2006**, I met **Julian Boyd de Villiers**, known to me as Juelz. He became a friend, creative partner and an important part of my life. We began working together on ideas, online platforms and creative projects.
+In **2006**, I met **Jullian Boyd de Villiers**, known to me as Juelz. He became a friend, creative partner and an important part of my life. We began working together on ideas, online platforms and creative projects.
 
 Juelz brought audio-production skills into the collaboration, and we also worked with **Martin de Walt** during the early development of the PlebWare identity.
 
