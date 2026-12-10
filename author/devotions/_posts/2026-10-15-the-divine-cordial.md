@@ -22,7 +22,7 @@ date: 2026-10-15
 
 _Heavenly Father, I come before You this morning, and from the forge of Your fire, Your holy fire of cleansing and purification, I remember how silver is purified by fire while the silversmith carefully turns up the heat._
 
-_Lord, I thank You for the trials and tribulations that Julian and I, many of my friends, and many readers of this devotion are going through. Lord, it is hard. But we know that Paul encourages us to give thanks in all circumstances. Therefore, Lord, I thank You for the difficulties, for I know, beyond a shadow of doubt, that You are able to work all things together for good for those who love You and are called according to Your purpose._
+_Lord, I thank You for the trials and tribulations that Jullian and I, many of my friends, and many readers of this devotion are going through. Lord, it is hard. But we know that Paul encourages us to give thanks in all circumstances. Therefore, Lord, I thank You for the difficulties, for I know, beyond a shadow of doubt, that You are able to work all things together for good for those who love You and are called according to Your purpose._
 
 _So I pray, Lord, that this devotion, even though it has been the hardest devotion I have put together, will be a blessing to everybody who reads it. In Jesus' precious name. Amen._
 
@@ -314,7 +314,7 @@ _But most importantly, Lord, help us to become a holy nation once again, a royal
 
 _Make us a people who do not merely speak about Your mercy, but extend mercy to those who are hurting. Make us a people who do not offer shallow explanations to the suffering, but stand beside them with compassion, prayer, practical help, and the truth of Your Word._
 
-_Father, I pray especially for Julian, for my friends, and for every reader who feels that the burdens of life have become too heavy. Strengthen the weak, comfort the grieving, guide those who are confused, provide for those in need, and restore hope to those who are discouraged._
+_Father, I pray especially for Jullian, for my friends, and for every reader who feels that the burdens of life have become too heavy. Strengthen the weak, comfort the grieving, guide those who are confused, provide for those in need, and restore hope to those who are discouraged._
 
 _Help us remember that suffering itself is not necessarily good, but that You are able to bring good even from circumstances that wound us deeply._
 
@@ -370,7 +370,7 @@ _Based on Thomas Watson's Christian work, All Things for Good._
 
 _Heavenly Father, I come before You this morning, and from the forge of Your fire, Your holy fire of cleansing and purification, I remember how silver is purified by fire while the silversmith carefully turns up the heat._
 
-_Lord, I thank You for the trials and tribulations that Julian and I, many of my friends, and many readers of this devotion are going through. Lord, it is hard. But we know that Paul encourages us to give thanks in all circumstances. Therefore, Lord, I thank You for the difficulties, for I know, beyond a shadow of doubt, that You are able to work all things together for good for those who love You and are called according to Your purpose._
+_Lord, I thank You for the trials and tribulations that Jullian and I, many of my friends, and many readers of this devotion are going through. Lord, it is hard. But we know that Paul encourages us to give thanks in all circumstances. Therefore, Lord, I thank You for the difficulties, for I know, beyond a shadow of doubt, that You are able to work all things together for good for those who love You and are called according to Your purpose._
 
 _So I pray, Lord, that this devotion, even though it has been the hardest devotion I have put together, will be a blessing to everybody who reads it. In Jesus' precious name. Amen._
 
@@ -600,7 +600,7 @@ _But most importantly, Lord, help us to become a holy nation once again, a royal
 
 _Make us a people who do not merely speak about Your mercy, but extend mercy to those who are hurting. Make us a people who do not offer shallow explanations to the suffering, but stand beside them with compassion, prayer, practical help, and the truth of Your Word._
 
-_Father, I pray especially for Julian, for my friends, and for every reader who feels that the burdens of life have become too heavy. Strengthen the weak, comfort the grieving, guide those who are confused, provide for those in need, and restore hope to those who are discouraged._
+_Father, I pray especially for Jullian, for my friends, and for every reader who feels that the burdens of life have become too heavy. Strengthen the weak, comfort the grieving, guide those who are confused, provide for those in need, and restore hope to those who are discouraged._
 
 _Help us remember that suffering itself is not necessarily good, but that You are able to bring good even from circumstances that wound us deeply._
 
