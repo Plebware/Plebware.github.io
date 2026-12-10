@@ -124,7 +124,7 @@ Grant and Cindy were Christians.
 
 Grant served as a Life Group leader.
 
-He was involved in helping people who were struggling, including Julian's cousin James Thompson and his wife, Rakeshni, during a difficult period in their lives.
+He was involved in helping people who were struggling, including Jullian's cousin James Thompson and his wife, Rakeshni, during a difficult period in their lives.
 
 That matters to me.
 
@@ -604,7 +604,7 @@ Grant and Cindy were Christians.
 
 Grant served as a Life Group leader.
 
-He was involved in helping people who were struggling, including Julian's cousin James Thompson and his wife, Rakeshni, during a difficult period in their lives.
+He was involved in helping people who were struggling, including Jullian's cousin James Thompson and his wife, Rakeshni, during a difficult period in their lives.
 
 That matters to me.
 
