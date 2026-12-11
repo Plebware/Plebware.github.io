@@ -3,7 +3,8 @@ layout: post
 title: "How Long Would Voyager 1 Take to Travel One Light-Year?"
 date: 2026-12-11
 description: "Voyager 1 took nearly 50 years to travel one light-day. Discover how fast it is moving in kilometres and miles per hour, and why crossing one light-year would take roughly 18,000 years."
-category: "study"
+categories: [study, space-science]
+permalink: /study/space-science/2026/12/11/how-long-would-voyager-1-take-to-travel-one-light-year/
 tags: [astronomy, space-science, Voyager-1, NASA, light-years, light-days, space-exploration, physics, interstellar-travel]
 mode: "study"
 author: "Otto Brinkmeier"
