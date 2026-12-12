@@ -227,7 +227,7 @@ sitemap: false
     });
   })();
   </script>
-  <p class="pw-note">Some technical and code-heavy articles are intentionally not enabled for read-aloud.</p>
+  <p class="pw-note">The published-article total combines all five publishing sites; the PlebVox figure currently reflects the main PlebWare repository only. Some technical and code-heavy articles are intentionally not enabled for read-aloud.</p>
 </section>
 
 <section class="pw-section pw-bottom-cta" aria-labelledby="everyday-cta-heading">
