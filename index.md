@@ -510,3 +510,5 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
 
 <!-- SPACE -->
 <!-- Rebuild with the shared PlebWare theme navigation and project landing-page styles. -->
+
+<!-- Refresh shared navigation after project-specific archive dropdowns were added. -->
