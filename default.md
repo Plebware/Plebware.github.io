@@ -188,9 +188,45 @@ sitemap: false
     {% endif %}
   {% endfor %}
   <div class="pw-stat-strip">
-    <div class="pw-stat"><strong>{{ site.posts.size }}</strong><span>Published articles.</span></div>
+    <div class="pw-stat"><strong id="ecosystem-article-count" aria-live="polite">{{ site.posts.size }}</strong><span id="ecosystem-article-count-label">Published articles across the five publishing sites (loading total…).</span></div>
     <div class="pw-stat"><strong>{{ plebvox_count }}</strong><span>Articles enabled for PlebVox.</span></div>
   </div>
+  <script>
+  (() => {
+    const countElement = document.getElementById('ecosystem-article-count');
+    const labelElement = document.getElementById('ecosystem-article-count-label');
+    if (!countElement || !labelElement) return;
+
+    const countUrls = [
+      {{ '/article-count.json' | relative_url | jsonify }},
+      {{ '/PlebMachine/article-count.json' | relative_url | jsonify }},
+      {{ '/PlebCircle/article-count.json' | relative_url | jsonify }},
+      {{ '/otto/article-count.json' | relative_url | jsonify }},
+      {{ '/juelz-plebcore/article-count.json' | relative_url | jsonify }}
+    ];
+
+    Promise.all(countUrls.map(url =>
+      fetch(url, { cache: 'no-store' }).then(response => {
+        if (!response.ok) throw new Error('An article count could not be loaded.');
+        return response.json();
+      })
+    ))
+    .then(counts => {
+      const total = counts.reduce((sum, item) => {
+        const value = Number(item.count);
+        if (!Number.isSafeInteger(value) || value < 0) {
+          throw new Error('An article count was invalid.');
+        }
+        return sum + value;
+      }, 0);
+      countElement.textContent = total.toLocaleString();
+      labelElement.textContent = 'Published articles across all five publishing sites.';
+    })
+    .catch(() => {
+      labelElement.textContent = 'Main PlebWare articles · ecosystem total temporarily unavailable.';
+    });
+  })();
+  </script>
   <p class="pw-note">Some technical and code-heavy articles are intentionally not enabled for read-aloud.</p>
 </section>
 
