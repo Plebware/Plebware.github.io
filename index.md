@@ -412,7 +412,7 @@ description: "PlebWare is an independent publishing and learning hub for practic
     });
   })();
   </script>
-  <p class="pw-note">Verification counts recognise the published article markers. PlebVoxed means the full audio rendition has been listened to and approved by a human moderator. An article may count as both human-reviewed and PlebVoxed.</p>
+  <p class="pw-note">The published-article total combines all five publishing sites. The PlebVox, human-reviewed and PlebVoxed figures currently reflect the main PlebWare repository only. Verification counts recognise the published article markers. PlebVoxed means the full audio rendition has been listened to and approved by a human moderator. An article may count as both human-reviewed and PlebVoxed.</p>
 </section>
 
 <section class="pw-section pw-bottom-cta" aria-labelledby="everyday-cta-heading">
