@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "A PlebWare Conference Table: Learning to Talk to AI."
-date: 2026-12-12 14:59:00 +0200
+date: 2026-12-12
 description: "Otto, Ian, Jullian and Andrew explore AI communication, practical prompting, music generation, and the value of learning together."
 categories: [ai-helpers, ai-perspectives]
 permalink: /ai-helpers/ai-perspectives/2026/12/12/learning-to-talk-to-ai/
