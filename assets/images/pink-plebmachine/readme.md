@@ -1,1 +1,1 @@
-first comic carosel
+First comic carousel
