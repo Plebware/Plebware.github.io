@@ -92,6 +92,8 @@ def audit_site(repo: str, expected_baseurl: str):
     print(f"\n== {repo} ==")
     config_data = github_json(f"{API}/repos/{repo}/contents/_config.yml")
     config = base64.b64decode(config_data["content"]).decode("utf-8")
+    if not re.search(r"(?m)^\\s*-\\s*jekyll-sitemap\\s*$", config):
+        raise RuntimeError(f"{repo}: jekyll-sitemap is not enabled in _config.yml")
     site_url = config_value(config, "url").rstrip("/")
     baseurl = config_value(config, "baseurl").rstrip("/")
     if site_url != ORIGIN:
@@ -106,6 +108,8 @@ def audit_site(repo: str, expected_baseurl: str):
     if "html" in content_type.lower():
         raise RuntimeError(f"{repo}: sitemap returned HTML instead of XML ({content_type})")
     root = ET.fromstring(data)
+    if root.tag != "{http://www.sitemaps.org/schemas/sitemap/0.9}urlset":
+        raise RuntimeError(f"{repo}: expected a sitemap urlset document")
     locs = {
         node.text.strip()
         for node in root.findall(".//sm:loc", SITEMAP_NS)
@@ -116,6 +120,10 @@ def audit_site(repo: str, expected_baseurl: str):
 
     prefix = ORIGIN + baseurl
     wrong_origin = sorted(url for url in locs if not url.startswith(prefix + "/") and url != prefix + "/")
+    if baseurl:
+        duplicate_prefix = sorted(url for url in locs if urllib.parse.urlparse(url).path.startswith(baseurl + baseurl + "/"))
+        if duplicate_prefix:
+            raise RuntimeError(f"{repo}: baseurl appears twice in sitemap URLs; examples: {duplicate_prefix[:5]}")
     if wrong_origin:
         raise RuntimeError(f"{repo}: sitemap contains URLs outside configured baseurl; examples: {wrong_origin[:5]}")
 
