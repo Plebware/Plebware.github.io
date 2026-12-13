@@ -1,1 +1,1 @@
-second comic carosell
+Second comic carousel
