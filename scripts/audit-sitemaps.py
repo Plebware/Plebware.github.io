@@ -42,16 +42,16 @@ def github_json(url: str):
 
 
 def config_value(config: str, key: str) -> str:
-    match = re.search(rf"(?m)^{re.escape(key)}:\\s*['\"]?([^'\"]*)['\"]?\\s*$", config)
+    match = re.search(rf"(?m)^{re.escape(key)}:\s*['\"]?([^'\"]*)['\"]?\s*$", config)
     if not match:
         raise RuntimeError(f"Could not read {key}: from _config.yml")
     return match.group(1).strip()
 
 
 def page_url(path: str, baseurl: str, content: str) -> str:
-    front = re.match(r"(?s)^---\\s*\\n(.*?)\\n---", content)
+    front = re.match(r"(?s)^---\s*\n(.*?)\n---", content)
     if front:
-        permalink = re.search(r"(?m)^permalink:\\s*['\"]?([^'\"]+)['\"]?\\s*$", front.group(1))
+        permalink = re.search(r"(?m)^permalink:\s*['\"]?([^'\"]+)['\"]?\s*$", front.group(1))
         if permalink:
             route = permalink.group(1).strip()
             if not route.startswith("/"):
@@ -66,13 +66,13 @@ def page_url(path: str, baseurl: str, content: str) -> str:
 
 def expected_indexes(repo: str, baseurl: str):
     tree = github_json(f"{API}/repos/{repo}/git/trees/HEAD?recursive=1").get("tree", [])
-    paths = [item["path"] for item in tree if item.get("type") == "blob" and item["path"].endswith("/index.md") or item.get("type") == "blob" and item["path"] == "index.md"]
+    paths = [item["path"] for item in tree if item.get("type") == "blob" and (item["path"].endswith("/index.md") or item["path"] == "index.md")]
     expected = set()
     for path in paths:
         raw = github_json(f"{API}/repos/{repo}/contents/{urllib.parse.quote(path)}")
         content = base64.b64decode(raw["content"]).decode("utf-8")
-        front = re.match(r"(?s)^---\\s*\\n(.*?)\\n---", content)
-        if front and re.search(r"(?m)^sitemap:\\s*false\\s*$", front.group(1), re.I):
+        front = re.match(r"(?s)^---\s*\n(.*?)\n---", content)
+        if front and re.search(r"(?m)^sitemap:\s*false\s*$", front.group(1), re.I):
             continue
         expected.add(page_url(path, baseurl, content))
     return expected
@@ -89,7 +89,7 @@ def check_live_page(url: str):
 
 
 def audit_site(repo: str, expected_baseurl: str):
-    print(f"\\n== {repo} ==")
+    print(f"\n== {repo} ==")
     config_data = github_json(f"{API}/repos/{repo}/contents/_config.yml")
     config = base64.b64decode(config_data["content"]).decode("utf-8")
     site_url = config_value(config, "url").rstrip("/")
@@ -131,7 +131,7 @@ def audit_site(repo: str, expected_baseurl: str):
             if result:
                 failures.append(result)
     if failures:
-        raise RuntimeError(f"{repo}: published index-page checks failed:\\n" + "\\n".join(failures[:12]))
+        raise RuntimeError(f"{repo}: published index-page checks failed:\n" + "\n".join(failures[:12]))
 
     print(f"PASS sitemap: {sitemap_url}")
     print(f"PASS baseurl: {baseurl or '/'}")
@@ -152,8 +152,8 @@ def audit_robots():
     required = {f"{ORIGIN}{baseurl}/sitemap.xml" for baseurl in SITES.values()}
     missing = sorted(required - declared)
     if missing:
-        raise RuntimeError("Root robots.txt is missing sitemap declarations:\\n" + "\\n".join(missing))
-    print("\\n== Host-level robots.txt ==")
+        raise RuntimeError("Root robots.txt is missing sitemap declarations:\n" + "\n".join(missing))
+    print("\n== Host-level robots.txt ==")
     print(f"PASS {ORIGIN}/robots.txt advertises all {len(required)} publishing sitemaps")
 
 
@@ -175,9 +175,9 @@ def main():
         failures.append(str(exc))
         print(f"FAIL robots.txt: {exc}")
     if failures:
-        print(f"\\nSITEMAP AUDIT FAILED ({len(failures)} issue(s)).")
+        print(f"\nSITEMAP AUDIT FAILED ({len(failures)} issue(s)).")
         return 1
-    print("\\nSITEMAP AUDIT PASSED for all five publishing sites.")
+    print("\nSITEMAP AUDIT PASSED for all five publishing sites.")
     return 0
 
 
