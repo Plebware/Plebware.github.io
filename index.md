@@ -11,7 +11,13 @@ description: "PlebWare is an independent publishing and learning hub for practic
 .pw-home .pw-gallery { width:100%; margin:1.25rem auto 0; overflow:hidden; border:1px solid var(--pw-line); border-radius:1.25rem; background:var(--pw-paper); box-shadow:0 10px 30px rgba(20,40,35,.07); }
 .pw-home .pw-gallery-stage { position:relative; display:flex; align-items:center; justify-content:center; min-width:0; min-height:0; overflow:hidden; margin-inline:auto; background:var(--pw-soft); touch-action:pan-y; }
 .pw-home .pw-mode-stage { width:min(100%,60vh); aspect-ratio:4 / 5; }
-.pw-home .pw-comic-stage { width:min(100%,133.333vh); aspect-ratio:16 / 9; }
+.pw-home .pw-comic-stage { width:min(100%,60vh); aspect-ratio:3 / 4; }
+.pw-home .pw-comic-collections { display:flex; flex-wrap:wrap; gap:.65rem; margin:1rem 0 0; }
+.pw-home .pw-comic-collection { display:flex; align-items:center; gap:.65rem; min-height:46px; padding:.7rem 1rem; border:1px solid var(--pw-line); border-radius:999px; background:var(--pw-paper); color:var(--pw-ink); font:inherit; font-weight:800; cursor:pointer; }
+.pw-home .pw-comic-collection span { color:var(--pw-muted); font-size:.78rem; font-weight:700; }
+.pw-home .pw-comic-collection.is-active { border-color:var(--pw-accent); background:var(--pw-accent); color:#fff; }
+.pw-home .pw-comic-collection.is-active span { color:#fff; opacity:.85; }
+.pw-home .pw-comic-collection:focus-visible { outline:3px solid var(--pw-accent); outline-offset:3px; }
 .pw-home .pw-gallery-stage img { display:block !important; flex:0 1 auto; width:auto !important; height:auto !important; min-width:0 !important; min-height:0 !important; max-width:100% !important; max-height:100% !important; object-fit:unset !important; object-position:center; aspect-ratio:auto !important; }
 .pw-home .pw-gallery-stage img[hidden] { display:none; }
 .pw-home .pw-gallery-stage a { display:flex; width:100%; height:100%; min-width:0; min-height:0; align-items:center; justify-content:center; }
@@ -38,10 +44,12 @@ description: "PlebWare is an independent publishing and learning hub for practic
 .pw-home .pw-gallery button:focus-visible,.pw-home .pw-gallery a:focus-visible,.pw-home .pw-image-viewer button:focus-visible { outline:3px solid var(--pw-accent); outline-offset:3px; }
 @media (orientation:landscape) and (max-height:520px) {
  .pw-home .pw-mode-stage { width:min(100%,46.4vh); }
- .pw-home .pw-comic-stage { width:min(100%,103.111vh); }
+ .pw-home .pw-comic-stage { width:min(100%,46.4vh); }
 }
 @media (max-width:560px) {
  .pw-home .pw-gallery-caption { align-items:flex-start; flex-direction:column; gap:.35rem; padding:.8rem; }
+ .pw-home .pw-comic-collections { gap:.45rem; }
+ .pw-home .pw-comic-collection { min-height:44px; padding:.6rem .8rem; font-size:.9rem; }
  .pw-home .pw-gallery-meta { font-size:.78rem; white-space:normal; }
  .pw-home .pw-gallery-arrow { width:2.65rem; height:2.65rem; }
  .pw-home .pw-gallery-arrow.prev { left:.45rem; } .pw-home .pw-gallery-arrow.next { right:.45rem; }
@@ -152,39 +160,42 @@ description: "PlebWare is an independent publishing and learning hub for practic
   <div class="pw-section-head">
     <div><p class="pw-eyebrow">Stories in pictures.</p><h2 id="comic-gallery-heading">The PlebWare comic gallery.</h2></div>
   </div>
-  <p class="pw-section-intro">A visual collection of published illustrations from Author → Comics. Browse the artwork without leaving the homepage.</p>
+  <p class="pw-section-intro">Explore two illustrated collections: the Pink PlebMachine and the journey from trains to technology. Choose a collection, then browse each image at its original proportions.</p>
+  <div class="pw-comic-collections" role="group" aria-label="Choose a comic collection">
+    <button class="pw-comic-collection is-active" type="button" data-comic-collection="pink" aria-pressed="true">Pink PlebMachine <span>7 images</span></button>
+    <button class="pw-comic-collection" type="button" data-comic-collection="trains" aria-pressed="false">Trains to Tech <span>10 images</span></button>
+  </div>
   <div class="pw-gallery" data-gallery="comics">
     <div class="pw-gallery-stage pw-comic-stage">
       <img data-comic-image src="" alt="" hidden>
-      <button class="pw-gallery-arrow prev" type="button" data-prev aria-label="Previous comic">‹</button>
-      <button class="pw-gallery-arrow next" type="button" data-next aria-label="Next comic">›</button>
+      <button class="pw-gallery-arrow prev" type="button" data-prev aria-label="Previous image">‹</button>
+      <button class="pw-gallery-arrow next" type="button" data-next aria-label="Next image">›</button>
       <button class="pw-gallery-expand" type="button" data-expand>⛶ Expand image</button>
     </div>
-    <div class="pw-gallery-caption pw-comic-caption">
-      <div><p class="pw-eyebrow">Author Comics · <span data-count>Loading gallery…</span></p><h3 data-comic-title>Finding published comics…</h3><p>Selected artwork from the published comic collection.</p></div>
-      <span class="pw-gallery-meta">Display only.</span>
+    <div class="pw-gallery-caption pw-comic-caption" aria-live="polite">
+      <div><p class="pw-eyebrow"><span data-comic-collection-label>Pink PlebMachine</span> · <span data-count>1 / 7</span></p><h3 data-comic-title>Pink PlebMachine · 01</h3><p>Use the arrows or swipe to browse. Select the image or expand it for a closer look.</p></div>
+      <span class="pw-gallery-meta">Original image proportions.</span>
     </div>
     <div class="pw-gallery-progress" aria-hidden="true"><span data-progress></span></div>
   </div>
   <div hidden aria-hidden="true" id="pw-comic-sources">
-    {% assign comic_posts = site.posts | where_exp: "post", "post.path contains 'author/comics/_posts/'" | sort: 'date' | reverse %}
-    {% for post in comic_posts %}
-      {% assign image_parts = post.content | split: '<img' %}
-      {% if image_parts.size > 1 %}
-        {% assign image_tag = image_parts[1] %}
-        {% assign double_parts = image_tag | split: 'src="' %}
-        {% assign single_parts = image_tag | split: "src='" %}
-        {% assign comic_image = '' %}
-        {% if double_parts.size > 1 %}
-          {% assign comic_image = double_parts[1] | split: '"' | first | strip %}
-        {% elsif single_parts.size > 1 %}
-          {% assign comic_image = single_parts[1] | split: "'" | first | strip %}
-        {% endif %}
-        {% unless comic_image == '' or comic_image contains 'transparent-spacer' or comic_image contains 'polished-reviewed' or comic_image contains 'plebvox-verified' %}
-          <span data-comic-source data-image="{{ comic_image | escape }}" data-title="{{ post.title | escape }}"></span>
-        {% endunless %}
-      {% endif %}
-    {% endfor %}
+    <span data-comic-source data-collection="pink" data-image="{{ '/assets/images/pink-plebmachine/pink-plebmachine-01.webp' | relative_url }}" data-title="Pink PlebMachine · 01"></span>
+    <span data-comic-source data-collection="pink" data-image="{{ '/assets/images/pink-plebmachine/pink-plebmachine-02.webp' | relative_url }}" data-title="Pink PlebMachine · 02"></span>
+    <span data-comic-source data-collection="pink" data-image="{{ '/assets/images/pink-plebmachine/pink-plebmachine-03.webp' | relative_url }}" data-title="Pink PlebMachine · 03"></span>
+    <span data-comic-source data-collection="pink" data-image="{{ '/assets/images/pink-plebmachine/pink-plebmachine-04.webp' | relative_url }}" data-title="Pink PlebMachine · 04"></span>
+    <span data-comic-source data-collection="pink" data-image="{{ '/assets/images/pink-plebmachine/pink-plebmachine-05.webp' | relative_url }}" data-title="Pink PlebMachine · 05"></span>
+    <span data-comic-source data-collection="pink" data-image="{{ '/assets/images/pink-plebmachine/pink-plebmachine-06.webp' | relative_url }}" data-title="Pink PlebMachine · 06"></span>
+    <span data-comic-source data-collection="pink" data-image="{{ '/assets/images/pink-plebmachine/pink-plebmachine-07.webp' | relative_url }}" data-title="Pink PlebMachine · 07"></span>
+    <span data-comic-source data-collection="trains" data-image="{{ '/assets/images/trains-to-tech/trains-to-tech-01.webp' | relative_url }}" data-title="Trains to Tech · 01"></span>
+    <span data-comic-source data-collection="trains" data-image="{{ '/assets/images/trains-to-tech/trains-to-tech-02.webp' | relative_url }}" data-title="Trains to Tech · 02"></span>
+    <span data-comic-source data-collection="trains" data-image="{{ '/assets/images/trains-to-tech/trains-to-tech-03.webp' | relative_url }}" data-title="Trains to Tech · 03"></span>
+    <span data-comic-source data-collection="trains" data-image="{{ '/assets/images/trains-to-tech/trains-to-tech-04.webp' | relative_url }}" data-title="Trains to Tech · 04"></span>
+    <span data-comic-source data-collection="trains" data-image="{{ '/assets/images/trains-to-tech/trains-to-tech-05.webp' | relative_url }}" data-title="Trains to Tech · 05"></span>
+    <span data-comic-source data-collection="trains" data-image="{{ '/assets/images/trains-to-tech/trains-to-tech-06.webp' | relative_url }}" data-title="Trains to Tech · 06"></span>
+    <span data-comic-source data-collection="trains" data-image="{{ '/assets/images/trains-to-tech/trains-to-tech-07.webp' | relative_url }}" data-title="Trains to Tech · 07"></span>
+    <span data-comic-source data-collection="trains" data-image="{{ '/assets/images/trains-to-tech/trains-to-tech-08.webp' | relative_url }}" data-title="Trains to Tech · 08"></span>
+    <span data-comic-source data-collection="trains" data-image="{{ '/assets/images/trains-to-tech/trains-to-tech-09.webp' | relative_url }}" data-title="Trains to Tech · 09"></span>
+    <span data-comic-source data-collection="trains" data-image="{{ '/assets/images/trains-to-tech/trains-to-tech-10.webp' | relative_url }}" data-title="Trains to Tech · 10"></span>
   </div>
 </section>
 <!-- PLEBVOX:END -->
@@ -234,8 +245,9 @@ description: "PlebWare is an independent publishing and learning hub for practic
     if(e.key==='ArrowRight'){e.preventDefault();activeIndex=(activeIndex+1)%activeItems.length;updateViewer();}
     if(e.key==='ArrowLeft'){e.preventDefault();activeIndex=(activeIndex-1+activeItems.length)%activeItems.length;updateViewer();}
   });
-  const setup=(root,items,kind)=>{
-    if(!root||!items.length)return;
+  const setup=(root,initialItems,kind)=>{
+    if(!root||!initialItems.length)return null;
+    let items=initialItems;
     let index=0;
     const img=root.querySelector(kind==='modes'?'[data-main-image]':'[data-comic-image]');
     const link=root.querySelector('[data-main-link]');
@@ -261,19 +273,39 @@ description: "PlebWare is an independent publishing and learning hub for practic
     stage.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-touchX;if(Math.abs(d)>45){index=(index+(d<0?1:-1)+items.length)%items.length;update();}},{passive:true});
     img.addEventListener('click',()=>{if(kind==='comics')openViewer(items,index);});
     update();
+    return nextItems=>{
+      if(!nextItems.length)return;
+      items=nextItems;index=0;update();
+    };
   };
-  const comicSources=[...document.querySelectorAll('[data-comic-source]')].map(el=>({image:el.dataset.image,title:el.dataset.title,alt:el.dataset.title}));
-  const loadComics=async()=>{
-    const checks=await Promise.all(comicSources.map(item=>new Promise(resolve=>{
-      const probe=new Image();probe.onload=()=>resolve(item);probe.onerror=()=>resolve(null);probe.src=item.image;
-    })));
-    const valid=checks.filter(Boolean);
-    const comicRoot=document.querySelector('[data-gallery="comics"]');
-    if(!valid.length){comicRoot.querySelector('[data-comic-title]').textContent='No comic illustrations could be loaded.';comicRoot.querySelector('[data-count]').textContent='0 comics';comicRoot.querySelector('[data-expand]').disabled=true;comicRoot.querySelector('[data-prev]').disabled=true;comicRoot.querySelector('[data-next]').disabled=true;return;}
-    setup(comicRoot,valid,'comics');
+  const comicSources=[...document.querySelectorAll('[data-comic-source]')].map(el=>({
+    collection:el.dataset.collection,
+    image:el.dataset.image,
+    title:el.dataset.title,
+    alt:el.dataset.title
+  }));
+  const comicCollections={
+    pink:comicSources.filter(item=>item.collection==='pink'),
+    trains:comicSources.filter(item=>item.collection==='trains')
   };
+  const comicRoot=document.querySelector('[data-gallery="comics"]');
+  const setComicItems=setup(comicRoot,comicCollections.pink,'comics');
+  const collectionLabel=comicRoot.querySelector('[data-comic-collection-label]');
+  document.querySelectorAll('[data-comic-collection]').forEach(button=>{
+    button.addEventListener('click',()=>{
+      const key=button.dataset.comicCollection;
+      const items=comicCollections[key];
+      if(!items||!items.length||!setComicItems)return;
+      setComicItems(items);
+      collectionLabel.textContent=key==='pink'?'Pink PlebMachine':'Trains to Tech';
+      document.querySelectorAll('[data-comic-collection]').forEach(option=>{
+        const selected=option===button;
+        option.classList.toggle('is-active',selected);
+        option.setAttribute('aria-pressed',String(selected));
+      });
+    });
+  });
   setup(document.querySelector('[data-gallery="modes"]'),topics,'modes');
-  loadComics();
 })();
 </script>
 
