@@ -92,7 +92,7 @@ def audit_site(repo: str, expected_baseurl: str):
     print(f"\n== {repo} ==")
     config_data = github_json(f"{API}/repos/{repo}/contents/_config.yml")
     config = base64.b64decode(config_data["content"]).decode("utf-8")
-    if not re.search(r"(?m)^\\s*-\\s*jekyll-sitemap\\s*$", config):
+    if not re.search(r"(?m)^\s*-\s*jekyll-sitemap\s*$", config):
         raise RuntimeError(f"{repo}: jekyll-sitemap is not enabled in _config.yml")
     site_url = config_value(config, "url").rstrip("/")
     baseurl = config_value(config, "baseurl").rstrip("/")
