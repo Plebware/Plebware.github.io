@@ -51,7 +51,7 @@ def config_value(config: str, key: str) -> str:
 def page_url(path: str, baseurl: str, content: str) -> str:
     front = re.match(r"(?s)^---\s*\n(.*?)\n---", content)
     if front:
-        permalink = re.search(r"(?m)^permalink:[ \t]*['\"]?([^'\"]+)['\"]?[ \t]*$", front.group(1))
+        permalink = re.search(r"(?m)^permalink:[ \t]*['\"]?([^'\"\r\n]+)['\"]?[ \t]*$", front.group(1))
         if permalink:
             route = permalink.group(1).strip()
             if not route.startswith("/"):
