@@ -13,7 +13,6 @@ permissions:
 
 jobs:
   sitemap-audit:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - name: Check out PlebWare
