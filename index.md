@@ -161,7 +161,13 @@ description: "PlebWare is an independent publishing and learning hub for practic
   <div class="pw-section-head">
     <div><p class="pw-eyebrow">Stories in pictures.</p><h2 id="comic-gallery-heading">The PlebWare comic gallery.</h2></div>
   </div>
-  <p class="pw-section-intro">Explore two illustrated collections: the Pink PlebMachine and the journey from trains to technology. Choose a collection, then browse each image at its original proportions.</p>
+  <p class="pw-section-intro">Explore six illustrated collections, each with its own subject, humour and perspective. Choose a collection, then browse each image at its original proportions.</p>
+  <div class="pw-note">
+    <p><strong>Man vs Machine.</strong> A look at what happens when machines replace people, and the changing relationship between human workers and technology.</p>
+    <p><strong>CSSTS — Chronic Selective Short Temper Syndrome.</strong> A fictional condition with a name as long as the temper can be short. This collection explores the comic side of selective irritability.</p>
+    <p><strong>Bad Hair Day.</strong> A collection about struggles, setbacks and those days when life simply refuses to cooperate.</p>
+    <p><strong>Circus of Plates.</strong> Otto's experience of being forced to juggle too many responsibilities at once. It reflects his dislike of constant multitasking and his belief in quality over quantity.</p>
+  </div>
   <div class="pw-comic-collections" role="group" aria-label="Choose a comic collection">
     <button class="pw-comic-collection is-active" type="button" data-comic-collection="pink" aria-pressed="true">Pink PlebMachine <span>7 images</span></button>
     <button class="pw-comic-collection" type="button" data-comic-collection="trains" aria-pressed="false">Trains to Tech <span>10 images</span></button>
