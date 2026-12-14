@@ -163,6 +163,8 @@ description: "PlebWare is an independent publishing and learning hub for practic
   </div>
   <p class="pw-section-intro">Explore six illustrated collections, each with its own subject, humour and perspective. Choose a collection, then browse each image at its original proportions.</p>
   <div class="pw-note">
+    <p><strong>Pink PlebMachine.</strong> The history of PlebMachine, told through a colourful illustrated collection inspired by Pink Floyd's <em>Another Brick in the Wall</em>.</p>
+    <p><strong>Trains to Tech.</strong> Otto's life story told in cartoon form, tracing his journey from working with trains to a life shaped by technology.</p>
     <p><strong>Man vs Machine.</strong> A look at what happens when machines replace people, and the changing relationship between human workers and technology.</p>
     <p><strong>CSSTS — Chronic Selective Short Temper Syndrome.</strong> A fictional condition with a name as long as the temper can be short. This collection explores the comic side of selective irritability.</p>
     <p><strong>Bad Hair Day.</strong> A collection about struggles, setbacks and those days when life simply refuses to cooperate.</p>
