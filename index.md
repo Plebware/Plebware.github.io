@@ -11,7 +11,7 @@ description: "PlebWare is an independent publishing and learning hub for practic
 .pw-home .pw-gallery { width:100%; margin:1.25rem auto 0; overflow:hidden; border:1px solid var(--pw-line); border-radius:1.25rem; background:var(--pw-paper); box-shadow:0 10px 30px rgba(20,40,35,.07); }
 .pw-home .pw-gallery-stage { position:relative; display:flex; align-items:center; justify-content:center; min-width:0; min-height:0; overflow:hidden; margin-inline:auto; background:var(--pw-soft); touch-action:pan-y; }
 .pw-home .pw-mode-stage { width:min(100%,60vh); aspect-ratio:4 / 5; }
-.pw-home .pw-comic-stage { width:min(100%,60vh); aspect-ratio:3 / 4; }
+.pw-home .pw-comic-stage { width:100%; max-width:100%; aspect-ratio:3 / 4; }
 .pw-home .pw-comic-collections { display:flex; flex-wrap:wrap; gap:.65rem; margin:1rem 0 0; }
 .pw-home .pw-comic-collection { display:flex; align-items:center; gap:.65rem; min-height:46px; padding:.7rem 1rem; border:1px solid var(--pw-line); border-radius:999px; background:var(--pw-paper); color:var(--pw-ink); font:inherit; font-weight:800; cursor:pointer; }
 .pw-home .pw-comic-collection span { color:var(--pw-muted); font-size:.78rem; font-weight:700; }
@@ -44,7 +44,7 @@ description: "PlebWare is an independent publishing and learning hub for practic
 .pw-home .pw-gallery button:focus-visible,.pw-home .pw-gallery a:focus-visible,.pw-home .pw-image-viewer button:focus-visible { outline:3px solid var(--pw-accent); outline-offset:3px; }
 @media (orientation:landscape) and (max-height:520px) {
  .pw-home .pw-mode-stage { width:min(100%,46.4vh); }
- .pw-home .pw-comic-stage { width:min(100%,46.4vh); }
+ /* Comic gallery remains full-width in landscape as well. */
 }
 @media (max-width:560px) {
  .pw-home .pw-gallery-caption { align-items:flex-start; flex-direction:column; gap:.35rem; padding:.8rem; }
