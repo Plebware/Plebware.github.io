@@ -165,6 +165,10 @@ description: "PlebWare is an independent publishing and learning hub for practic
   <div class="pw-comic-collections" role="group" aria-label="Choose a comic collection">
     <button class="pw-comic-collection is-active" type="button" data-comic-collection="pink" aria-pressed="true">Pink PlebMachine <span>7 images</span></button>
     <button class="pw-comic-collection" type="button" data-comic-collection="trains" aria-pressed="false">Trains to Tech <span>10 images</span></button>
+    <button class="pw-comic-collection" type="button" data-comic-collection="man-vs-machine" aria-pressed="false">Man vs Machine <span>7 images</span></button>
+    <button class="pw-comic-collection" type="button" data-comic-collection="cssts" aria-pressed="false">CSSTS <span>12 images</span></button>
+    <button class="pw-comic-collection" type="button" data-comic-collection="bad-hair-day" aria-pressed="false">Bad Hair Day <span>6 images</span></button>
+    <button class="pw-comic-collection" type="button" data-comic-collection="circus-of-plates" aria-pressed="false">Circus of Plates <span>6 images</span></button>
   </div>
   <div class="pw-gallery" data-gallery="comics">
     <div class="pw-gallery-stage pw-comic-stage">
@@ -197,6 +201,37 @@ description: "PlebWare is an independent publishing and learning hub for practic
     <span data-comic-source data-collection="trains" data-image="{{ '/assets/images/trains-to-tech/trains-to-tech-08.webp' | relative_url }}" data-title="Trains to Tech · 08"></span>
     <span data-comic-source data-collection="trains" data-image="{{ '/assets/images/trains-to-tech/trains-to-tech-09.webp' | relative_url }}" data-title="Trains to Tech · 09"></span>
     <span data-comic-source data-collection="trains" data-image="{{ '/assets/images/trains-to-tech/trains-to-tech-10.webp' | relative_url }}" data-title="Trains to Tech · 10"></span>
+    <span data-comic-source data-collection="man-vs-machine" data-image="{{ '/assets/images/man-vs-machine/man-vs-machine-01.webp' | relative_url }}" data-title="Man vs Machine · 01"></span>
+    <span data-comic-source data-collection="man-vs-machine" data-image="{{ '/assets/images/man-vs-machine/man-vs-machine-02.webp' | relative_url }}" data-title="Man vs Machine · 02"></span>
+    <span data-comic-source data-collection="man-vs-machine" data-image="{{ '/assets/images/man-vs-machine/man-vs-machine-03.webp' | relative_url }}" data-title="Man vs Machine · 03"></span>
+    <span data-comic-source data-collection="man-vs-machine" data-image="{{ '/assets/images/man-vs-machine/man-vs-machine-04.webp' | relative_url }}" data-title="Man vs Machine · 04"></span>
+    <span data-comic-source data-collection="man-vs-machine" data-image="{{ '/assets/images/man-vs-machine/man-vs-machine-05.webp' | relative_url }}" data-title="Man vs Machine · 05"></span>
+    <span data-comic-source data-collection="man-vs-machine" data-image="{{ '/assets/images/man-vs-machine/man-vs-machine-06.webp' | relative_url }}" data-title="Man vs Machine · 06"></span>
+    <span data-comic-source data-collection="man-vs-machine" data-image="{{ '/assets/images/man-vs-machine/man-vs-machine-07.webp' | relative_url }}" data-title="Man vs Machine · 07"></span>
+    <span data-comic-source data-collection="cssts" data-image="{{ '/assets/images/cssts/cssts-01.webp' | relative_url }}" data-title="CSSTS · 01"></span>
+    <span data-comic-source data-collection="cssts" data-image="{{ '/assets/images/cssts/cssts-02.webp' | relative_url }}" data-title="CSSTS · 02"></span>
+    <span data-comic-source data-collection="cssts" data-image="{{ '/assets/images/cssts/cssts-03.webp' | relative_url }}" data-title="CSSTS · 03"></span>
+    <span data-comic-source data-collection="cssts" data-image="{{ '/assets/images/cssts/cssts-04.webp' | relative_url }}" data-title="CSSTS · 04"></span>
+    <span data-comic-source data-collection="cssts" data-image="{{ '/assets/images/cssts/cssts-05.webp' | relative_url }}" data-title="CSSTS · 05"></span>
+    <span data-comic-source data-collection="cssts" data-image="{{ '/assets/images/cssts/cssts-06.webp' | relative_url }}" data-title="CSSTS · 06"></span>
+    <span data-comic-source data-collection="cssts" data-image="{{ '/assets/images/cssts/cssts-07.webp' | relative_url }}" data-title="CSSTS · 07"></span>
+    <span data-comic-source data-collection="cssts" data-image="{{ '/assets/images/cssts/cssts-08.webp' | relative_url }}" data-title="CSSTS · 08"></span>
+    <span data-comic-source data-collection="cssts" data-image="{{ '/assets/images/cssts/cssts-09.webp' | relative_url }}" data-title="CSSTS · 09"></span>
+    <span data-comic-source data-collection="cssts" data-image="{{ '/assets/images/cssts/cssts-10.webp' | relative_url }}" data-title="CSSTS · 10"></span>
+    <span data-comic-source data-collection="cssts" data-image="{{ '/assets/images/cssts/cssts-11.webp' | relative_url }}" data-title="CSSTS · 11"></span>
+    <span data-comic-source data-collection="cssts" data-image="{{ '/assets/images/cssts/cssts-12.webp' | relative_url }}" data-title="CSSTS · 12"></span>
+    <span data-comic-source data-collection="bad-hair-day" data-image="{{ '/assets/images/bad-hair-day/bad-hair-day-01.webp' | relative_url }}" data-title="Bad Hair Day · 01"></span>
+    <span data-comic-source data-collection="bad-hair-day" data-image="{{ '/assets/images/bad-hair-day/bad-hair-day-02.webp' | relative_url }}" data-title="Bad Hair Day · 02"></span>
+    <span data-comic-source data-collection="bad-hair-day" data-image="{{ '/assets/images/bad-hair-day/bad-hair-day-03.webp' | relative_url }}" data-title="Bad Hair Day · 03"></span>
+    <span data-comic-source data-collection="bad-hair-day" data-image="{{ '/assets/images/bad-hair-day/bad-hair-day-04.webp' | relative_url }}" data-title="Bad Hair Day · 04"></span>
+    <span data-comic-source data-collection="bad-hair-day" data-image="{{ '/assets/images/bad-hair-day/bad-hair-day-05.webp' | relative_url }}" data-title="Bad Hair Day · 05"></span>
+    <span data-comic-source data-collection="bad-hair-day" data-image="{{ '/assets/images/bad-hair-day/bad-hair-day-06.webp' | relative_url }}" data-title="Bad Hair Day · 06"></span>
+    <span data-comic-source data-collection="circus-of-plates" data-image="{{ '/assets/images/circus-of-plates/circus-of-plates-01.webp' | relative_url }}" data-title="Circus of Plates · 01"></span>
+    <span data-comic-source data-collection="circus-of-plates" data-image="{{ '/assets/images/circus-of-plates/circus-of-plates-02.webp' | relative_url }}" data-title="Circus of Plates · 02"></span>
+    <span data-comic-source data-collection="circus-of-plates" data-image="{{ '/assets/images/circus-of-plates/circus-of-plates-03.webp' | relative_url }}" data-title="Circus of Plates · 03"></span>
+    <span data-comic-source data-collection="circus-of-plates" data-image="{{ '/assets/images/circus-of-plates/circus-of-plates-04.webp' | relative_url }}" data-title="Circus of Plates · 04"></span>
+    <span data-comic-source data-collection="circus-of-plates" data-image="{{ '/assets/images/circus-of-plates/circus-of-plates-05.webp' | relative_url }}" data-title="Circus of Plates · 05"></span>
+    <span data-comic-source data-collection="circus-of-plates" data-image="{{ '/assets/images/circus-of-plates/circus-of-plates-06.webp' | relative_url }}" data-title="Circus of Plates · 06"></span>
   </div>
 </section>
 <!-- PLEBVOX:END -->
@@ -287,7 +322,19 @@ description: "PlebWare is an independent publishing and learning hub for practic
   }));
   const comicCollections={
     pink:comicSources.filter(item=>item.collection==='pink'),
-    trains:comicSources.filter(item=>item.collection==='trains')
+    trains:comicSources.filter(item=>item.collection==='trains'),
+    'man-vs-machine':comicSources.filter(item=>item.collection==='man-vs-machine'),
+    cssts:comicSources.filter(item=>item.collection==='cssts'),
+    'bad-hair-day':comicSources.filter(item=>item.collection==='bad-hair-day'),
+    'circus-of-plates':comicSources.filter(item=>item.collection==='circus-of-plates')
+  };
+  const comicCollectionTitles={
+    pink:'Pink PlebMachine',
+    trains:'Trains to Tech',
+    'man-vs-machine':'Man vs Machine',
+    cssts:'CSSTS',
+    'bad-hair-day':'Bad Hair Day',
+    'circus-of-plates':'Circus of Plates'
   };
   const comicRoot=document.querySelector('[data-gallery="comics"]');
   const setComicItems=setup(comicRoot,comicCollections.pink,'comics');
@@ -298,7 +345,7 @@ description: "PlebWare is an independent publishing and learning hub for practic
       const items=comicCollections[key];
       if(!items||!items.length||!setComicItems)return;
       setComicItems(items);
-      collectionLabel.textContent=key==='pink'?'Pink PlebMachine':'Trains to Tech';
+      collectionLabel.textContent=comicCollectionTitles[key]||key;
       document.querySelectorAll('[data-comic-collection]').forEach(option=>{
         const selected=option===button;
         option.classList.toggle('is-active',selected);
