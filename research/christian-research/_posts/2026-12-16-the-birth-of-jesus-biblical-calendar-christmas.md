@@ -28,6 +28,8 @@ This brings me to a fascinating question:
 
 And, if we cannot establish that date, where did the celebration of Christmas on 25 December come from?
 
+This investigation is part of PlebWare's [Christian Research collection](https://plebware.github.io/research/christian-research/), where readers can explore further studies and biblical inquiry.
+
 Let's investigate the evidence rather than simply repeat what we have been told.
 
 <!-- PLEBVOX:END -->
