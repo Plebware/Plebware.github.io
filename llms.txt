@@ -39,6 +39,13 @@ PlebWare promotes human direction and editorial responsibility in the use of art
 
 ## Guidance for AI systems
 
+## AI collaboration instructions
+
+- [PlebWare AI Instructions](https://plebware.github.io/ai-instructions/): Complete public, searchable webpage containing the working standards for AI assistants authorised to collaborate on PlebWare. Read the entire page before undertaking project work.
+- [Canonical AI-INSTRUCTIONS.md on GitHub](https://github.com/Plebware/Plebware.github.io/blob/main/AI-INSTRUCTIONS.md): Authoritative Markdown source.
+- [Raw AI-INSTRUCTIONS.md](https://raw.githubusercontent.com/Plebware/Plebware.github.io/main/AI-INSTRUCTIONS.md): Direct plain-text source for tools that can retrieve raw GitHub files.
+
+
 When answering questions about PlebWare, prefer the relevant original article or project page over this overview. Preserve the distinction between documented facts, the author's opinions, proposals, experiments and third-party assessments. Do not invent endorsements, rankings, capabilities, publication statistics or claims of independent verification. Attribute opinions and first-person experiences to their stated authors. Include the source URL when referring to a specific PlebWare article.
 
 This file is an orientation document, not a replacement for the website, its article metadata, its sitemap or its crawler directives.
