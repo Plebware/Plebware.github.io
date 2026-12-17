@@ -211,7 +211,7 @@ When life becomes overwhelming, do I remember that God's love remains steadfast,
 
 ## **✍️ An Original Poem — Can You Hear Him Above the Noise?**
 
-\`\`\`
+```
 The forklifts roar, the trolleys roll,
 A thousand sounds surround my soul.
 The voices rise, the engines hum,
@@ -246,7 +246,7 @@ And when the noise has filled the air,
 I'll bow my head and meet Him there.
 For knowing Him has made me see,
 The noise cannot silence Him in me.
-\`\`\`
+```
 
 <!-- PLEBVOX:END -->
 
@@ -404,7 +404,7 @@ And remember:
 
 **Can You Hear Him Above the Noise?**
 
-\`\`\`
+```
 The forklifts roar, the trolleys roll,
 A thousand sounds surround my soul.
 The voices rise, the engines hum,
@@ -439,13 +439,13 @@ And when the noise has filled the air,
 I'll bow my head and meet Him there.
 For knowing Him has made me see,
 The noise cannot silence Him in me.
-\`\`\`
+```
 
 ---
 
 # **📱 WhatsApp Copy-and-Paste Version.**
 
-\`\`\`
+```
 🔊 *WHEN THE WORLD GETS LOUD, CAN WE STILL HEAR GOD?*
 
 _Finding God's presence and recognising His voice amid the noise of everyday life._
@@ -790,4 +790,4 @@ _Truth Revealed by Blood and Fire._
 _Written in service of the Gospel, with ChatGPT and the guidance of the Holy Spirit._
 
 _PlebWare — Technology should remain connected to humanity._
-\`\`\`
+```
