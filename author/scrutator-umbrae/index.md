@@ -141,7 +141,7 @@ author: "Scrutator Umbrae"
       <p class="pw-eyebrow">Digital authenticity.</p>
       <h3>The Sola Verum Protocol.</h3>
       <p>An existing commitment to responsible AI, transparency, provenance and opposition to deceptive synthetic media.</p>
-      <a class="pw-read-link" href="{{ '/author/journalistic/2026/06/30/sola-verum-protocol/' | relative_url }}">Read the article →</a>
+      <a class="pw-read-link" href="{{ '/author/journalistic/2026/06/30/sola-verum-protocol.html' | relative_url }}">Read the article →</a>
     </div></article>
     <article class="pw-feature"><div class="pw-feature-copy">
       <p class="pw-eyebrow">Human judgement.</p>
