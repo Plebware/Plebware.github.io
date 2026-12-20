@@ -26,6 +26,14 @@ author: "Scrutator Umbrae"
       <a class="pw-button pw-button-secondary" href="{{ '/author/' | relative_url }}">Return to Author.</a>
     </div>
   </div>
+  <div class="pw-hero-media" aria-label="Scrutator Umbrae signature mark: question, assertion, question.">
+    <div class="pw-feature-copy">
+      <p class="pw-eyebrow">The Ghost Conspirator.</p>
+      <h2>?!?</h2>
+      <p><em>Vide, Reconsidera, Intellege.</em></p>
+      <p>See. Reconsider. Understand.</p>
+    </div>
+  </div>
 </section>
 
 <!-- REVIEWED -->
@@ -64,6 +72,8 @@ author: "Scrutator Umbrae"
 
 <!-- PLEBVOX:END -->
 
+<!-- PLEBVOX:START -->
+
 <section class="pw-section" aria-labelledby="three-questions">
   <div class="pw-section-head">
     <div>
@@ -90,6 +100,8 @@ author: "Scrutator Umbrae"
     </div></article>
   </div>
 </section>
+
+<!-- PLEBVOX:END -->
 
 <!-- PLEBVOX:START -->
 
@@ -128,6 +140,8 @@ author: "Scrutator Umbrae"
 
 <!-- PLEBVOX:END -->
 
+<!-- PLEBVOX:START -->
+
 <section class="pw-section" aria-labelledby="related-reading">
   <div class="pw-section-head">
     <div>
@@ -151,6 +165,10 @@ author: "Scrutator Umbrae"
     </div></article>
   </div>
 </section>
+
+<!-- PLEBVOX:END -->
+
+<!-- PLEBVOX:START -->
 
 <section class="pw-section" id="scrutator-library" aria-labelledby="scrutator-library-heading">
   <div class="pw-section-head">
@@ -184,6 +202,8 @@ author: "Scrutator Umbrae"
     <p class="pw-note">The first investigation is being prepared. New articles will appear here as they are published.</p>
   {% endif %}
 </section>
+
+<!-- PLEBVOX:END -->
 
 <section class="pw-section pw-bottom-cta" aria-labelledby="scrutator-cta">
   <div>
