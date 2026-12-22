@@ -18,3 +18,5 @@ collections:
   updates:
     output: true
     permalink: /updates/:name/
+
+# Rebuild after the shared Author navigation improvement — 2026-12-22.
