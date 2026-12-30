@@ -50,27 +50,39 @@ That difference would become one of the defining lessons of his entrepreneurial 
 
 <!-- PLEBVOX:START -->
 
-## 🛠️ 0tronix Developments — The First Steps.
+## 🚗 Around 1999 — An Automotive Venture and a 386 PC.
 
-In 2003, Otto established **0tronix Developments**.
+Around **1999**, Otto co-founded an automotive signage, car sound and security venture with **Ernest van Zyl** and **Donovan Lewis**.
+
+During this period, he acquired a **386 PC running Windows 3.1** from Donovan Lewis. No further specifications are known. The computer has long since been scrapped, and its processor model, clock speed and RAM should not be guessed.
+
+<!-- PLEBVOX:END -->
+
+<!-- PLEBVOX:START -->
+
+## 🌐 2003 — The Beginning of Online Publishing.
+
+Otto began publishing online in **2003**, using a small hosting account offering approximately **five megabytes** of web space. That was the beginning of his online publishing work.
+
+The hosting account belongs to 2003. It is separate from the 386 PC running Windows 3.1 that he acquired in 1999.
+
+<!-- PLEBVOX:END -->
+
+<!-- PLEBVOX:START -->
+
+## 🛠️ 2003–2010 — 0tronix Developments.
+
+In **2003**, Otto established **0tronix Developments**, which ran until **2010**.
 
 The name begins with the numeral zero and is pronounced "Zerotronix".
 
-It represented an early attempt to turn his technical interests and ideas into something more substantial.
+It represented an attempt to turn his technical interests and ideas into something more substantial. The work included website development and maintenance, graphic design, technical documentation, educational material, multimedia and practical computer services.
 
-The venture gave him an opportunity to explore development and work towards establishing an independent technical identity.
-
-However, enthusiasm and technical curiosity could only take the business so far.
-
-One of the challenges was that Otto was still inexperienced in important areas of the online world, particularly web design and search engine optimisation.
-
-These were not minor details.
+One of the challenges was that Otto was still learning important parts of the online world, particularly web design, search engine optimisation and the commercial side of maintaining an online business.
 
 A business could have a worthwhile idea and a capable person behind it, but if its website was poorly developed or potential customers could not find it, its commercial prospects were limited.
 
-The experience exposed a gap between what Otto could do technically and what he still needed to learn about running and promoting a business.
-
-It was an early setback, but it was also an education.
+The experience exposed a gap between what Otto could do technically and what he still needed to learn about running and promoting a business. It was an education in both the opportunities and the practical demands of independent work.
 
 <!-- PLEBVOX:END -->
 
@@ -90,9 +102,9 @@ It was more than a name. It represented the beginning of a broader vision: techn
 
 The idea would continue developing over the following years.
 
-In 2010, PlebWare was formally established as an independent initiative.
+PlebWare operated from **2010 to 2020**. The concept had taken shape earlier, but 2010 marked the beginning of the formal PlebWare project.
 
-That distinction matters. The concept had emerged earlier, but 2010 marked the formal beginning of PlebWare as an established project.
+Across 0tronix Developments and PlebWare, Otto built **more than 100 websites**. The original PlebWare domain was lost during the financial pressures of the COVID-19 period, but the project continues today through the GitHub Pages platform at **plebware.github.io**.
 
 Readers can explore the principles behind that vision in [The PlebWare Manifesto](https://plebware.github.io/about/manifesto/) and discover the wider [PlebWare story and background](https://plebware.github.io/everyday/about-plebware/).
 
