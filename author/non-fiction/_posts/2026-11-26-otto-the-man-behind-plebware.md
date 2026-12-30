@@ -65,7 +65,7 @@ Read [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-
 
 ## 🧭 A Life That Did Not Follow a Straight Line.
 
-Otto's life and work are based in Johannesburg South, South Africa. His interests and working life have crossed practical trades, railway electrical fitting, business, driving and logistics, digital publishing, writing, Linux and AI-assisted technical work.
+Born in Johannesburg, Otto is based in Forest Hill, Johannesburg South, South Africa. His interests and working life have crossed practical trades, railway electrical fitting, business, driving and logistics, digital publishing, writing, Linux and AI-assisted technical work.
 
 His approach has been shaped by practical experience and a continuing interest in how machines and systems work. The biography follows that journey without trying to turn it into a straight line or claim that every stage was planned.
 
