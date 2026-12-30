@@ -66,7 +66,7 @@ description: "PlebWare is an independent publishing and learning hub for practic
 <section class="pw-hero">
   <div class="pw-hero-copy">
     <p class="pw-eyebrow">An independent publishing and learning hub.</p>
-    <h1>Knowledge for ordinary people.</h1>
+    <h1>Welcome to PlebWare.</h1>
     <p class="pw-hero-lead">A place to explore practical knowledge, technology, creativity, stories and ideas. Useful information should be understandable, accessible and available to everyone.</p>
     <div class="pw-actions">
       <a class="pw-button" href="/everyday-default/">🌿 Explore Everyday</a>
@@ -75,35 +75,6 @@ description: "PlebWare is an independent publishing and learning hub for practic
     </div>
   </div>
 </section>
-
-{% assign spotlight = site.data.monthly_spotlight %}
-{% if spotlight.enabled %}
-<!-- PLEBVOX:START -->
-
-<section class="pw-section pw-monthly-spotlight" aria-labelledby="monthly-spotlight-heading">
-  <div class="pw-section-head">
-    <div>
-      <p class="pw-eyebrow">{{ spotlight.eyebrow | escape }}</p>
-      <h2 id="monthly-spotlight-heading">{{ spotlight.title | escape }}</h2>
-    </div>
-  </div>
-  <div class="pw-image-frame pw-image-landscape">
-    <a href="{{ spotlight.link }}" aria-label="{{ spotlight.image_link_label | escape }}">
-      <img src="{{ spotlight.image | relative_url }}"
-           alt="{{ spotlight.image_alt | escape }}"
-           loading="eager"
-           decoding="async"
-           style="display: block; width: 100%; max-width: 100%; height: auto;">
-    </a>
-  </div>
-  <p class="pw-section-intro">{{ spotlight.description | escape }}</p>
-  <div class="pw-actions">
-    <a class="pw-button" href="{{ spotlight.link }}">{{ spotlight.button | escape }} →</a>
-  </div>
-</section>
-
-<!-- PLEBVOX:END -->
-{% endif %}
 
 <!-- PLEBVOX:START -->
 
@@ -134,6 +105,71 @@ description: "PlebWare is an independent publishing and learning hub for practic
 <!-- PLEBVOX:END -->
 
 <!-- PLEBVOX:START -->
+
+<section class="pw-section" aria-labelledby="recent-heading">
+  <div class="pw-section-head">
+    <div>
+      <p class="pw-eyebrow">Fresh from the library.</p>
+      <h2 id="recent-heading">Recently published.</h2>
+    </div>
+    <a class="pw-text-link" href="/all-posts/">All articles →</a>
+  </div>
+
+  {% assign recent_posts = site.posts | sort: 'date' | reverse %}
+  <div class="pw-article-grid">
+    {% for post in recent_posts limit: 4 %}
+      {% assign post_parts = post.path | split: '/' %}
+      {% assign post_mode = post_parts[0] | replace: '-', ' ' | capitalize %}
+      {% if post_mode == '' %}{% assign post_mode = 'PlebWare' %}{% endif %}
+      <article class="pw-article-card">
+        <span class="pw-article-mode">{{ post_mode }}</span>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+        <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%d %B %Y" }}</time>
+        {% if post.excerpt %}
+          <p>{{ post.excerpt | strip_html | normalize_whitespace | truncate: 150 }}</p>
+        {% else %}
+          <p>Explore this article in the PlebWare library.</p>
+        {% endif %}
+        <a class="pw-read-link" href="{{ post.url | relative_url }}">Read article →</a>
+      </article>
+    {% endfor %}
+  </div>
+  <p class="pw-note">A small selection of the latest work. The full library is always available.</p>
+</section>
+
+<!-- PLEBVOX:END -->
+
+<!-- PLEBVOX:START -->
+
+<section class="pw-section" id="explore-modes" aria-labelledby="modes-heading">
+  <div class="pw-section-head">
+    <div>
+      <p class="pw-eyebrow">Find your direction.</p>
+      <h2 id="modes-heading">Explore the PlebWare modes.</h2>
+    </div>
+    <a class="pw-text-link" href="/all-posts/">Browse the library →</a>
+  </div>
+  <p class="pw-section-intro">Twelve areas of interest, each with its own subjects and growing collection of articles.</p>
+
+  <div class="pw-mode-grid">
+    <a class="pw-mode-card" href="/everyday-default/"><span class="pw-mode-icon">🌿</span><span><strong>Everyday</strong><small>Practical life and useful skills.</small></span></a>
+    <a class="pw-mode-card" href="/author/"><span class="pw-mode-icon">✍️</span><span><strong>Author</strong><small>Fiction, poetry and the written word.</small></span></a>
+    <a class="pw-mode-card" href="/study/"><span class="pw-mode-icon">📚</span><span><strong>Study</strong><small>Learning, lessons and understanding.</small></span></a>
+    <a class="pw-mode-card" href="/research/"><span class="pw-mode-icon">🔬</span><span><strong>Research</strong><small>Investigation, evidence and discovery.</small></span></a>
+    <a class="pw-mode-card" href="/graphics/"><span class="pw-mode-icon">🎨</span><span><strong>Graphics</strong><small>Images, design and visual creativity.</small></span></a>
+    <a class="pw-mode-card" href="/music/"><span class="pw-mode-icon">🎵</span><span><strong>Music</strong><small>Sound, composition and music projects.</small></span></a>
+    <a class="pw-mode-card" href="/video/"><span class="pw-mode-icon">🎬</span><span><strong>Video</strong><small>Moving pictures and visual stories.</small></span></a>
+    <a class="pw-mode-card" href="/broadcast/"><span class="pw-mode-icon">📡</span><span><strong>Broadcast</strong><small>Radio, communication and publishing.</small></span></a>
+    <a class="pw-mode-card" href="/ai-helpers/"><span class="pw-mode-icon">🤖</span><span><strong>AI Helpers</strong><small>Practical ways to work with AI.</small></span></a>
+    <a class="pw-mode-card" href="/developer/"><span class="pw-mode-icon">💻</span><span><strong>Developer</strong><small>Software, code and digital tools.</small></span></a>
+    <a class="pw-mode-card" href="/accounting/"><span class="pw-mode-icon">💰</span><span><strong>Accounting</strong><small>Money, records and organisation.</small></span></a>
+    <a class="pw-mode-card" href="/leisure/"><span class="pw-mode-icon">🎮</span><span><strong>Leisure</strong><small>Hobbies, games and recreation.</small></span></a>
+  </div>
+</section>
+
+<!-- PLEBVOX:END -->
+
+<!-- PLEBVOX:START -->
 <section class="pw-section" id="about-plebware" aria-labelledby="about-plebware-heading">
   <div class="pw-section-head"><div><p class="pw-eyebrow">The story behind the project.</p><h2 id="about-plebware-heading">About PlebWare.</h2></div></div>
   <p class="pw-section-intro">PlebWare is an independent publishing and learning hub maintained by Otto Brinkmeier and Jullian “Juelz” Boyd de Villiers. It brings together practical knowledge, learning, research, writing, technology and creative work. Its guiding belief is simple: technology must serve humanity, and convenience is the purpose.</p>
@@ -156,6 +192,42 @@ description: "PlebWare is an independent publishing and learning hub for practic
   <p class="pw-note">Read <a class="pw-text-link" href="/everyday/about-plebware/2026/09/17/who-or-what-is-plebware.html">Who or What Is PlebWare?</a> for the meaning behind the name and the wider ecosystem.</p>
 </section>
 <!-- PLEBVOX:END -->
+
+{% assign spotlight = site.data.monthly_spotlight %}
+{% if spotlight.enabled %}
+<!-- PLEBVOX:START -->
+
+<section class="pw-section pw-monthly-spotlight" aria-labelledby="monthly-spotlight-heading">
+  <div class="pw-section-head">
+    <div>
+      <p class="pw-eyebrow">{{ spotlight.eyebrow | escape }}</p>
+      <h2 id="monthly-spotlight-heading">{{ spotlight.title | escape }}</h2>
+    </div>
+  </div>
+  <div class="pw-image-frame pw-image-landscape">
+    <a href="{{ spotlight.link }}" aria-label="{{ spotlight.image_link_label | escape }}">
+      <img src="{{ spotlight.image | relative_url }}"
+           alt="{{ spotlight.image_alt | escape }}"
+           loading="eager"
+           decoding="async"
+           style="display: block; width: 100%; max-width: 100%; height: auto;">
+    </a>
+  </div>
+  <p class="pw-section-intro">{{ spotlight.description | escape }}</p>
+  <div class="pw-actions">
+    <a class="pw-button" href="{{ spotlight.link }}">{{ spotlight.button | escape }} →</a>
+  </div>
+</section>
+
+<!-- PLEBVOX:END -->
+{% endif %}
+
+
+
+
+
+
+
 
 <!-- PLEBVOX:START -->
 <section class="pw-section" aria-labelledby="comic-gallery-heading">
@@ -366,70 +438,9 @@ description: "PlebWare is an independent publishing and learning hub for practic
 })();
 </script>
 
-<!-- PLEBVOX:START -->
 
-<section class="pw-section" id="explore-modes" aria-labelledby="modes-heading">
-  <div class="pw-section-head">
-    <div>
-      <p class="pw-eyebrow">Find your direction.</p>
-      <h2 id="modes-heading">Explore the PlebWare modes.</h2>
-    </div>
-    <a class="pw-text-link" href="/all-posts/">Browse the library →</a>
-  </div>
-  <p class="pw-section-intro">Twelve areas of interest, each with its own subjects and growing collection of articles.</p>
 
-  <div class="pw-mode-grid">
-    <a class="pw-mode-card" href="/everyday-default/"><span class="pw-mode-icon">🌿</span><span><strong>Everyday</strong><small>Practical life and useful skills.</small></span></a>
-    <a class="pw-mode-card" href="/author/"><span class="pw-mode-icon">✍️</span><span><strong>Author</strong><small>Fiction, poetry and the written word.</small></span></a>
-    <a class="pw-mode-card" href="/study/"><span class="pw-mode-icon">📚</span><span><strong>Study</strong><small>Learning, lessons and understanding.</small></span></a>
-    <a class="pw-mode-card" href="/research/"><span class="pw-mode-icon">🔬</span><span><strong>Research</strong><small>Investigation, evidence and discovery.</small></span></a>
-    <a class="pw-mode-card" href="/graphics/"><span class="pw-mode-icon">🎨</span><span><strong>Graphics</strong><small>Images, design and visual creativity.</small></span></a>
-    <a class="pw-mode-card" href="/music/"><span class="pw-mode-icon">🎵</span><span><strong>Music</strong><small>Sound, composition and music projects.</small></span></a>
-    <a class="pw-mode-card" href="/video/"><span class="pw-mode-icon">🎬</span><span><strong>Video</strong><small>Moving pictures and visual stories.</small></span></a>
-    <a class="pw-mode-card" href="/broadcast/"><span class="pw-mode-icon">📡</span><span><strong>Broadcast</strong><small>Radio, communication and publishing.</small></span></a>
-    <a class="pw-mode-card" href="/ai-helpers/"><span class="pw-mode-icon">🤖</span><span><strong>AI Helpers</strong><small>Practical ways to work with AI.</small></span></a>
-    <a class="pw-mode-card" href="/developer/"><span class="pw-mode-icon">💻</span><span><strong>Developer</strong><small>Software, code and digital tools.</small></span></a>
-    <a class="pw-mode-card" href="/accounting/"><span class="pw-mode-icon">💰</span><span><strong>Accounting</strong><small>Money, records and organisation.</small></span></a>
-    <a class="pw-mode-card" href="/leisure/"><span class="pw-mode-icon">🎮</span><span><strong>Leisure</strong><small>Hobbies, games and recreation.</small></span></a>
-  </div>
-</section>
 
-<!-- PLEBVOX:END -->
-
-<!-- PLEBVOX:START -->
-
-<section class="pw-section" aria-labelledby="recent-heading">
-  <div class="pw-section-head">
-    <div>
-      <p class="pw-eyebrow">Fresh from the library.</p>
-      <h2 id="recent-heading">Recently published.</h2>
-    </div>
-    <a class="pw-text-link" href="/all-posts/">All articles →</a>
-  </div>
-
-  {% assign recent_posts = site.posts | sort: 'date' | reverse %}
-  <div class="pw-article-grid">
-    {% for post in recent_posts limit: 4 %}
-      {% assign post_parts = post.path | split: '/' %}
-      {% assign post_mode = post_parts[0] | replace: '-', ' ' | capitalize %}
-      {% if post_mode == '' %}{% assign post_mode = 'PlebWare' %}{% endif %}
-      <article class="pw-article-card">
-        <span class="pw-article-mode">{{ post_mode }}</span>
-        <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-        <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%d %B %Y" }}</time>
-        {% if post.excerpt %}
-          <p>{{ post.excerpt | strip_html | normalize_whitespace | truncate: 150 }}</p>
-        {% else %}
-          <p>Explore this article in the PlebWare library.</p>
-        {% endif %}
-        <a class="pw-read-link" href="{{ post.url | relative_url }}">Read article →</a>
-      </article>
-    {% endfor %}
-  </div>
-  <p class="pw-note">A small selection of the latest work. The full library is always available.</p>
-</section>
-
-<!-- PLEBVOX:END -->
 
 <section class="pw-section" aria-labelledby="library-heading">
   <div class="pw-section-head">
