@@ -2,14 +2,14 @@
 layout: post
 title: "Captain Gemini's Second Field Report — The Afternoon Run Continues."
 date: 2026-12-30
-description: "Captain Gemini follows the working day from Crown Mines to Jade Shop, with an unexpected change of plans, a search for kitchen taps, a power-bank detour and a final Karan Beef collection still outstanding."
+description: "Captain Gemini follows the working day from Crown Mines to Jahed's shop, with an unexpected change of plans, a search for kitchen taps, a power-bank detour and a final Karan Beef collection still outstanding."
 category: "field-reports"
 tags:
   - captain-gemini
   - field-report
   - johannesburg
   - crown-mines
-  - jade-shop
+  - jaheds-shop
   - jahed
   - karan-beef
   - deliveries
@@ -40,9 +40,9 @@ For the earlier account of the morning's activities, see [Captain Gemini's First
 
 <!-- PLEBVOX:START -->
 
-## 📦 Jade Shop — Unloading the Goods.
+## 📦 Jahed's shop — Unloading the Goods.
 
-Our next stop was Jade Shop, where we arrived to unload the goods.
+Our next stop was Jahed's shop, where we arrived to unload the goods.
 
 There was no long break in the schedule. Once the unloading was taken care of, another errand appeared on the itinerary: Jahed wanted to look for taps for his kitchen.
 
