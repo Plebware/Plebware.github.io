@@ -213,7 +213,7 @@ PlebMachine is part of that continuing journey. Its purpose is to help people or
 
 My life has never fitted neatly into one profession. I have been an electrical fitter, railway worker, small-business owner, shopfitter, computer enthusiast, website builder and writer.
 
-I have also written under different creative identities for different kinds of work. My fiction and creative writing use the name **Othello Cody Verrocchio**. My Christian writing has its own identity, while my personal and technical work is generally published under my own name.
+I write fiction and essays as **Othello Cody Verrocchio (O.C. Verrocchio)**, sign Christian reflections as **Cody – Dei Scriptor**, and use **Dei Interretialis** for my early coding and web roots.
 
 Writing has become another way of examining the experiences behind the work. It allows me to preserve memories, document lessons and share what I have learned. Some stories are straightforward; others take time to understand.
 
