@@ -111,7 +111,7 @@ His interests are broad, but the intention is not to claim mastery of every subj
 
 Otto identifies his Christian faith as the principal driving force behind his present work. He wants what he creates to glorify God, while recognising that faith, personal history and character are matters to approach with honesty rather than self-congratulation.
 
-He also wants to leave something meaningful behind, particularly for Jullian "Juelz" De Villiers, his long-standing collaborator, and for other people who may benefit from the work.
+He also wants to leave something meaningful behind, particularly for Jullian “Juelz” Boyd de Villiers, his long-standing collaborator, and for other people who may benefit from the work.
 
 Financial reward matters too. Otto wants his online activities to become sustainable and to provide a return for years of effort. But he does not define success as wealth or power. He would rather see PlebWare help millions of people while providing him with a modest, dependable living than accumulate great wealth from a project that helps very few.
 
