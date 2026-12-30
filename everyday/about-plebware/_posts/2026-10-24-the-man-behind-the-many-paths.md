@@ -13,7 +13,7 @@ author: "Otto Brinkmeier"
 
 <!-- PLEBVOX:START -->
 
-**Otto Wilhelm Friedrich Brinkmeier** is an artisan, Linux and AI orchestrator, science-fiction author and devotional writer based in Forest Hill, Johannesburg South, South Africa.
+Born in Johannesburg, **Otto Wilhelm Friedrich Brinkmeier** is an artisan, Linux and AI orchestrator, science-fiction author and devotional writer based in Forest Hill, Johannesburg South, South Africa.
 
 He writes fiction and essays as **Othello Cody Verrocchio (O.C. Verrocchio)**, signs Christian reflections as **Cody – Dei Scriptor**, and uses **Dei Interretialis** for his early coding and web roots.
 
