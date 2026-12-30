@@ -4,7 +4,7 @@ title: "The Many Voices of One Author — Identity, Imagination and the Freedom 
 date: 2026-11-27
 description: "Chapter Six of Otto Brinkmeier's biography explains the three established names he uses for fiction and essays, Christian writing, and early coding and web roots."
 category: "non-fiction"
-tags: [Otto Brinkmeier, biography, authorship, pen names, Othello Cody Verrocchio, Cody Dei Scriptor, Dei Interretialis, creativity]
+tags: [Otto Brinkmeier, biography, authorship, pen names, Othello Cody Verrocchio, "Cody – Dei Scriptor", Dei Interretialis, creativity]
 mode: "author"
 author: "Otto Brinkmeier"
 series: otto-biography
