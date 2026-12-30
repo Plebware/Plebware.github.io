@@ -2,7 +2,7 @@
 layout: post
 title: "Otto: The Man Behind PlebWare — An Introduction."
 date: 2026-11-26
-description: "An introduction to a twelve-part biographical series about Otto Brinkmeier: the engineer's son, railway tradesman, independent creator, author, Christian and founder of PlebWare."
+description: "An introduction to Otto Brinkmeier: artisan, railway electrical fitter, digital publisher, Linux and AI orchestrator, science-fiction author and devotional writer."
 category: "non-fiction"
 tags: [Otto Brinkmeier, biography, autobiography, memoir, PlebWare, PlebMachine, engineering, writing, faith, legacy]
 mode: "author"
@@ -67,13 +67,9 @@ Read [Chapter One — The Engineer's Son](https://plebware.github.io/author/non-
 
 ## 🧭 A Life That Did Not Follow a Straight Line.
 
-Otto was born in Johannesburg on 18 January 1963. His working life and interests have crossed several fields, including electrical work, railway engineering, business, journalism, web development, writing, graphic creation, Linux and software experimentation.
+Otto's life and work are based in Johannesburg South, South Africa. His interests and working life have crossed practical trades, railway electrical fitting, business, driving and logistics, digital publishing, writing, Linux and AI-assisted technical work.
 
-He describes his younger self as shy and reserved, sometimes rebellious, ambitious and impatient, but not naturally a risk-taker. He also remembers a young man who wanted to enjoy life: going dancing, visiting nightclubs, watching films and spending time with friends rather than treating every day as a serious exercise in career planning.
-
-Over time, his social confidence and approach to relationships changed. Today he describes himself as easygoing, comfortable making friends and fortunate to have a small core of dependable people, alongside a much wider circle of acquaintances. He also recognises that choosing whom to trust has remained a lesson throughout his life.
-
-This series will not pretend that every stage was carefully planned. Some opportunities were pursued; others were missed. Some projects succeeded; others were interrupted by circumstances, limited resources or decisions made without enough information.
+His approach has been shaped by practical experience and a continuing interest in how machines and systems work. The biography follows that journey without trying to turn it into a straight line or claim that every stage was planned.
 
 Continue with [Chapter Two — The Young Man and His Dreams](https://plebware.github.io/author/non-fiction/2026/11/26/the-young-man-and-his-dreams.html), which explores the young Otto's ambitions and interests, and [Chapter Three — From Railway Engineering to Computing](https://plebware.github.io/author/non-fiction/2026/11/26/from-railway-engineering-to-computing.html), which follows his working life and technical development.
 
@@ -83,13 +79,15 @@ Continue with [Chapter Two — The Young Man and His Dreams](https://plebware.gi
 
 ## 💻 From 0tronix to PlebWare.
 
-Otto's early business journey included 0tronix Developments, established in 2003. At the time, he was still learning web design and had much to learn about search engine optimisation and the commercial side of maintaining an online business.
+Otto began publishing online in **2003**, with a small hosting account offering approximately **five megabytes** of web space. This is the beginning of his online publishing history.
 
-After his mother's death, practical difficulties involving a telephone account registered in her name and the administration of the estate disrupted his ability to maintain the business's online presence. He continued taking smaller administrative and design jobs, but struggled to regain the momentum he had hoped to build in web development.
+His first independent digital business, **0tronix Developments**, ran from **2003 to 2010**. The work included website development and maintenance, graphic design, technical documentation, educational material, multimedia and practical computer services.
 
-The PlebWare idea followed a different path. The concept emerged in 2006 and developed into a more formal project in the years that followed. PlebWare.com eventually gained strong search visibility, but the business had not built sufficient financial contingencies to protect the domain when the COVID-19 period brought further financial pressure. In 2020, Otto could not afford its renewal and had to let the domain go.
+The PlebWare project followed, operating from **2010 to 2020**. Its earlier concept had taken shape in the years before its formal establishment. The original PlebWare domain was lost during the financial pressures of the COVID-19 period, but the project continues through the GitHub Pages platform at **plebware.github.io**.
 
-The loss of that domain did not end the idea. The later GitHub-based PlebWare website gave him another way to pursue many of the ambitions that had originally inspired the project, using accessible publishing tools and a structure he could continue to develop.
+Across 0tronix Developments and PlebWare, Otto built **more than 100 websites**. During the COVID-19 era, he also earned diplomas in **Journalism** and **Online Marketing & Web Development**, scoring above **91% in both**.
+
+The loss of the original domain did not end the work. The GitHub-based PlebWare website provides a continuing home for the publishing, learning and technology ambitions behind the project.
 
 The entrepreneurial chapters will examine these events as lessons in experience, preparation, resilience and the importance of protecting creative work. Read [Chapter Four — The Entrepreneur and His Setbacks](https://plebware.github.io/author/non-fiction/2026/11/26/the-entrepreneur-and-his-setbacks.html) for the business journey, followed by [Chapter Five — The Losses That Changed His Direction](https://plebware.github.io/author/non-fiction/2026/11/27/the-losses-that-changed-his-direction.html) for the personal losses and difficult circumstances that changed the course of his life.
 
@@ -99,11 +97,11 @@ The entrepreneurial chapters will examine these events as lessons in experience,
 
 ## ✍️ One Person, Several Creative Voices.
 
-Otto's work appears under more than one name. Othello Cody Verrocchio is his literary identity for creative writing, including science fiction. Cody — Dei Scriptor, or God's Journalist, is associated with his Christian writing. Captain Gemini is used for journalistic work and selected PlebWare reporting.
+Otto's work uses three established creative identities. **Othello Cody Verrocchio (O.C. Verrocchio)** is his name for fiction and essays. **Cody – Dei Scriptor** identifies his Christian reflections and devotional writing. **Dei Interretialis** reflects his early coding and web roots.
 
-These identities help distinguish different kinds of writing and creative purpose. They do not represent separate people. Behind the names is one author who remains responsible for the ideas, decisions and work.
+These names distinguish different strands of work; they do not represent separate people or professional ranks. Otto remains responsible for the creative direction, accountability and final verification of what he publishes.
 
-His interests are broad, but the intention is not to claim mastery of every subject. It is to keep learning, to explore connections between disciplines and to share useful knowledge where possible. [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author.html) explores these creative identities and the freedom they give him to write across different subjects.
+His interests are broad, but the intention is not to claim mastery of every subject. It is to keep learning, explore connections between disciplines and share useful knowledge where possible. [Chapter Six — The Many Voices of One Author](https://plebware.github.io/author/non-fiction/2026/11/27/the-many-voices-of-one-author.html) explores these creative identities.
 
 <!-- PLEBVOX:END -->
 
@@ -127,13 +125,15 @@ Read [Chapter Seven — Faith, Redemption and Purpose](https://plebware.github.i
 
 ## 🛠️ The Work Still in Progress.
 
-Otto considers the present PlebWare website his greatest achievement to date, not simply because it is his newest project, but because it has realised many of the ambitions he once pursued through PlebWare.com.
+Otto's current work brings several strands together. **PlebMachine** is being developed as a modular cognitive desktop orchestration layer for **MX Linux (XFCE)**, with twelve activity modes led by **Everyday mode**, plain-text state and companion utilities intended to extend the useful life of modest refurbished hardware.
 
-PlebMachine is another part of that work. Its purpose is to make computing more responsive to the person using it. Otto's immediate ambition is not endless expansion, but a stable, dependable system with a small number of carefully chosen additions.
+**PlebCircle** organises its community spaces across **The Forge**, **The Scriptorium** and **The Sanctuary**. These are the current community names, replacing older PlebWave Frontier HQ labels.
 
-His five-year goals are substantial: publish all twenty-one planned science-fiction books, grow the PlebWare ecosystem to approximately 5,800 quality articles, establish a stable PlebMachine and make the work financially sustainable.
+His writing includes the **Starship Frederick** science-fiction series, including *Divine Origins* and *Galactic Exodus*, daily Christian devotionals, memoir essays and practical recipes. He also advocates human-verified authorship and transparent content provenance, including C2PA / CAI alignment and the **Sola Verum Protocol** framing.
 
-These are ambitions, not promises that every target is guaranteed. The chapters will explore what they mean and what practical steps might bring them closer. [Chapter Nine — The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware.html) examines the principles guiding the ecosystem; [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder.html) follows the work of continuing to build; and [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision.html) sets out the goals and the accessible legacy Otto hopes to leave.
+AI tools assist with research, drafting, coding and exploration. Creative direction, accountability and final verification remain human responsibilities.
+
+The chapters that follow explore the experiences behind these projects and the principles guiding them. [Chapter Nine — The Philosophy Behind PlebWare](https://plebware.github.io/author/non-fiction/2026/12/04/the-philosophy-behind-plebware.html) examines the principles guiding the ecosystem; [Chapter Ten — The Persistent Builder](https://plebware.github.io/author/non-fiction/2026/12/04/the-persistent-builder.html) follows the work of continuing to build; and [Chapter Eleven — The 2031 Vision](https://plebware.github.io/author/non-fiction/2026/12/04/the-2031-vision.html) sets out the goals and the accessible legacy Otto hopes to leave.
 
 <!-- PLEBVOX:END -->
 
