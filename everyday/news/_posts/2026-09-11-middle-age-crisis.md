@@ -15,7 +15,7 @@ author: Otto Brinkmeier
 
 ## 📰 The Middle-Aged Otto Was Still Dreaming About Computers.
 
-There was a time when I was thirty-eight years old, working at the railways, making mistakes, learning expensive lessons, and still carrying around a stubborn belief that I was going to do something with computers.
+During my railway years, I was making mistakes, learning expensive lessons, and still carrying around a stubborn belief that I was going to do something with computers.
 
 I didn't know exactly what.
 
@@ -119,7 +119,7 @@ The railway chapter had been about engineering, responsibility, machinery, syste
 
 My mother died in 2004.
 
-By then, the plans I had carried as that thirty-eight-year-old computer dreamer were already colliding with reality.
+By then, those computer ambitions were already colliding with reality.
 
 The Internet empire had not appeared.
 
