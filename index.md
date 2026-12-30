@@ -104,6 +104,79 @@ description: "PlebWare is an independent publishing and learning hub for practic
 
 <!-- PLEBVOX:END -->
 
+<section class="pw-section" aria-labelledby="library-heading">
+  <div class="pw-section-head">
+    <div>
+      <p class="pw-eyebrow">Growing knowledge.</p>
+      <h2 id="library-heading">The PlebWare library.</h2>
+    </div>
+  </div>
+  {% assign plebvox_count = 0 %}
+  {% assign reviewed_count = 0 %}
+  {% assign voxed_count = 0 %}
+  {% for post in site.posts %}
+    {% assign rendered_post = post.output | default: post.content %}
+    {% if rendered_post contains 'PLEBVOX:START' %}
+      {% assign plebvox_count = plebvox_count | plus: 1 %}
+    {% endif %}
+    {% if rendered_post contains '<!-- REVIEWED -->'
+      or rendered_post contains '<!-- HUMAN VERIFIED -->'
+      or rendered_post contains '<!-- HUMAN-VERIFIED -->'
+      or rendered_post contains '<!-- HUMAN_VERIFIED -->'
+      or rendered_post contains '<!-- HUMAN VERIFIED IMAGE -->'
+      or rendered_post contains '<!-- HUMAN-VERIFIED-IMAGE -->'
+      or rendered_post contains '<!-- HUMAN_VERIFIED_IMAGE -->' %}
+      {% assign reviewed_count = reviewed_count | plus: 1 %}
+    {% endif %}
+    {% if rendered_post contains '<!---VOXED--->' %}
+      {% assign voxed_count = voxed_count | plus: 1 %}
+    {% endif %}
+  {% endfor %}
+  <div class="pw-stat-strip">
+    <div class="pw-stat"><strong id="ecosystem-article-count" aria-live="polite">{{ site.posts.size }}</strong><span id="ecosystem-article-count-label">Published articles across the five publishing sites (loading total…).</span></div>
+    <div class="pw-stat"><strong>{{ plebvox_count }}</strong><span>PlebVox-enabled articles.</span></div>
+    <div class="pw-stat"><strong>{{ reviewed_count }}</strong><span>Human-reviewed articles.</span></div>
+    <div class="pw-stat"><strong>{{ voxed_count }}</strong><span>PlebVoxed articles.</span></div>
+  </div>
+  <script>
+  (() => {
+    const countElement = document.getElementById('ecosystem-article-count');
+    const labelElement = document.getElementById('ecosystem-article-count-label');
+    if (!countElement || !labelElement) return;
+
+    const countUrls = [
+      {{ '/article-count.json' | relative_url | jsonify }},
+      {{ '/PlebMachine/article-count.json' | relative_url | jsonify }},
+      {{ '/PlebCircle/article-count.json' | relative_url | jsonify }},
+      {{ '/otto/article-count.json' | relative_url | jsonify }},
+      {{ '/juelz-plebcore/article-count.json' | relative_url | jsonify }}
+    ];
+
+    Promise.all(countUrls.map(url =>
+      fetch(url, { cache: 'no-store' }).then(response => {
+        if (!response.ok) throw new Error('An article count could not be loaded.');
+        return response.json();
+      })
+    ))
+    .then(counts => {
+      const total = counts.reduce((sum, item) => {
+        const value = Number(item.count);
+        if (!Number.isSafeInteger(value) || value < 0) {
+          throw new Error('An article count was invalid.');
+        }
+        return sum + value;
+      }, 0);
+      countElement.textContent = total.toLocaleString();
+      labelElement.textContent = 'Published articles across all five publishing sites.';
+    })
+    .catch(() => {
+      labelElement.textContent = 'Main PlebWare articles · ecosystem total temporarily unavailable.';
+    });
+  })();
+  </script>
+  <p class="pw-note">The published-article total combines all five publishing sites. The PlebVox, human-reviewed and PlebVoxed figures currently reflect the main PlebWare repository only. Verification counts recognise the published article markers. PlebVoxed means the full audio rendition has been listened to and approved by a human moderator. An article may count as both human-reviewed and PlebVoxed.</p>
+</section>
+
 <!-- PLEBVOX:START -->
 
 <section class="pw-section" aria-labelledby="recent-heading">
@@ -442,78 +515,7 @@ description: "PlebWare is an independent publishing and learning hub for practic
 
 
 
-<section class="pw-section" aria-labelledby="library-heading">
-  <div class="pw-section-head">
-    <div>
-      <p class="pw-eyebrow">Growing knowledge.</p>
-      <h2 id="library-heading">The PlebWare library.</h2>
-    </div>
-  </div>
-  {% assign plebvox_count = 0 %}
-  {% assign reviewed_count = 0 %}
-  {% assign voxed_count = 0 %}
-  {% for post in site.posts %}
-    {% assign rendered_post = post.output | default: post.content %}
-    {% if rendered_post contains 'PLEBVOX:START' %}
-      {% assign plebvox_count = plebvox_count | plus: 1 %}
-    {% endif %}
-    {% if rendered_post contains '<!-- REVIEWED -->'
-      or rendered_post contains '<!-- HUMAN VERIFIED -->'
-      or rendered_post contains '<!-- HUMAN-VERIFIED -->'
-      or rendered_post contains '<!-- HUMAN_VERIFIED -->'
-      or rendered_post contains '<!-- HUMAN VERIFIED IMAGE -->'
-      or rendered_post contains '<!-- HUMAN-VERIFIED-IMAGE -->'
-      or rendered_post contains '<!-- HUMAN_VERIFIED_IMAGE -->' %}
-      {% assign reviewed_count = reviewed_count | plus: 1 %}
-    {% endif %}
-    {% if rendered_post contains '<!---VOXED--->' %}
-      {% assign voxed_count = voxed_count | plus: 1 %}
-    {% endif %}
-  {% endfor %}
-  <div class="pw-stat-strip">
-    <div class="pw-stat"><strong id="ecosystem-article-count" aria-live="polite">{{ site.posts.size }}</strong><span id="ecosystem-article-count-label">Published articles across the five publishing sites (loading total…).</span></div>
-    <div class="pw-stat"><strong>{{ plebvox_count }}</strong><span>PlebVox-enabled articles.</span></div>
-    <div class="pw-stat"><strong>{{ reviewed_count }}</strong><span>Human-reviewed articles.</span></div>
-    <div class="pw-stat"><strong>{{ voxed_count }}</strong><span>PlebVoxed articles.</span></div>
-  </div>
-  <script>
-  (() => {
-    const countElement = document.getElementById('ecosystem-article-count');
-    const labelElement = document.getElementById('ecosystem-article-count-label');
-    if (!countElement || !labelElement) return;
 
-    const countUrls = [
-      {{ '/article-count.json' | relative_url | jsonify }},
-      {{ '/PlebMachine/article-count.json' | relative_url | jsonify }},
-      {{ '/PlebCircle/article-count.json' | relative_url | jsonify }},
-      {{ '/otto/article-count.json' | relative_url | jsonify }},
-      {{ '/juelz-plebcore/article-count.json' | relative_url | jsonify }}
-    ];
-
-    Promise.all(countUrls.map(url =>
-      fetch(url, { cache: 'no-store' }).then(response => {
-        if (!response.ok) throw new Error('An article count could not be loaded.');
-        return response.json();
-      })
-    ))
-    .then(counts => {
-      const total = counts.reduce((sum, item) => {
-        const value = Number(item.count);
-        if (!Number.isSafeInteger(value) || value < 0) {
-          throw new Error('An article count was invalid.');
-        }
-        return sum + value;
-      }, 0);
-      countElement.textContent = total.toLocaleString();
-      labelElement.textContent = 'Published articles across all five publishing sites.';
-    })
-    .catch(() => {
-      labelElement.textContent = 'Main PlebWare articles · ecosystem total temporarily unavailable.';
-    });
-  })();
-  </script>
-  <p class="pw-note">The published-article total combines all five publishing sites. The PlebVox, human-reviewed and PlebVoxed figures currently reflect the main PlebWare repository only. Verification counts recognise the published article markers. PlebVoxed means the full audio rendition has been listened to and approved by a human moderator. An article may count as both human-reviewed and PlebVoxed.</p>
-</section>
 
 <section class="pw-section pw-bottom-cta" aria-labelledby="everyday-cta-heading">
   <div>
