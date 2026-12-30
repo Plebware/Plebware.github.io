@@ -2,7 +2,7 @@
 layout: post
 title: "From Railway Engineering to Computing — Learning to Understand Systems."
 date: 2026-11-26
-description: "The third chapter in Otto Brinkmeier's biography explores eleven years in railway engineering, practical problem-solving, car audio and the early computer interests that shaped his technical journey."
+description: "The third chapter in Otto Brinkmeier's biography explores his electrical-fitter apprenticeship, roughly eleven years working on railway motor coaches, practical diagnostics and early computing interests."
 category: "non-fiction"
 tags: [Otto Brinkmeier, biography, memoir, railway engineering, electrical fitter, Braamfontein, Benrose, car audio, VIC-20, computing, Linux, PlebMachine]
 mode: "author"
@@ -24,9 +24,9 @@ series_order: 3
 
 ## The Railway Years — Learning Through Practical Work. 🚆
 
-Before PlebWare, before Linux, and long before artificial intelligence became part of everyday conversation, Otto Brinkmeier spent approximately eleven years working on the South African railways.
+Before PlebWare, before Linux, and long before artificial intelligence became part of everyday conversation, Otto Brinkmeier spent roughly eleven years in railway maintenance, working on **motor coaches**.
 
-It was a substantial chapter of his working life. He spent about seven years at the Electrical Train Sheds in Braamfontein, followed by the remainder of his railway career at Benrose Depot, near City Deep.
+He qualified as an **electrical fitter** through a South African Railways apprenticeship. His railway work included depots such as **Braamfontein** and **Benrose**, where electrical fault-finding and practical diagnostics were part of the job.
 
 The railway environment was a world of practical engineering. Equipment had to work. Faults had to be identified, problems understood, and repairs carried out. It was not enough to look at a malfunctioning piece of equipment and hope it would start behaving again. Someone had to investigate what was wrong.
 
