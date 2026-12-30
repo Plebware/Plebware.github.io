@@ -107,6 +107,7 @@ The projects continue to evolve, but the underlying approach remains practical: 
 
 - [Otto — The Man Behind PlebWare: Biography Introduction](https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html)
 - [A Life in the Making](https://plebware.github.io/author/non-fiction/2026/11/19/a-life-in-the-making.html)
+- [Otto's personal archive](https://plebware.github.io/otto/)
 - [The Many Faces of Cody](https://plebware.github.io/everyday/about-plebware/2026/09/20/othello-cody-verrocchio.html)
-- [Explore PlebMachine](https://plebware.github.io/developer/plebmachine/)
+- [Explore PlebMachine](https://plebware.github.io/PlebMachine/)
 - [Explore PlebCircle](https://plebware.github.io/PlebCircle/)
