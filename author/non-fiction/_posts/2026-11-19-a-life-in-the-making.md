@@ -127,15 +127,29 @@ Her death marked another turning point. The responsibility that had shaped my de
 
 <!-- PLEBVOX:START -->
 
-## 🖥️ 0tronix Developments — Turning an Interest into a Business.
+## 🖥️ 1999 — A 386 PC and an Automotive Venture.
 
-In **2003**, I founded **0tronix Developments**. The name was deliberately written with a zero at the beginning and pronounced “Zerotronix”.
+Around **1999**, I co-founded an automotive signage, car sound and security venture with **Ernest van Zyl** and **Donovan Lewis**.
 
-It began as a media and information-technology business. The work included website development and maintenance, graphic design, technical documentation, educational material, multimedia and practical computer services. I also helped small businesses with administrative systems and documentation.
+During this period, I acquired a **386 PC running Windows 3.1** from Donovan Lewis. I do not remember the processor model, clock speed or RAM, and the machine has long since been scrapped. Those details must remain unknown rather than being filled in with guesses.
 
-I had the ambition to build a sustainable business around the skills I was developing. The experience taught me that being able to do the work and being able to make a business profitable are two different challenges.
+<!-- PLEBVOX:END -->
 
-0tronix eventually had to close because it was not financially sustainable. That did not make the experience worthless. It gave me practical experience in dealing with clients, producing work, managing responsibilities and learning what a small business requires.
+---
+
+<!-- PLEBVOX:START -->
+
+## 🌐 2003–2010 — Online Publishing and 0tronix Developments.
+
+My online publishing began in **2003**, when I started with a small hosting account offering approximately **five megabytes** of web space. That account marks the beginning of my online publishing history; it does not belong in 1999.
+
+In the same year, I established **0tronix Developments**. The name was deliberately written with a zero at the beginning and pronounced “Zerotronix”.
+
+From **2003 to 2010**, 0tronix formed a substantial part of my media and information-technology work. This included website development and maintenance, graphic design, technical documentation, educational material, multimedia and practical computer services. I also helped small businesses with administrative systems and documentation.
+
+Across 0tronix Developments and the later PlebWare work, I built **more than 100 websites**.
+
+I wanted to build a sustainable business around the skills I was developing. The experience taught me that being able to do the work and being able to make a business profitable are two different challenges. The business chapter eventually came to an end, but the experience gave me practical knowledge of clients, publishing, design, administration and the realities of independent work.
 
 <!-- PLEBVOX:END -->
 
@@ -161,19 +175,15 @@ The different jobs may appear unrelated, but they all relied on the same practic
 
 <!-- PLEBVOX:START -->
 
-## 🌐 2006 Onwards — The Beginning of PlebWare.
+## 🌐 2006–2020 — Collaboration and PlebWare.
 
-In **2006**, I met **Jullian Boyd de Villiers**, known to me as Juelz. He became a friend, creative partner and an important part of my life. We began working together on ideas, online platforms and creative projects.
+In **2006**, I met **Jullian “Juelz” Boyd de Villiers**, who became my long-time roommate and creative partner. Our collaboration and shared interests became part of the story behind PlebWare.
 
-Juelz brought audio-production skills into the collaboration, and we also worked with **Martin de Walt** during the early development of the PlebWare identity.
+PlebWare developed as the next major chapter in my online work and operated from **2010 to 2020**. It carried forward the idea that technology and knowledge should be accessible to ordinary people, not reserved for large organisations or specialists.
 
-The name **PlebWare** grew out of that period. It represented an idea that technology and knowledge should not belong only to large organisations or specialists. Ordinary people should be able to learn, create, repair and make practical use of technology.
+The original PlebWare domain was lost during the financial pressures of the COVID-19 period. The project itself did not end. It continues through the GitHub Pages platform at **plebware.github.io**.
 
-PlebWare became the formal identity of the project in **2010**. Its roots, however, reach back to the earlier 0tronix work and the collaboration that began in 2006.
-
-Over the years, our work has included websites, online platforms, music production, documentation and experiments with different technologies. We have had successes, disappointments and plenty of reasons to start again.
-
-The relationship and the project have both evolved. They are part of my personal history as well as the history of the work.
+Across the 0tronix and PlebWare periods, I built more than 100 websites. The tools and platforms changed, but the purpose remained: make information useful, accessible and understandable.
 
 <!-- PLEBVOX:END -->
 
