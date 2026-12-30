@@ -26,29 +26,17 @@ If you would like to understand the idea behind the name, start with [Who or Wha
 <!-- PLEBVOX:END -->
 -----
 <!-- PLEBVOX:START -->
-## No Free Lunch — The Beginning!
+## The First PC and the Beginning of Online Publishing.
 
-In 1999, I discovered the possibilities of having a website on the internet. The opportunity came with a modest allowance of approximately five megabytes of free web space.
+My interest in computers began long before I started publishing online. In 1999, I acquired a **386 PC running Windows 3.1** from Donovan Lewis. That is what I can reliably say about the machine. I do not remember its processor model, clock speed or RAM, and it has long since been scrapped. I will not invent specifications that I cannot verify.
 
-Five megabytes might sound almost laughably small today. At the time, however, it was an opportunity.
+Around the same period, I co-founded an automotive signage, car sound and security venture with **Ernest van Zyl** and **Donovan Lewis**.
 
-I began learning how websites worked, experimenting with the tools available to me, and discovering how much could be done by someone prepared to teach himself.
+Online publishing began in **2003**, not in 1999. I started with a small hosting account offering approximately **five megabytes** of web space. It was modest, but it gave me somewhere to publish and learn how websites worked.
 
-There was no guarantee that I would become an expert. There was simply something I wanted to understand, and I was willing to put in the time to learn.
+My first experience of home computing had come earlier, during the Commodore VIC-20 era of the early 1980s. That little machine introduced me to a world in which a person could interact with technology, experiment, and discover what happened when an idea was put into practice.
 
-By then, computers were not entirely new to me.
-
-My father bought me a Commodore VIC-20 in 1982. That little machine helped introduce me to a world in which a person could interact with technology, experiment, and discover what happened when an idea was put into practice.
-
-Years later, in the backyard at Turffontein, Johannesburg, my mother helped me take another step forward by buying me my first PC. I was around 36 years old.
-
-That gift mattered. It opened a door at a time when I was ready to explore what personal computers and the internet could offer.
-
-The equipment changed over the years, but the curiosity remained.
-
-The VIC-20 gave way to PCs. My experiments expanded. Websites became projects, projects became ideas, and ideas gradually developed into something much bigger.
-
-PlebWare grew out of that continuing journey.
+The computers changed over the years. The curiosity remained, and the online publishing work grew through 0tronix Developments and later PlebWare.
 
 <!-- PLEBVOX:END -->
 -----
@@ -59,15 +47,13 @@ I have never pretended that I am a perfect writer.
 
 Over the years, people have criticised my grammar, spelling, and way of expressing myself. Some of those criticisms have been uncomfortable, but I have continued learning and improving.
 
-I have also pursued formal study, including a diploma in journalism. Yet a qualification does not remove every weakness, and being self-taught does not mean a person has nothing left to learn.
+During the COVID-19 era, I earned diplomas in **Journalism** and **Online Marketing & Web Development**, scoring above **91% in both**. A qualification does not remove every weakness, and being self-taught does not mean a person has nothing left to learn.
 
 What matters to me is the willingness to keep working.
 
-My circumstances are not those of a wealthy entrepreneur with unlimited time and money. I am approaching 64, living on a pension, and taking local driving work when the vehicle and circumstances allow. I have had to make practical choices about what I can afford, what I can maintain, and what I can realistically accomplish.
+My working life has included railway electrical fitting, dispatch work, vehicle sound and security installations, driving and logistics in Johannesburg, and independent web publishing. Like many independent projects, the work has required practical choices about resources, time and what can realistically be accomplished.
 
-Juelz has his own challenges, including difficulties with his eyesight and epilepsy. Those realities affect how we work and what is possible for us.
-
-We continue anyway.
+Jullian “Juelz” Boyd de Villiers is my long-time roommate and creative partner. We continue to test ideas, create and work together.
 
 PlebWare is built from necessity as well as love: the need to make useful things with the resources available to us, and the love of learning, creating, sharing knowledge, and working together.
 
@@ -82,11 +68,11 @@ That is still progress.
 <!-- PLEBVOX:START -->
 ## Words Are Good. Integrity Is Better.
 
-I have spent more than 27 years exploring and working with the internet in one form or another. During that time, I have learned that putting words on a screen is easy compared with earning someone's trust.
+I began publishing online in 2003. Since then, I have learned that putting words on a screen is easy compared with earning someone's trust.
 
 I want PlebWare to be a place where honesty, integrity, and the desire to learn matter.
 
-My Christian faith is an important part of who I am. I identify as a born-again, Spirit-filled follower of Jesus Christ, and I want my conduct to reflect the values I profess.
+My Christian faith is an important part of my life and informs the devotional reflections I write as **Cody – Dei Scriptor**.
 
 That does not mean claiming to be perfect. It means recognising that character matters, that truth matters, and that we should be willing to acknowledge our mistakes.
 
