@@ -89,9 +89,9 @@ I believed I was going to build an Internet empire.
 
 That sounds almost comical when I look back at it now, but there was something genuine underneath the ambition. I believed computers were going to change the world, and I wanted to be part of that change.
 
-Eventually I had a registered company called **0tronix Developments**.
+Several years later, in **2003**, I established **0tronix Developments**.
 
-The name itself belonged to that era of my life: ambitious, technical, slightly futuristic, and probably much more confident than the man behind it had any right to be.
+The name itself belonged to that later chapter of my life: ambitious, technical, slightly futuristic, and probably much more confident than the man behind it had any right to be.
 
 I was trying to find my way into the new digital world while still carrying the habits and experience of an industrial engineering environment.
 
@@ -123,7 +123,7 @@ By then, those computer ambitions were already colliding with reality.
 
 The Internet empire had not appeared.
 
-The company would eventually have to be closed down in 2010.
+0tronix Developments ran from **2003 to 2010**.
 
 And life was about to become considerably harder.
 
