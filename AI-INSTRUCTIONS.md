@@ -242,6 +242,16 @@ When appropriate, Christian devotional content may also identify the work as bei
 - After drafting, inspect the rendered article and the PlebVox-readable text. Confirm that no literal underscore is visible or spoken and that every prayer paragraph is italicised.
 - Apply the same paragraph-by-paragraph rule to opening prayers, closing prayers, and any other prayer included in a devotional.
 
+
+
+### Capitalisation When Referring to God — Mandatory
+
+In all Christian devotions, prayers, poems, reflections, and other Christian writing, capitalise words that refer directly to God Himself, including divine pronouns, possessives, titles, names, and forms of address. Also capitalise words used directly as divine attributes or descriptions of God's holiness and nature.
+
+Examples include **He, Him, His, Himself, You, Your, Yours, Lord, Father, Heavenly Father, Hallowed, Holy, Almighty, Creator, Saviour,** and **Spirit** when they refer to God or the Holy Spirit. For example: “Heavenly Father, Hallowed be Your Holy Name.”
+
+Apply this consistently throughout the complete devotion, including Scripture commentary, prayers, headings, and poetry. Do not capitalise ordinary words merely because they appear near a reference to God; the word must itself refer to God or directly describe a divine attribute. Preserve the capitalisation of quoted Scripture exactly as it appears in the identified Bible translation.
+
 ### Devotional Formatting Rules
 
 These formatting rules are mandatory for Christian devotional articles unless the author explicitly requests otherwise.
