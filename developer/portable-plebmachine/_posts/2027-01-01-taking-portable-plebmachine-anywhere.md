@@ -8,6 +8,8 @@ mode: "developer"
 author: Otto Brinkmeier
 ---
 
+
+<!-- PLEBVOX:START -->
 # Taking Portable PlebMachine Anywhere.
 
 This chapter will cover the practical experience of carrying the environment and using it on different computers.
@@ -23,3 +25,6 @@ This chapter will cover the practical experience of carrying the environment and
 - What may not work on every machine.
 
 Compatibility will be described from actual tests, with clear notes about known exceptions.
+
+
+<!-- PLEBVOX:END -->
