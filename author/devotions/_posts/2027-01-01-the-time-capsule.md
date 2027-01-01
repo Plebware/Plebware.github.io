@@ -13,7 +13,7 @@ description: "A New Year devotion inspired by a ten-year-old note and James 1:22
 
 # ⏳ The Time Capsule — When Yesterday's Word Speaks to Today's Heart.
 
-**Thursday, 1 January 2027.**
+**Friday, 1 January 2027.**
 
 **📖 Key Scripture — James 1:22–24 (NLT).**
 
