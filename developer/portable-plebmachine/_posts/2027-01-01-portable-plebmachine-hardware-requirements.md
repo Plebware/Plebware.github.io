@@ -8,6 +8,8 @@ mode: "developer"
 author: Otto Brinkmeier
 ---
 
+
+<!-- PLEBVOX:START -->
 # Portable PlebMachine Hardware Requirements.
 
 This chapter will identify the hardware needed to build and operate Portable PlebMachine.
@@ -25,3 +27,6 @@ The final requirements will be based on tested equipment, not assumptions. We wi
 - Known hardware limitations.
 
 **Working status:** Hardware details and compatibility tests will be added after the equipment has been confirmed.
+
+
+<!-- PLEBVOX:END -->
