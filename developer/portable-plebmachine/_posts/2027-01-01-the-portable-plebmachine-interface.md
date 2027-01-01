@@ -8,6 +8,8 @@ mode: "developer"
 author: Otto Brinkmeier
 ---
 
+
+<!-- PLEBVOX:START -->
 # The Portable PlebMachine Interface.
 
 This chapter will introduce the visual interface and explain how the user reaches the tools and functions of the portable environment.
@@ -23,3 +25,6 @@ This chapter will introduce the visual interface and explain how the user reache
 - Interface screenshots and customisation.
 
 The Total Launcher theme package will be linked after the ZIP has been uploaded to the PlebMachine repository and the download has been verified.
+
+
+<!-- PLEBVOX:END -->
