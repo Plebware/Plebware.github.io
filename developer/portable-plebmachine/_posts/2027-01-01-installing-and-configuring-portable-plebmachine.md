@@ -8,6 +8,8 @@ mode: "developer"
 author: Otto Brinkmeier
 ---
 
+
+<!-- PLEBVOX:START -->
 # Installing and Configuring Portable PlebMachine.
 
 This chapter will become the step-by-step installation and initial configuration guide.
@@ -23,3 +25,6 @@ This chapter will become the step-by-step installation and initial configuration
 - Testing the installation and recording recovery steps.
 
 Screenshots and commands will be added after each procedure has been performed and verified.
+
+
+<!-- PLEBVOX:END -->
