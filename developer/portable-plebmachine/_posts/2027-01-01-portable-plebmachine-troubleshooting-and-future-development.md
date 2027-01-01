@@ -8,6 +8,8 @@ mode: "developer"
 author: Otto Brinkmeier
 ---
 
+
+<!-- PLEBVOX:START -->
 # Troubleshooting and Future Development.
 
 This final chapter will collect common problems, tested solutions and ideas for future improvements.
@@ -23,3 +25,6 @@ This final chapter will collect common problems, tested solutions and ideas for 
 - Planned improvements and future releases.
 
 As the project develops, this chapter will be updated to distinguish confirmed fixes from ideas that are still being investigated.
+
+
+<!-- PLEBVOX:END -->
