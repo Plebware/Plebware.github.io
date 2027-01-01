@@ -28,7 +28,7 @@ The ten chapters in this section will take the reader from the basic idea throug
 
 The first version of this guide is being assembled alongside the actual project. Screenshots, tested procedures and download links will be added as they become available.
 
-*Next: [The philosophy behind Portable PlebMachine](./the-philosophy-behind-portable-plebmachine.html).*
+*Next: [The philosophy behind Portable PlebMachine](https://plebware.github.io/developer/portable-plebmachine/2027/01/01/the-philosophy-behind-portable-plebmachine.html).*
 
 ---
 
