@@ -11,6 +11,7 @@ description: "A New Year devotion inspired by a ten-year-old note and James 1:22
 
 <!-- REVIEWED -->
 
+<!-- PLEBVOX:START -->
 # ⏳ The Time Capsule — When Yesterday's Word Speaks to Today's Heart.
 
 **Friday, 1 January 2027.**
@@ -21,6 +22,8 @@ description: "A New Year devotion inspired by a ten-year-old note and James 1:22
 
 ---
 
+<!-- PLEBVOX:END -->
+<!-- PLEBVOX:START -->
 ## 🙏 1. Opening Prayer — A Heart Ready to Listen.
 
 _Heavenly Father,_
@@ -39,6 +42,8 @@ _In the precious name of Jesus Christ, our Lord and Saviour. Amen._
 
 ---
 
+<!-- PLEBVOX:END -->
+<!-- PLEBVOX:START -->
 ## 💭 2. Today's Thought — A Message From Ten Years Ago.
 
 Imagine opening an old notebook or a digital collection of notes and discovering something you wrote ten years ago.
@@ -103,6 +108,8 @@ Today is another opportunity to put what we believe into practice.
 
 ---
 
+<!-- PLEBVOX:END -->
+<!-- PLEBVOX:START -->
 ## 🏛️ 3. Church History — The Early Church Put Faith Into Practice.
 
 One of the most interesting examples of practical Christian responsibility appears in the early history of the Church.
@@ -145,8 +152,11 @@ The early Church reminds us that spiritual conviction must eventually find expre
 
 ---
 
+<!-- PLEBVOX:END -->
+<!-- PLEBVOX:START -->
 ## 🪶 4. Original Poem — The Pages of Yesterday.
 
+```
 *The Pages of Yesterday*
 
 I opened up a page from years gone by,  
@@ -189,8 +199,11 @@ Let faith and action both ring true.
 For yesterday is gone from sight,  
 But God still calls us to do right.
 
+```
 ---
 
+<!-- PLEBVOX:END -->
+<!-- PLEBVOX:START -->
 ## 📖 5. Three Scriptures — From Hearing to Doing.
 
 ### ✝️ Scripture One — James 1:22–24. The Mirror of Our Lives.
@@ -323,6 +336,8 @@ And when you stumble, get up again.
 
 ---
 
+<!-- PLEBVOX:END -->
+<!-- PLEBVOX:START -->
 ## 🛠️ 6. Practical Application — Do Something With What You Know.
 
 Let us bring this message down to earth.
@@ -349,6 +364,8 @@ But we should not allow the things we know are right to remain permanently unfin
 
 ---
 
+<!-- PLEBVOX:END -->
+<!-- PLEBVOX:START -->
 ## 📝 7. Today's Exercise — Open Your Own Time Capsule.
 
 Take a few minutes today to think about your own life.
@@ -385,6 +402,8 @@ Then pray about it and follow through.
 
 ---
 
+<!-- PLEBVOX:END -->
+<!-- PLEBVOX:START -->
 ## 👑 8. The Heavenly View — God Sees Beyond the Pages.
 
 We measure our lives in years.
@@ -427,6 +446,8 @@ Let us allow God's Word to shape what we actually become.
 
 ---
 
+<!-- PLEBVOX:END -->
+<!-- PLEBVOX:START -->
 ## 🙏 9. Closing Prayer — Lord, Let My Life Reflect Your Word.
 
 _Heavenly Father,_
@@ -449,6 +470,8 @@ _In the precious and mighty name of Jesus Christ, our Lord and Saviour. Amen._
 
 ---
 
+<!-- PLEBVOX:END -->
+<!-- PLEBVOX:START -->
 ## 🌅 10. Final Thought — The Pages Are Still Being Written.
 
 Ten years ago, a man wrote three simple reminders while living in a caravan.
@@ -496,6 +519,7 @@ Let us use it wisely.
 
 ---
 
+<!-- PLEBVOX:END -->
 ## 💬 WhatsApp Copy-and-Paste Version.
 
 Copy the complete message below and share it with friends.
