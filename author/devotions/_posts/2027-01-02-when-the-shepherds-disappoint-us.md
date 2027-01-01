@@ -177,7 +177,7 @@ The lesson is that the Church must continually examine itself against the teachi
 
 ## **🪶 4. Original Poem — The Shepherd and the Flock.**
 
-\`\`\`
+```
 THE SHEPHERD AND THE FLOCK
 
 I came seeking a guiding light,
@@ -214,7 +214,7 @@ For Christ remains the cornerstone,
 Though earthly shepherds may have shown
 A faith that failed to bear its fruit,
 His Word remains my absolute.
-\`\`\`
+```
 
 <!-- PLEBVOX:END -->
 
@@ -602,7 +602,7 @@ And above all, keep your eyes on Jesus Christ.
 
 ## **💬 WHATSAPP COPY-AND-PASTE VERSION**
 
-\`\`\`
+```
 🐑 *WHEN THOSE WHO TEACH US ABOUT GOD BECOME AN OBSTACLE.*
 
 *A New Year's reflection on spiritual disappointment, religious hypocrisy and rediscovering our relationship with God.*
@@ -1139,4 +1139,4 @@ _Truth Revealed by Blood and Fire._
 _Prepared with ChatGPT and the Holy Spirit, in service of Christian reflection and the sharing of the Gospel of Jesus Christ._
 
 _Technology must serve humanity. Our words must serve truth, and our lives must reflect the love of Christ._
-\`\`\`
+```
