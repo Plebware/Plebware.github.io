@@ -8,6 +8,8 @@ mode: "developer"
 author: Otto Brinkmeier
 ---
 
+
+<!-- PLEBVOX:START -->
 # Applications and Utilities.
 
 This chapter will catalogue the applications and supporting utilities included in, or recommended for, Portable PlebMachine.
@@ -24,3 +26,6 @@ This chapter will catalogue the applications and supporting utilities included i
 - Installation sources, versions and licensing.
 
 Only applications actually tested or deliberately recommended will be listed. Each entry will explain its purpose and any important limitations.
+
+
+<!-- PLEBVOX:END -->
