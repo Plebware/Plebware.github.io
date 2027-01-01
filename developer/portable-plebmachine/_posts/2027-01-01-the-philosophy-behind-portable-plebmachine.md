@@ -38,7 +38,7 @@ As the project develops, this philosophy will guide decisions about portability,
 
 These are the principles. The remaining chapters will explain how we put them into practice.
 
-*Next: [Hardware requirements](./portable-plebmachine-hardware-requirements.html).*
+*Next: [Hardware requirements](https://plebware.github.io/developer/portable-plebmachine/2027/01/01/portable-plebmachine-hardware-requirements.html).*
 
 ---
 
