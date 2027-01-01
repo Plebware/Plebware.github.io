@@ -8,6 +8,8 @@ mode: "developer"
 author: Otto Brinkmeier
 ---
 
+
+<!-- PLEBVOX:START -->
 # Choosing the Operating System.
 
 This chapter will explain which operating system forms the foundation of Portable PlebMachine and why it was selected.
@@ -23,3 +25,6 @@ This chapter will explain which operating system forms the foundation of Portabl
 - Update and maintenance approach.
 
 **Working status:** The exact operating-system build and its tested compatibility will be recorded here.
+
+
+<!-- PLEBVOX:END -->
